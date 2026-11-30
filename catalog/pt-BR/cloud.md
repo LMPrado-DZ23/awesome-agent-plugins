@@ -25,8 +25,8 @@
 - [SQL-native cloud provisioning](#stackql-mcp) — Motor de consulta e provisionamento nativo em SQL para infraestrutura de nuvem.
 - [Amazon SES observability](#sessy-mcp) — Observabilidade somente leitura do Amazon SES: busca eventos, inspeciona bounces e traz estatísticas de entreg…
 - [Query ClickHouse clusters](#mcp-clickhouse) — Servidor oficial para consultar e explorar clusters ClickHouse e o chDB.
-- [Neon serverless Postgres management](#mcp-server-neon) — Servidor oficial para gerenciar projetos Neon e bancos Postgres Lakebase; exige token de Authorization.
 - [Proxmox VE management](#proxmoxmcp-plus) — Gerencia VMs, LXCs, snapshots, backups, storage e operações de cluster no Proxmox VE.
+- [Neon serverless Postgres management](#mcp-server-neon) — Servidor oficial para gerenciar projetos Neon e bancos Postgres Lakebase; exige token de Authorization.
 - [Coolify infrastructure management](#coolify-mcp) — 45 ferramentas para gerenciar a infraestrutura Coolify, diagnósticos e busca na documentação; exige COOLIFY_AC…
 - [MotherDuck SQL analytics](#mcp-server-motherduck) — Analytics em SQL e engenharia de dados para assistentes de IA e IDEs via MotherDuck; exige MOTHERDUCK_TOKEN.
 - [Prometheus metrics and PromQL](#prometheus-mcp-server) — Dá acesso a métricas do Prometheus e execução de consultas PromQL para assistentes de IA.
@@ -211,13 +211,13 @@ extensions:
 
 ### Query databases via saved connections
 
-[t8y2/dbx](https://github.com/t8y2/dbx) — `Servidor MCP` · ★ 31k · Licença: Apache-2.0 · Funciona com: Todos os clientes
+[t8y2/dbx](https://github.com/t8y2/dbx) — `Servidor MCP` · ★ 32k · Licença: Apache-2.0 · Funciona com: Todos os clientes
 
 Consulta bancos de dados a partir de agentes de IA usando conexões já configuradas no DBX.
 
 **Alternativas:**
 
-- [DBHub](https://github.com/bytebase/dbhub) (★ 3.9k) — Servidor mínimo e eficiente em tokens para PostgreSQL, MySQL, SQL Server, SQLite e MariaDB.
+- [DBHub](https://github.com/bytebase/dbhub) (★ 4.0k) — Servidor mínimo e eficiente em tokens para PostgreSQL, MySQL, SQL Server, SQLite e MariaDB.
 
 <details><summary>Instalar</summary>
 
@@ -404,7 +404,7 @@ extensions:
 
 ### AWS MCP servers
 
-[AWS MCP servers](https://github.com/awslabs/mcp) — `Lista / registro` · ★ 9.9k · Licença: Apache-2.0 · Funciona com: —
+[AWS MCP servers](https://github.com/awslabs/mcp) — `Lista / registro` · ★ 10.0k · Licença: Apache-2.0 · Funciona com: —
 
 Servidores MCP open source para AWS (documentação, CDK, análise de custo, bancos de dados, Lambda e mais), cada um com suas instruções de instalação.
 
@@ -574,7 +574,7 @@ extensions:
 
 ### Google Cloud agent development CLI
 
-[google/agents-cli](https://github.com/google/agents-cli) — `Plugin nativo` · ★ 6.4k · Licença: Apache-2.0 · Funciona com: Gemini CLI apenas
+[google/agents-cli](https://github.com/google/agents-cli) — `Plugin nativo` · ★ 6.5k · Licença: Apache-2.0 · Funciona com: Gemini CLI apenas
 
 CLI e skills que transformam qualquer assistente de código em especialista em criar, avaliar e implantar agentes de IA no Agent Development Kit do Google Cloud.
 
@@ -1059,7 +1059,7 @@ extensions:
 
 ### AWS agent toolkit
 
-[aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) — `Agent Skills` · ★ 3.5k · Licença: Apache-2.0 · Funciona com: Todos os clientes
+[aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) — `Agent Skills` · ★ 3.6k · Licença: Apache-2.0 · Funciona com: Todos os clientes
 
 Servidores MCP, skills e plugins com suporte oficial da AWS para ajudar agentes de IA a construir e operar na AWS.
 
@@ -1149,7 +1149,7 @@ npx skills add aws/agent-toolkit-for-aws -a universal
 
 ### Cloudflare agent skills
 
-[cloudflare/skills](https://github.com/cloudflare/skills) — `Agent Skills` · ★ 3.4k · Licença: Apache-2.0 · Funciona com: Todos os clientes
+[cloudflare/skills](https://github.com/cloudflare/skills) — `Agent Skills` · ★ 3.5k · Licença: Apache-2.0 · Funciona com: Todos os clientes
 
 Skills que ensinam agentes de código a construir aplicações e infraestrutura na plataforma da Cloudflare.
 
@@ -3049,7 +3049,7 @@ extensions:
 
 ### Query ClickHouse clusters
 
-[ClickHouse](https://github.com/ClickHouse/mcp-clickhouse) — `Servidor MCP` · ★ 915 · Licença: Apache-2.0 · Funciona com: Todos os clientes
+[ClickHouse](https://github.com/ClickHouse/mcp-clickhouse) — `Servidor MCP` · ★ 918 · Licença: Apache-2.0 · Funciona com: Todos os clientes
 
 Servidor oficial para consultar e explorar clusters ClickHouse e o chDB.
 
@@ -3270,199 +3270,11 @@ extensions:
 
 </details>
 
-<a id="mcp-server-neon"></a>
-
-### Neon serverless Postgres management
-
-[Neon](https://github.com/neondatabase/mcp-server-neon) — `Servidor MCP` · ★ 667 · Licença: MIT · Funciona com: Todos os clientes
-
-Servidor oficial para gerenciar projetos Neon e bancos Postgres Lakebase; exige token de Authorization.
-
-<details><summary>Instalar</summary>
-
-**Claude Code**
-
-```bash
-claude mcp add --transport http mcp https://mcp.neon.tech/mcp --header 'Authorization: Bearer <API_TOKEN>'
-```
-
-**Codex CLI** — Arquivo: `~/.codex/config.toml`
-
-```toml
-[mcp_servers.mcp]
-url = "https://mcp.neon.tech/mcp"
-bearer_token_env_var = "API_TOKEN"
-```
-
-**Gemini CLI**
-
-```bash
-gemini mcp add --transport http mcp https://mcp.neon.tech/mcp --header 'Authorization: Bearer <API_TOKEN>'
-```
-
-**Cursor** — Arquivo: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
-
-```json
-{
-  "mcpServers": {
-    "mcp": {
-      "url": "https://mcp.neon.tech/mcp",
-      "headers": {
-        "Authorization": "Bearer <API_TOKEN>"
-      }
-    }
-  }
-}
-```
-
-**VS Code (Copilot)** — Arquivo: `.vscode/mcp.json`
-
-```json
-{
-  "servers": {
-    "mcp": {
-      "type": "http",
-      "url": "https://mcp.neon.tech/mcp",
-      "headers": {
-        "Authorization": "Bearer <API_TOKEN>"
-      }
-    }
-  }
-}
-```
-
-**OpenCode** — Arquivo: `opencode.json`
-
-```json
-{
-  "$schema": "https://opencode.ai/config.json",
-  "mcp": {
-    "mcp": {
-      "type": "remote",
-      "url": "https://mcp.neon.tech/mcp",
-      "enabled": true,
-      "headers": {
-        "Authorization": "Bearer <API_TOKEN>"
-      }
-    }
-  }
-}
-```
-
-**Cline** — Arquivo: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
-
-```json
-{
-  "mcpServers": {
-    "mcp": {
-      "type": "streamableHttp",
-      "url": "https://mcp.neon.tech/mcp",
-      "headers": {
-        "Authorization": "Bearer <API_TOKEN>"
-      }
-    }
-  }
-}
-```
-
-**Windsurf** — Arquivo: `~/.codeium/windsurf/mcp_config.json`
-
-```json
-{
-  "mcpServers": {
-    "mcp": {
-      "serverUrl": "https://mcp.neon.tech/mcp",
-      "headers": {
-        "Authorization": "Bearer <API_TOKEN>"
-      }
-    }
-  }
-}
-```
-
-**Zed** — Arquivo: `~/.config/zed/settings.json (or .zed/settings.json)`
-
-```json
-{
-  "context_servers": {
-    "mcp": {
-      "source": "custom",
-      "command": "npx",
-      "args": [
-        "-y",
-        "mcp-remote",
-        "https://mcp.neon.tech/mcp",
-        "--header",
-        "Authorization:Bearer <API_TOKEN>"
-      ]
-    }
-  }
-}
-```
-_Remote server bridged through the mcp-remote stdio proxy._
-
-**Goose** — Arquivo: `~/.config/goose/config.yaml`
-
-```yaml
-extensions:
-  mcp:
-    type: streamable_http
-    uri: https://mcp.neon.tech/mcp
-    enabled: true
-```
-
-**Kiro** — Arquivo: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
-
-```json
-{
-  "mcpServers": {
-    "mcp": {
-      "type": "streamable-http",
-      "url": "https://mcp.neon.tech/mcp",
-      "headers": {
-        "Authorization": "Bearer <API_TOKEN>"
-      }
-    }
-  }
-}
-```
-
-**Roo Code** — Arquivo: `.roo/mcp.json`
-
-```json
-{
-  "mcpServers": {
-    "mcp": {
-      "type": "streamable-http",
-      "url": "https://mcp.neon.tech/mcp",
-      "headers": {
-        "Authorization": "Bearer <API_TOKEN>"
-      }
-    }
-  }
-}
-```
-
-**DeepSeek Harness** — Arquivo: `mcp.cordis.yml  →  dsh web --patch ./mcp.cordis.yml`
-
-```yaml
-- insert:
-    - id: mcp-mcp
-      name: '@deepseek-ai/dsh-mcp-client'
-      config:
-        serverName: mcp
-        transport: streamable-http
-        url: https://mcp.neon.tech/mcp
-        headers: {"Authorization":"Bearer <API_TOKEN>"}
-```
-
-</details>
-
 <a id="proxmoxmcp-plus"></a>
 
 ### Proxmox VE management
 
-[ProxmoxMCP-Plus](https://github.com/RekklesNA/ProxmoxMCP-Plus) — `Servidor MCP` · ★ 664 · Licença: MIT · Funciona com: Todos os clientes
+[ProxmoxMCP-Plus](https://github.com/RekklesNA/ProxmoxMCP-Plus) — `Servidor MCP` · ★ 675 · Licença: MIT · Funciona com: Todos os clientes
 
 Gerencia VMs, LXCs, snapshots, backups, storage e operações de cluster no Proxmox VE.
 
@@ -3692,11 +3504,199 @@ extensions:
 
 </details>
 
+<a id="mcp-server-neon"></a>
+
+### Neon serverless Postgres management
+
+[Neon](https://github.com/neondatabase/mcp-server-neon) — `Servidor MCP` · ★ 666 · Licença: MIT · Funciona com: Todos os clientes
+
+Servidor oficial para gerenciar projetos Neon e bancos Postgres Lakebase; exige token de Authorization.
+
+<details><summary>Instalar</summary>
+
+**Claude Code**
+
+```bash
+claude mcp add --transport http mcp https://mcp.neon.tech/mcp --header 'Authorization: Bearer <API_TOKEN>'
+```
+
+**Codex CLI** — Arquivo: `~/.codex/config.toml`
+
+```toml
+[mcp_servers.mcp]
+url = "https://mcp.neon.tech/mcp"
+bearer_token_env_var = "API_TOKEN"
+```
+
+**Gemini CLI**
+
+```bash
+gemini mcp add --transport http mcp https://mcp.neon.tech/mcp --header 'Authorization: Bearer <API_TOKEN>'
+```
+
+**Cursor** — Arquivo: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "mcp": {
+      "url": "https://mcp.neon.tech/mcp",
+      "headers": {
+        "Authorization": "Bearer <API_TOKEN>"
+      }
+    }
+  }
+}
+```
+
+**VS Code (Copilot)** — Arquivo: `.vscode/mcp.json`
+
+```json
+{
+  "servers": {
+    "mcp": {
+      "type": "http",
+      "url": "https://mcp.neon.tech/mcp",
+      "headers": {
+        "Authorization": "Bearer <API_TOKEN>"
+      }
+    }
+  }
+}
+```
+
+**OpenCode** — Arquivo: `opencode.json`
+
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "mcp": {
+      "type": "remote",
+      "url": "https://mcp.neon.tech/mcp",
+      "enabled": true,
+      "headers": {
+        "Authorization": "Bearer <API_TOKEN>"
+      }
+    }
+  }
+}
+```
+
+**Cline** — Arquivo: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
+
+```json
+{
+  "mcpServers": {
+    "mcp": {
+      "type": "streamableHttp",
+      "url": "https://mcp.neon.tech/mcp",
+      "headers": {
+        "Authorization": "Bearer <API_TOKEN>"
+      }
+    }
+  }
+}
+```
+
+**Windsurf** — Arquivo: `~/.codeium/windsurf/mcp_config.json`
+
+```json
+{
+  "mcpServers": {
+    "mcp": {
+      "serverUrl": "https://mcp.neon.tech/mcp",
+      "headers": {
+        "Authorization": "Bearer <API_TOKEN>"
+      }
+    }
+  }
+}
+```
+
+**Zed** — Arquivo: `~/.config/zed/settings.json (or .zed/settings.json)`
+
+```json
+{
+  "context_servers": {
+    "mcp": {
+      "source": "custom",
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.neon.tech/mcp",
+        "--header",
+        "Authorization:Bearer <API_TOKEN>"
+      ]
+    }
+  }
+}
+```
+_Remote server bridged through the mcp-remote stdio proxy._
+
+**Goose** — Arquivo: `~/.config/goose/config.yaml`
+
+```yaml
+extensions:
+  mcp:
+    type: streamable_http
+    uri: https://mcp.neon.tech/mcp
+    enabled: true
+```
+
+**Kiro** — Arquivo: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "mcp": {
+      "type": "streamable-http",
+      "url": "https://mcp.neon.tech/mcp",
+      "headers": {
+        "Authorization": "Bearer <API_TOKEN>"
+      }
+    }
+  }
+}
+```
+
+**Roo Code** — Arquivo: `.roo/mcp.json`
+
+```json
+{
+  "mcpServers": {
+    "mcp": {
+      "type": "streamable-http",
+      "url": "https://mcp.neon.tech/mcp",
+      "headers": {
+        "Authorization": "Bearer <API_TOKEN>"
+      }
+    }
+  }
+}
+```
+
+**DeepSeek Harness** — Arquivo: `mcp.cordis.yml  →  dsh web --patch ./mcp.cordis.yml`
+
+```yaml
+- insert:
+    - id: mcp-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: mcp
+        transport: streamable-http
+        url: https://mcp.neon.tech/mcp
+        headers: {"Authorization":"Bearer <API_TOKEN>"}
+```
+
+</details>
+
 <a id="coolify-mcp"></a>
 
 ### Coolify infrastructure management
 
-[StuMason/coolify-mcp](https://github.com/StuMason/coolify-mcp) — `Servidor MCP` · ★ 628 · Licença: MIT · Funciona com: Todos os clientes
+[StuMason/coolify-mcp](https://github.com/StuMason/coolify-mcp) — `Servidor MCP` · ★ 632 · Licença: MIT · Funciona com: Todos os clientes
 
 45 ferramentas para gerenciar a infraestrutura Coolify, diagnósticos e busca na documentação; exige COOLIFY_ACCESS_TOKEN.
 
@@ -3911,7 +3911,7 @@ extensions:
 
 ### MotherDuck SQL analytics
 
-[motherduckdb/mcp-server-motherduck](https://github.com/motherduckdb/mcp-server-motherduck) — `Servidor MCP` · ★ 544 · Licença: MIT · Funciona com: Todos os clientes
+[motherduckdb/mcp-server-motherduck](https://github.com/motherduckdb/mcp-server-motherduck) — `Servidor MCP` · ★ 545 · Licença: MIT · Funciona com: Todos os clientes
 
 Analytics em SQL e engenharia de dados para assistentes de IA e IDEs via MotherDuck; exige MOTHERDUCK_TOKEN.
 
@@ -4145,7 +4145,7 @@ extensions:
 
 ### Prometheus metrics and PromQL
 
-[Prometheus MCP Server](https://github.com/pab1it0/prometheus-mcp-server) — `Servidor MCP` · ★ 527 · Licença: MIT · Funciona com: Todos os clientes
+[Prometheus MCP Server](https://github.com/pab1it0/prometheus-mcp-server) — `Servidor MCP` · ★ 526 · Licença: MIT · Funciona com: Todos os clientes
 
 Dá acesso a métricas do Prometheus e execução de consultas PromQL para assistentes de IA.
 
@@ -4631,7 +4631,7 @@ extensions:
 
 ### Elasticsearch queries
 
-[cr7258/elasticsearch-mcp-server](https://github.com/cr7258/elasticsearch-mcp-server) — `Servidor MCP` · ★ 321 · Licença: Apache-2.0 · Funciona com: Todos os clientes
+[cr7258/elasticsearch-mcp-server](https://github.com/cr7258/elasticsearch-mcp-server) — `Servidor MCP` · ★ 322 · Licença: Apache-2.0 · Funciona com: Todos os clientes
 
 Interage com o Elasticsearch para busca e analytics; exige ELASTICSEARCH_API_KEY ou senha.
 
@@ -5063,7 +5063,7 @@ extensions:
 
 ### Enterprise PostgreSQL with hybrid search
 
-[pgEdge/pgedge-postgres-mcp](https://github.com/pgEdge/pgedge-postgres-mcp) — `Servidor MCP` · ★ 249 · Licença: PostgreSQL · Funciona com: Todos os clientes
+[pgEdge/pgedge-postgres-mcp](https://github.com/pgEdge/pgedge-postgres-mcp) — `Servidor MCP` · ★ 251 · Licença: PostgreSQL · Funciona com: Todos os clientes
 
 Servidor PostgreSQL empresarial com consultas em linguagem natural, busca híbrida (pgvector e BM25) e uma interface web.
 

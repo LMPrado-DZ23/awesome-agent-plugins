@@ -9,15 +9,15 @@
 - [Relay-attributed usage tracking](#dsh-tokenledger) — Painel lateral que atribui tokens ao site de relay que atendeu cada requisição, lido da sua configuração de pr…
 - [Cross-session personal usage center](#dsh-dsh-personal-center) — Central pessoal local e offline: estatísticas de uso entre sessões, estimativa de custo por modelo, instruções…
 - [Gamified usage tier ranking](#dsh-dsh-whale-meter) — Classifica o consumo mensal de tokens em níveis compartilháveis com emojis, com estimativa de percentil calcul…
-- [Multi-provider quota auto-discovery](#dsh-dsh-quota-panel) — Cápsula no canto inferior direito que descobre automaticamente cada provedor configurado (DeepSeek, OpenRouter…
 - [Proactive per-provider rate limiting](#dsh-dsh-rate-limiter) — Enfileira requisições que excederiam um limite de taxa por token-bucket de cada provedor antes de serem enviad…
 - [Per-session usage and cost dashboard](#dsh-dsh-usage-dashboard-plus) — Mostra o saldo do DeepSeek e o gasto diário estimado, mescla registros externos de chamadas de visão e adicion…
+- [Multi-provider quota auto-discovery](#dsh-dsh-quota-panel) — Cápsula no canto inferior direito que descobre automaticamente cada provedor configurado (DeepSeek, OpenRouter…
 
 <a id="dsh-dsh-context"></a>
 
 ### Context lifecycle dashboard
 
-[bowenliang123/dsh-context](https://github.com/bowenliang123/dsh-context) — `Plugin nativo` · ★ 5.4k · Licença: Apache-2.0 · Funciona com: DeepSeek Harness apenas
+[bowenliang123/dsh-context](https://github.com/bowenliang123/dsh-context) — `Plugin nativo` · ★ 5.6k · Licença: Apache-2.0 · Funciona com: DeepSeek Harness apenas
 
 Painel, comando /context e navegador para gerenciar todo o ciclo de vida do contexto: composição categorizada, detalhes de conteúdo, tendências de evolução ao longo do tempo e eventos de compactação e injeção.
 
@@ -39,7 +39,7 @@ dsh plugin --profile web add github:bowenliang123/dsh-context
 
 ### Session and daily cost dashboard
 
-[Han-1413141/dsh-cost-meter](https://github.com/Han-1413141/dsh-cost-meter) — `Plugin nativo` · ★ 746 · Licença: MIT · Funciona com: DeepSeek Harness apenas
+[Han-1413141/dsh-cost-meter](https://github.com/Han-1413141/dsh-cost-meter) — `Plugin nativo` · ★ 772 · Licença: MIT · Funciona com: DeepSeek Harness apenas
 
 Acompanha o custo de API por sessão e diário contra um orçamento com percentual de uso, mostra o saldo oficial da conta, mantém um painel de histórico e sincroniza preços oficiais de horário de pico/fora de pico com um clique.
 
@@ -64,7 +64,7 @@ dsh plugin --profile web add github:Han-1413141/dsh-cost-meter
 
 ### Relay-attributed usage tracking
 
-[zh667/TokenLedger](https://github.com/zh667/TokenLedger) — `Plugin nativo` · ★ 205 · Licença: MIT · Funciona com: DeepSeek Harness apenas
+[zh667/TokenLedger](https://github.com/zh667/TokenLedger) — `Plugin nativo` · ★ 207 · Licença: MIT · Funciona com: DeepSeek Harness apenas
 
 Painel lateral que atribui tokens ao site de relay que atendeu cada requisição, lido da sua configuração de provedor existente: totais de hoje/mês/geral, detalhamento por site e por modelo, um mapa de calor anual de atividade e saldos de New API/Sub2API/DeepSeek.
 
@@ -86,7 +86,7 @@ dsh plugin --profile web add github:zh667/TokenLedger
 
 ### Cross-session personal usage center
 
-[PolinniZhong/dsh-personal-center](https://github.com/PolinniZhong/dsh-personal-center) — `Plugin nativo` · ★ 115 · Licença: MIT · Funciona com: DeepSeek Harness apenas
+[PolinniZhong/dsh-personal-center](https://github.com/PolinniZhong/dsh-personal-center) — `Plugin nativo` · ★ 114 · Licença: MIT · Funciona com: DeepSeek Harness apenas
 
 Central pessoal local e offline: estatísticas de uso entre sessões, estimativa de custo por modelo, instruções globais personalizadas, ajuste de tamanho de fonte, um bichinho de estimação de desktop orientado a dados e uma visão geral do status das conversas.
 
@@ -114,28 +114,6 @@ Classifica o consumo mensal de tokens em níveis compartilháveis com emojis, co
 
 ```bash
 dsh plugin --profile web add github:Shiye-10Pages/dsh-whale-meter
-```
-
-</details>
-
-<a id="dsh-dsh-quota-panel"></a>
-
-### Multi-provider quota auto-discovery
-
-[wenzetan/dsh-quota-panel](https://github.com/wenzetan/dsh-quota-panel) — `Plugin nativo` · ★ 12 · Licença: MIT · Funciona com: DeepSeek Harness apenas
-
-Cápsula no canto inferior direito que descobre automaticamente cada provedor configurado (DeepSeek, OpenRouter, SiliconFlow, GLM, one-api/new-api, planos de codificação) e mostra saldo ou uso rolante de 5 horas e semanal, com limiares de alerta e suporte a proxy.
-
-**Alternativas:**
-
-- [FengHuoLinShan/dsh-plugin-llm-balance](https://github.com/FengHuoLinShan/dsh-plugin-llm-balance) (★ 3) — Mostra até 3 provedores usados recentemente com janelas de cota coloridas e horários de reset em um cartão arrastável.
-
-<details><summary>Instalar</summary>
-
-**DeepSeek Harness**
-
-```bash
-dsh plugin --profile web add github:wenzetan/dsh-quota-panel
 ```
 
 </details>
@@ -176,6 +154,28 @@ Mostra o saldo do DeepSeek e o gasto diário estimado, mescla registros externos
 
 ```bash
 dsh plugin --profile web add github:1HelloMan1/dsh-usage-dashboard-plus
+```
+
+</details>
+
+<a id="dsh-dsh-quota-panel"></a>
+
+### Multi-provider quota auto-discovery
+
+[wenzetan/dsh-quota-panel](https://github.com/wenzetan/dsh-quota-panel) — `Plugin nativo` · Licença: MIT · Funciona com: DeepSeek Harness apenas
+
+Cápsula no canto inferior direito que descobre automaticamente cada provedor configurado (DeepSeek, OpenRouter, SiliconFlow, GLM, one-api/new-api, planos de codificação) e mostra saldo ou uso rolante de 5 horas e semanal, com limiares de alerta e suporte a proxy.
+
+**Alternativas:**
+
+- [FengHuoLinShan/dsh-plugin-llm-balance](https://github.com/FengHuoLinShan/dsh-plugin-llm-balance) (★ 3) — Mostra até 3 provedores usados recentemente com janelas de cota coloridas e horários de reset em um cartão arrastável.
+
+<details><summary>Instalar</summary>
+
+**DeepSeek Harness**
+
+```bash
+dsh plugin --profile web add github:wenzetan/dsh-quota-panel
 ```
 
 </details>

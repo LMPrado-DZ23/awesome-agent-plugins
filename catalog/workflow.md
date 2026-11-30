@@ -10,8 +10,8 @@
 - [OpenSpec spec-driven dev](#openspec) — Spec-driven development skill set for AI coding assistants: draft, verify, apply and archive change specs so i…
 - [AI job search toolkit](#ai-job-search) — Job-search skill pack built on Claude Code: evaluates postings, tailors CVs and cover letters, searches multip…
 - [OpenHuman agent harness](#openhuman) — Open-source agent harness with local-first memory, multi-agent orchestration and workflow tooling for personal…
-- [Teams-first multi-agent orchestration](#oh-my-claudecode) — Teams-first multi-agent orchestration layer for Claude Code, coordinating groups of agents on a shared task.
 - [Claude game dev studio skills](#claude-code-game-studios) — Turns Claude Code into a full game-development studio with 72 workflow skills covering design, balance checks,…
+- [Teams-first multi-agent orchestration](#oh-my-claudecode) — Teams-first multi-agent orchestration layer for Claude Code, coordinating groups of agents on a shared task.
 - [Beads agent memory & task tracking](#beads) — A combined memory and task-tracking upgrade for coding agents, giving them durable state across long-running w…
 - [Crash-proof file-based planning](#planning-with-files) — Persistent, file-based planning for AI coding agents and long-running tasks: crash-proof markdown plans, sessi…
 - [Compound Engineering plugin](#compound-engineering-plugin) — Official Compound Engineering plugin for Claude Code, Codex and Cursor: a methodology for agent work that comp…
@@ -270,7 +270,7 @@ Prerequisite: `git clone https://github.com/LMPrado-DZ23/dz23-subagents-universa
 
 ### AI job search operations
 
-[career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) — `Agent Skills` · ★ 84k · License: MIT · Works with: All clients
+[career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) — `Agent Skills` · ★ 86k · License: MIT · Works with: All clients
 
 Open-source AI job search skill: scans job portals, scores listings into a structured A-H report, tailors your CV and tracks applications from your coding CLI.
 
@@ -360,7 +360,7 @@ npx skills add career-ops-hq/career-ops -a universal
 
 ### Multi-agent orchestration with swarms
 
-[ruvnet/claude-flow](https://github.com/ruvnet/claude-flow) — `MCP server` · ★ 82k · License: MIT · Works with: All clients
+[ruvnet/claude-flow](https://github.com/ruvnet/claude-flow) — `MCP server` · ★ 83k · License: MIT · Works with: All clients
 
 AI orchestration with hive-mind swarms, neural networks, and 87 tools for enterprise development; needs ANTHROPIC_API_KEY, GITHUB_TOKEN, and FLOW_NEXUS_API_KEY.
 
@@ -597,7 +597,7 @@ extensions:
 
 ### OpenSpec spec-driven dev
 
-[Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) — `Agent Skills` · ★ 75k · License: MIT · Works with: All clients
+[Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) — `Agent Skills` · ★ 76k · License: MIT · Works with: All clients
 
 Spec-driven development skill set for AI coding assistants: draft, verify, apply and archive change specs so implementation always follows an approved written spec.
 
@@ -605,7 +605,7 @@ Spec-driven development skill set for AI coding assistants: draft, verify, apply
 
 - [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) (★ 56k) — Broader agile-flavored methodology with role-based agents (analyst, architect, PM, dev, UX).
 - [gotalab/cc-sdd](https://github.com/gotalab/cc-sdd) (★ 3.8k) — Minimal SDD harness with per-phase skills (spec, design, tasks, review) across multiple CLI agents.
-- [Gentleman-Programming/gentle-ai](https://github.com/Gentleman-Programming/gentle-ai) (★ 9.5k) — Bundles SDD alongside persistent-memory and code-review skills for several coding agents at once.
+- [Gentleman-Programming/gentle-ai](https://github.com/Gentleman-Programming/gentle-ai) (★ 9.7k) — Bundles SDD alongside persistent-memory and code-review skills for several coding agents at once.
 
 <details><summary>Install</summary>
 
@@ -693,13 +693,13 @@ npx skills add Fission-AI/OpenSpec -a universal
 
 ### AI job search toolkit
 
-[MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search) — `Agent Skills` · ★ 73k · License: MIT · Works with: All clients
+[MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search) — `Agent Skills` · ★ 74k · License: MIT · Works with: All clients
 
 Job-search skill pack built on Claude Code: evaluates postings, tailors CVs and cover letters, searches multiple job boards, and preps for interviews, all running locally.
 
 **Alternatives:**
 
-- [Paramchoudhary/ResumeSkills](https://github.com/Paramchoudhary/ResumeSkills) (★ 3.3k) — Adds dedicated skills for resume writing, LinkedIn optimization and offer comparison.
+- [Paramchoudhary/ResumeSkills](https://github.com/Paramchoudhary/ResumeSkills) (★ 3.4k) — Adds dedicated skills for resume writing, LinkedIn optimization and offer comparison.
 
 <details><summary>Install</summary>
 
@@ -791,6 +791,101 @@ npx skills add MadsLorentzen/ai-job-search -a universal
 
 Open-source agent harness with local-first memory, multi-agent orchestration and workflow tooling for personal AI assistants.
 
+<a id="claude-code-game-studios"></a>
+
+### Claude game dev studio skills
+
+[Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) — `Agent Skills` · ★ 41k · License: MIT · Works with: All clients
+
+Turns Claude Code into a full game-development studio with 72 workflow skills covering design, balance checks, asset specs, art bibles and QA, mirroring a real studio's hierarchy.
+
+**Alternatives:**
+
+- [majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) (★ 3.2k) — Focused specifically on building playable Three.js browser games with AAA-style graphics.
+- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) (★ 6.1k) — Narrow skill for generating 2D sprite sheets, tile maps and animated GIFs from prompts.
+
+<details><summary>Install</summary>
+
+**Claude Code**
+
+```bash
+npx skills add Donchitos/Claude-Code-Game-Studios -a claude-code -g
+```
+
+**Codex CLI**
+
+```bash
+npx skills add Donchitos/Claude-Code-Game-Studios -a codex -g
+```
+
+**Gemini CLI**
+
+```bash
+npx skills add Donchitos/Claude-Code-Game-Studios -a gemini-cli -g
+```
+
+**Cursor**
+
+```bash
+npx skills add Donchitos/Claude-Code-Game-Studios -a cursor -g
+```
+
+**VS Code (Copilot)**
+
+```bash
+npx skills add Donchitos/Claude-Code-Game-Studios -a github-copilot -g
+```
+
+**OpenCode**
+
+```bash
+npx skills add Donchitos/Claude-Code-Game-Studios -a opencode -g
+```
+
+**Cline**
+
+```bash
+npx skills add Donchitos/Claude-Code-Game-Studios -a cline -g
+```
+
+**Windsurf**
+
+```bash
+npx skills add Donchitos/Claude-Code-Game-Studios -a windsurf -g
+```
+
+**Zed**
+
+```bash
+npx skills add Donchitos/Claude-Code-Game-Studios -a zed -g
+```
+
+**Goose**
+
+```bash
+npx skills add Donchitos/Claude-Code-Game-Studios -a goose -g
+```
+
+**Kiro**
+
+```bash
+npx skills add Donchitos/Claude-Code-Game-Studios -a kiro-cli -g
+```
+
+**Roo Code**
+
+```bash
+npx skills add Donchitos/Claude-Code-Game-Studios -a roo -g
+```
+
+**DeepSeek Harness**
+
+```bash
+npx skills add Donchitos/Claude-Code-Game-Studios -a universal
+```
+
+</details>
+
 <a id="oh-my-claudecode"></a>
 
 ### Teams-first multi-agent orchestration
@@ -801,7 +896,7 @@ Teams-first multi-agent orchestration layer for Claude Code, coordinating groups
 
 **Alternatives:**
 
-- [superset-sh/superset](https://github.com/superset-sh/superset) (★ 16k) — Agentic IDE that orchestrates 100+ coding agents in parallel, each running under your own subscriptions.
+- [superset-sh/superset](https://github.com/superset-sh/superset) (★ 17k) — Agentic IDE that orchestrates 100+ coding agents in parallel, each running under your own subscriptions.
 - [a5c-ai/babysitter](https://github.com/a5c-ai/babysitter) (★ 1.9k) — Enforces deterministic, hallucination-resistant self-orchestration so agent workforces can manage very complex, long workflows.
 
 <details><summary>Install</summary>
@@ -882,101 +977,6 @@ npx skills add Yeachan-Heo/oh-my-claudecode -a roo -g
 
 ```bash
 npx skills add Yeachan-Heo/oh-my-claudecode -a universal
-```
-
-</details>
-
-<a id="claude-code-game-studios"></a>
-
-### Claude game dev studio skills
-
-[Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) — `Agent Skills` · ★ 41k · License: MIT · Works with: All clients
-
-Turns Claude Code into a full game-development studio with 72 workflow skills covering design, balance checks, asset specs, art bibles and QA, mirroring a real studio's hierarchy.
-
-**Alternatives:**
-
-- [majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) (★ 2.9k) — Focused specifically on building playable Three.js browser games with AAA-style graphics.
-- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) (★ 5.9k) — Narrow skill for generating 2D sprite sheets, tile maps and animated GIFs from prompts.
-
-<details><summary>Install</summary>
-
-**Claude Code**
-
-```bash
-npx skills add Donchitos/Claude-Code-Game-Studios -a claude-code -g
-```
-
-**Codex CLI**
-
-```bash
-npx skills add Donchitos/Claude-Code-Game-Studios -a codex -g
-```
-
-**Gemini CLI**
-
-```bash
-npx skills add Donchitos/Claude-Code-Game-Studios -a gemini-cli -g
-```
-
-**Cursor**
-
-```bash
-npx skills add Donchitos/Claude-Code-Game-Studios -a cursor -g
-```
-
-**VS Code (Copilot)**
-
-```bash
-npx skills add Donchitos/Claude-Code-Game-Studios -a github-copilot -g
-```
-
-**OpenCode**
-
-```bash
-npx skills add Donchitos/Claude-Code-Game-Studios -a opencode -g
-```
-
-**Cline**
-
-```bash
-npx skills add Donchitos/Claude-Code-Game-Studios -a cline -g
-```
-
-**Windsurf**
-
-```bash
-npx skills add Donchitos/Claude-Code-Game-Studios -a windsurf -g
-```
-
-**Zed**
-
-```bash
-npx skills add Donchitos/Claude-Code-Game-Studios -a zed -g
-```
-
-**Goose**
-
-```bash
-npx skills add Donchitos/Claude-Code-Game-Studios -a goose -g
-```
-
-**Kiro**
-
-```bash
-npx skills add Donchitos/Claude-Code-Game-Studios -a kiro-cli -g
-```
-
-**Roo Code**
-
-```bash
-npx skills add Donchitos/Claude-Code-Game-Studios -a roo -g
-```
-
-**DeepSeek Harness**
-
-```bash
-npx skills add Donchitos/Claude-Code-Game-Studios -a universal
 ```
 
 </details>
@@ -1345,7 +1345,7 @@ npx skills add snarktank/ralph -a universal
 
 ### Self-reflecting agent framework
 
-[PraisonAI](https://github.com/MervinPraison/PraisonAI) — `MCP server` · ★ 9.4k · License: MIT · Works with: All clients
+[PraisonAI](https://github.com/MervinPraison/PraisonAI) — `MCP server` · ★ 9.8k · License: MIT · Works with: All clients
 
 AI agents framework with self-reflection and MCP support.
 
@@ -1706,7 +1706,7 @@ npx skills add gemini-cli-extensions/conductor -a universal
 
 ### Deploy durable managed agents
 
-[Omnara](https://github.com/omnara-ai/omnara) — `MCP server` · ★ 3.4k · License: Apache-2.0 · Works with: All clients
+[Omnara](https://github.com/omnara-ai/omnara) — `MCP server` · ★ 3.5k · License: Apache-2.0 · Works with: All clients
 
 Deploys durable AI agents with Omnara, an open-source managed-agent platform.
 
@@ -1875,7 +1875,7 @@ AgentTeams: coordinates multiple agents working together as a team on a shared t
 **Alternatives:**
 
 - [stuarthu/dsh-crew](https://github.com/stuarthu/dsh-crew) (★ 6) — Adds a PM-authored PRD gate, then locked per-role tool sets for architect, engineer, QA and reviewers.
-- [toolclub/dsh-agent-team-gui](https://github.com/toolclub/dsh-agent-team-gui) (★ 288) — Adds Settings-configured persistent squads with per-member model policies and a bounded DAG planner.
+- [toolclub/dsh-agent-team-gui](https://github.com/toolclub/dsh-agent-team-gui) (★ 287) — Adds Settings-configured persistent squads with per-member model policies and a bounded DAG planner.
 - [limuyang2/agent-team](https://github.com/limuyang2/agent-team) (★ 54) — Adds independent contexts and shared workspaces per assistant, with per-assistant models and skills.
 
 <details><summary>Install</summary>
@@ -2072,7 +2072,7 @@ npx skills add Weizhena/Deep-Research-skills -a universal
 
 ### Native conversational image generation
 
-[shanliuling/dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) — `Native plugin` · ★ 1.7k · License: Apache-2.0 · Works with: DeepSeek Harness only
+[shanliuling/dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) — `Native plugin` · ★ 1.9k · License: Apache-2.0 · Works with: DeepSeek Harness only
 
 Native conversational image generation for DeepSeek Harness: ask the agent to create an image, and it handles generation and keeps the result directly in the conversation.
 
@@ -2094,7 +2094,7 @@ dsh plugin --profile web add github:shanliuling/dsh-image-gen
 
 ### Replay recorded agent runs
 
-[Continuum-AI-Corp/OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) — `MCP server` · ★ 1.1k · License: Apache-2.0 · Works with: All clients
+[Continuum-AI-Corp/OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) — `MCP server` · ★ 1.3k · License: Apache-2.0 · Works with: All clients
 
 Reads, replays, and forks recorded coding-agent runs.
 
@@ -2305,7 +2305,7 @@ dsh plugin --profile web add "https://github.com/LiPu-jpg/Openwrite/releases/dow
 
 ### Auditable AGI self-improvement loop
 
-[FuRongJun-1999/dsh-memory](https://github.com/FuRongJun-1999/dsh-memory) — `Native plugin` · ★ 740 · License: MIT · Works with: DeepSeek Harness only
+[FuRongJun-1999/dsh-memory](https://github.com/FuRongJun-1999/dsh-memory) — `Native plugin` · ★ 761 · License: MIT · Works with: DeepSeek Harness only
 
 Explores a white-box AGI architecture: a metacognitive self-cognition loop, continual learning via a knowledge flywheel, a world model with condition space and spatiotemporal memory graph, bootstrap self-improvement, and auditable trust guardrails, without relying on an LLM.
 
@@ -2323,7 +2323,7 @@ dsh plugin --profile web add github:FuRongJun-1999/dsh-memory
 
 ### External agent runtime connector
 
-[sandbaseai/sandbase-harness](https://github.com/sandbaseai/sandbase-harness) — `Native plugin` · ★ 643 · License: Apache-2.0 · Works with: DeepSeek Harness only
+[sandbaseai/sandbase-harness](https://github.com/sandbaseai/sandbase-harness) — `Native plugin` · ★ 642 · License: Apache-2.0 · Works with: DeepSeek Harness only
 
 Connects DSH to a local SandBase Harness runtime over stdio MCP for managing agents and sessions, streaming turns, inspecting artifacts, and cancelling work.
 
@@ -2341,13 +2341,13 @@ dsh plugin --profile web add github:sandbaseai/sandbase-harness
 
 ### Route work across coding agents
 
-[Claudexor](https://github.com/razzant/claudexor) — `MCP server` · ★ 526 · License: MIT · Works with: All clients
+[Claudexor](https://github.com/razzant/claudexor) — `MCP server` · ★ 531 · License: MIT · Works with: All clients
 
 Routes coding work across Claude Code, Codex, Cursor, and OpenCode with shared context.
 
 **Alternatives:**
 
-- [Concord MCP](https://github.com/Get-Concord-AI/concord-mcp) (★ 1.5k) — Cross-harness communication and shared work-state for coding agents.
+- [Concord MCP](https://github.com/Get-Concord-AI/concord-mcp) (★ 1.7k) — Cross-harness communication and shared work-state for coding agents.
 
 <details><summary>Install</summary>
 
@@ -2534,7 +2534,7 @@ extensions:
 
 ### Metacognitive agent oversight
 
-[PV-Bhat/vibe-check-mcp-server](https://github.com/PV-Bhat/vibe-check-mcp-server) — `MCP server` · ★ 507 · License: MIT · Works with: All clients
+[PV-Bhat/vibe-check-mcp-server](https://github.com/PV-Bhat/vibe-check-mcp-server) — `MCP server` · ★ 506 · License: MIT · Works with: All clients
 
 Metacognitive oversight for AI agents: adaptive interrupts for alignment, reflection, and safety; needs an API key.
 
@@ -2749,7 +2749,7 @@ extensions:
 
 ### Execution engine with 412 modules
 
-[Flyto Core](https://github.com/flytohub/flyto-core) — `MCP server` · ★ 483 · License: Apache-2.0 · Works with: All clients
+[Flyto Core](https://github.com/flytohub/flyto-core) — `MCP server` · ★ 484 · License: Apache-2.0 · Works with: All clients
 
 Execution engine for AI agents with 412 modules covering browser, file, Docker, data, and crypto tasks.
 
@@ -2930,7 +2930,7 @@ extensions:
 
 ### Spec-driven development workflow
 
-[formulahendry/mcp-server-spec-driven-development](https://github.com/formulahendry/mcp-server-spec-driven-development) — `MCP server` · ★ 441 · License: MIT · Works with: All clients
+[formulahendry/mcp-server-spec-driven-development](https://github.com/formulahendry/mcp-server-spec-driven-development) — `MCP server` · ★ 440 · License: MIT · Works with: All clients
 
 Facilitates spec-driven development workflows, as an alternative to unstructured vibe coding.
 
@@ -3119,7 +3119,7 @@ extensions:
 
 ### Generate project plans from prompts
 
-[PlanExe](https://github.com/PlanExeOrg/PlanExe) — `MCP server` · ★ 404 · License: MIT · Works with: All clients
+[PlanExe](https://github.com/PlanExeOrg/PlanExe) — `MCP server` · ★ 405 · License: MIT · Works with: All clients
 
 Generates rough-draft project plans from natural-language prompts; needs an X-API-Key.
 
@@ -3510,7 +3510,7 @@ extensions:
 
 ### Cron-scheduled task board
 
-[cloader/dsh-taskboard](https://github.com/cloader/dsh-taskboard) — `Native plugin` · ★ 90 · License: Apache-2.0 · Works with: DeepSeek Harness only
+[cloader/dsh-taskboard](https://github.com/cloader/dsh-taskboard) — `Native plugin` · ★ 96 · License: Apache-2.0 · Works with: DeepSeek Harness only
 
 Task board for DSH: create tasks with project and model assignment, run them manually or on cron schedules; new sessions in a project automatically pick up its todo tasks and move them to in-review when done.
 
@@ -3518,7 +3518,7 @@ Task board for DSH: create tasks with project and model assignment, run them man
 
 - [whyihaveyou/dsh-suite#plugin-team-board](https://github.com/whyihaveyou/dsh-suite/tree/main/packages/plugins/plugin-team-board) — Adds a shared multi-agent board with explicit create/claim/transition/query operations over a service key.
 - [StruggleYang/dsh-project-kanban](https://github.com/StruggleYang/dsh-project-kanban) (★ 10) — Adds a browser kanban board with undo, templates, and archiving, plus nine model-facing planning tools.
-- [shengsheng90/DSH-taskboard](https://github.com/shengsheng90/DSH-taskboard) (★ 329) — Adds a SQLite backlog-to-done pipeline where agent tools can only submit work to in-review, plus a headless CLI.
+- [shengsheng90/DSH-taskboard](https://github.com/shengsheng90/DSH-taskboard) (★ 330) — Adds a SQLite backlog-to-done pipeline where agent tools can only submit work to in-review, plus a headless CLI.
 
 <details><summary>Install</summary>
 
@@ -3534,7 +3534,7 @@ dsh plugin --profile web add github:cloader/dsh-taskboard
 
 ### Requirements and test-evidence guard
 
-[PerryLink/dsh-doublecheck](https://github.com/PerryLink/dsh-doublecheck) — `Native plugin` · ★ 61 · License: Apache-2.0 · Works with: DeepSeek Harness only
+[PerryLink/dsh-doublecheck](https://github.com/PerryLink/dsh-doublecheck) — `Native plugin` · ★ 62 · License: Apache-2.0 · Works with: DeepSeek Harness only
 
 Engineering-discipline guard: a requirements grill before the first edit, red/green test-evidence gates, a forked adversary review, and a delivery report with per-dimension verification.
 
@@ -3570,7 +3570,7 @@ dsh plugin --profile web add github:biociao/dsh-science
 
 ### Multi-agent math verification framework
 
-[ChongCyrus/Vibe-Mathematics](https://github.com/ChongCyrus/Vibe-Mathematics) — `Native plugin` · ★ 50 · License: MIT · Works with: DeepSeek Harness only
+[ChongCyrus/Vibe-Mathematics](https://github.com/ChongCyrus/Vibe-Mathematics) — `Native plugin` · ★ 52 · License: MIT · Works with: DeepSeek Harness only
 
 Multi-agent math problem-solving and verification framework: brainstorm, solver iteration, multi-verifier debate, and a verified knowledge base, with checkpoint resume and manual or automatic intervention.
 
@@ -3596,7 +3596,7 @@ Runs scheduled coding tasks in isolated DeepSeek Harness sessions, managed from 
 
 - [Ceelog/dsh-plugins#dsh-plugin-scheduled-tasks](https://github.com/Ceelog/dsh-plugins/tree/main/src/plugins/dsh-plugin-scheduled-tasks) — Adds one-time, interval, and cron schedules per project with durable run history.
 - [KelaoHu/dsh-lowtide#dsh-lowtide](https://github.com/KelaoHu/dsh-lowtide/tree/main/packages/dsh-lowtide) — Runs task batches automatically in off-peak hours with four execution strategies and L1-L3 adjudication.
-- [titanwings/dsh-automation](https://github.com/titanwings/dsh-automation) (★ 103) — Simpler scheduled runs in fresh agent sessions with an auditable history.
+- [titanwings/dsh-automation](https://github.com/titanwings/dsh-automation) (★ 104) — Simpler scheduled runs in fresh agent sessions with an auditable history.
 
 <details><summary>Install</summary>
 
@@ -3618,7 +3618,7 @@ Durable background child agents on the official subagent seam: start from any se
 
 **Alternatives:**
 
-- [ZSeven-W/dsh-crew](https://github.com/ZSeven-W/dsh-crew) (★ 222) — Adds dispatching work to DSH agents directly from Claude Code or Codex, plus a multimodal bridge.
+- [ZSeven-W/dsh-crew](https://github.com/ZSeven-W/dsh-crew) (★ 226) — Adds dispatching work to DSH agents directly from Claude Code or Codex, plus a multimodal bridge.
 - [hongyue0721/dsh-kimicode-swarm](https://github.com/hongyue0721/dsh-kimicode-swarm) (★ 7) — Adds batch-parallel subagent dispatch with adaptive scheduling and a /swarm command.
 
 <details><summary>Install</summary>
