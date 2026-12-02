@@ -1595,6 +1595,7 @@ Alternativa open-source ao Semrush e Ahrefs, empacotada como agent skills para a
 
 - [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) (★ 33k) — Pacote de SEO universal bem maior: 25 sub-skills e 18 sub-agentes cobrindo SEO técnico, E-E-A-T, schema, GEO/AEO e SEO local.
 - [appeeky/aso-skills](https://github.com/appeeky/aso-skills) (★ 2.3k) — Mesma ideia aplicada a lojas de aplicativos: pesquisa de palavras-chave, otimização de metadados e análise de concorrentes para ASO.
+- [akii-technologies-ltd/akii-seo-ai-search-optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) — Instala no Claude Code pelo marketplace do próprio repositório e audita sites publicados ou arquivos locais.
 
 <details><summary>Instalar</summary>
 
