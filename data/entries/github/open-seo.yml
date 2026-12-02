@@ -34,6 +34,13 @@ alternatives:
       pt: >-
         Mesma ideia aplicada a lojas de aplicativos: pesquisa de palavras-chave, otimização de metadados e análise de
         concorrentes para ASO.
+  - name: akii-technologies-ltd/akii-seo-ai-search-optimizer
+    url: https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer
+    adds:
+      en: >-
+        Installs through its own Claude Code plugin marketplace and audits live sites or local project files.
+      pt: >-
+        Instala no Claude Code pelo marketplace do próprio repositório e audita sites publicados ou arquivos locais.
 origin:
   list: github-discovery
   ref: claude-marketplace
