@@ -19,21 +19,21 @@
 - [MCP Inspector](#mcp-inspector) — Ferramenta visual para testar servidores MCP: conecta via stdio ou HTTP, lista e chama tools, resources e prom…
 - [Hot-reload plugins without restart](#dsh-dsh-routing-suite) — Injetor em runtime para pacotes de plugins DSH: injeta, recarrega a quente, descarrega, promove e autocorrige …
 - [SwiftUI agent skill](#swiftui-agent-skill) — Agent skill que ensina Claude Code, Codex e outras ferramentas de IA as boas práticas de SwiftUI para construi…
-- [Xcode project and simulator control](#xcodebuildmcp) — Fornece ferramentas para gestão de projetos Xcode, gestão de simuladores e utilitários de apps.
 - [Anti-Slop TypeScript lint rules](#anti-slop) — Skill único que instala regras opinativas do Oxlint para rejeitar padrões de baixa qualidade em TypeScript e J…
+- [Xcode project and simulator control](#xcodebuildmcp) — Fornece ferramentas para gestão de projetos Xcode, gestão de simuladores e utilitários de apps.
 - [.NET / C# agent skills](#dotnet-skills) — Repositório oficial de skills para ajudar agentes de código com convenções e ferramentas de desenvolvimento em…
 - [Anthony Fu's JS ecosystem skills](#antfu-skills) — Coleção curada de skills de um mantenedor open-source conhecido, cobrindo Vite, Vue, Nuxt, Pinia, Vitest, VueU…
 - [Gemini API & SDK skills](#gemini-skills) — Skills oficiais para a API do Gemini, o SDK e interações com modelos e agentes, mantidas sob a organização Goo…
 - [Builder.io agent skills](#builderio-skills) — Agent Skills oficiais publicadas pela Builder.io para operar sua plataforma visual de CMS headless e construçã…
-- [Expo agent skills](#expo-skills) — Coleção oficial de agent skills para trabalhar com projetos Expo e o Expo Application Services (EAS).
 - [NVIDIA agent skills](#nvidia-skills) — Agent Skills oficiais da NVIDIA para agentes de código, cobrindo IA física, robótica, simulação, CUDA e fluxos…
-- [Go agentic skills collection](#cc-skills-golang) — Coleção de skills agênticas focadas em Golang para agentes de código, empacotada como extensão do Gemini CLI.
+- [Expo agent skills](#expo-skills) — Coleção oficial de agent skills para trabalhar com projetos Expo e o Expo Application Services (EAS).
 - [Universal motion design skill](#motion-design-skill) — Skill oficial da LottieFiles que codifica princípios universais de motion design - timing, easing e coreografi…
+- [Go agentic skills collection](#cc-skills-golang) — Coleção de skills agênticas focadas em Golang para agentes de código, empacotada como extensão do Gemini CLI.
 - [Awesome design style skills](#awesome-design-skills) — 67 arquivos DESIGN.md/SKILL.md, cada um codificando um estilo visual distinto (brutalismo, claymorphism, cyber…
-- [Vue 3 agent skills](#vuejs-ai-skills) — Agent skills oficiais para desenvolvimento em Vue 3, mantidas sob a organização do Vue.js.
 - [Software design classics skills](#agent-rules-books) — Skills que destilam clássicos da engenharia de software em orientações para agentes: Clean Code, Clean Archite…
-- [SwiftUI recipes for iOS apps](#shipswift-mcp) — Mais de 40 receitas SwiftUI prontas para produção, para construir apps de iOS full-stack.
+- [Vue 3 agent skills](#vuejs-ai-skills) — Agent skills oficiais para desenvolvimento em Vue 3, mantidas sob a organização do Vue.js.
 - [Microsoft SDK skills & agents](#microsoft-skills) — Skills, servidores MCP, agentes personalizados e arquivos Agents.md que orientam agentes de código nos SDKs e …
+- [SwiftUI recipes for iOS apps](#shipswift-mcp) — Mais de 40 receitas SwiftUI prontas para produção, para construir apps de iOS full-stack.
 - [Apify agent skills](#apify-agent-skills) — Coleção oficial de agent skills da Apify para construir e executar actors de coleta de dados e automação web.
 - [WordPress official agent skills](#agent-skills) — Skills oficiais do WordPress que dão a assistentes de IA conhecimento em nível de especialista sobre blocos, t…
 - [PortalJS data portal skills](#portaljs) — Framework nativo para IA da Datopian para construir portais de dados: monta um portal completo a partir de um …
@@ -42,16 +42,16 @@
 - [Manage test workflows via Kubernetes](#testkube-mcp) — Gerencia workflows de teste, execuções e artefatos no Kubernetes via assistentes de IA; exige TK_ACCESS_TOKEN.
 - [Windows crash dump analysis](#mcp-windbg) — Analisa crash dumps do Windows usando WinDbg/CDB.
 - [Microsoft Hypervelocity Engineering](#hve-core) — Coleção oficial da Microsoft de skills, prompts e agentes de engenharia cobrindo acessibilidade, revisão de có…
-- [Paper-to-code skill](#paper2code) — Skill de agente focada em transformar qualquer artigo do arXiv em uma implementação de código funcional.
 - [Connect AI models to ROS robots](#ros-mcp-server) — Conecta modelos de IA a robôs ROS para desenvolvimento de robótica.
+- [Paper-to-code skill](#paper2code) — Skill de agente focada em transformar qualquer artigo do arXiv em uma implementação de código funcional.
 - [Nx monorepo tooling](#nx-console-mcp) — Implementação oficial de servidor para o Nx, trazendo o contexto das ferramentas de monorepo para agentes de I…
 - [Sandboxed LLM code execution](#llm-sandbox-mcp) — Executa com segurança código gerado por LLM em contêineres isolados, em 7 linguagens e 3 backends de contêiner…
 - [Unreal Engine 5 automation](#unreal-mcp) — 23 ferramentas para automação de desenvolvimento de jogos na Unreal Engine 5.
 - [Sentry MCP](#sentry-mcp) — Consulte issues, eventos, traces e releases do Sentry pelo agente; login OAuth no endpoint remoto.
 - [Next.js development tools](#next-devtools-mcp) — Servidor de ferramentas de desenvolvimento do Next.js com transporte stdio.
 - [Public tunnels for localhost services](#rustunnel-mcp) — Dá a agentes URLs públicas HTTPS/TCP/UDP para qualquer serviço local; é open source e pode ser auto-hospedado.
-- [Control TouchDesigner projects](#touchdesigner-mcp) — Controla e opera projetos do TouchDesigner por meio de agentes de IA.
 - [Manage skills from a settings panel](#dsh-dsh-skills-manager) — Gerencia skills locais do DeepSeek Harness pela tela de Configurações e exibe as skills de Agente compartilhad…
+- [Control TouchDesigner projects](#touchdesigner-mcp) — Controla e opera projetos do TouchDesigner por meio de agentes de IA.
 - [Godot 4.x engine control](#godot-mcp) — Controle completo do motor Godot 4.x com 165 ferramentas para desenvolvimento de jogos guiado por IA.
 - [AI-powered E2E testing, 10 platforms](#flutter-skill-mcp) — Testes E2E com IA para 10 plataformas, com 253 ferramentas, sem exigir código de teste.
 - [Universal CPU profiler](#uniprof-mcp) — Um profiler de CPU universal, pensado tanto para humanos quanto para agentes de IA.
@@ -455,7 +455,7 @@ Framework Python para criar servidores e clientes MCP com decorators, autentica�
 
 ### Google product skills
 
-[google/skills](https://github.com/google/skills) — `Agent Skills` · ★ 25k · Licença: Apache-2.0 · Funciona com: Todos os clientes
+[google/skills](https://github.com/google/skills) — `Agent Skills` · ★ 26k · Licença: Apache-2.0 · Funciona com: Todos os clientes
 
 Marketplace de Agent Skills sobre produtos e tecnologias do Google, para orientar agentes de código em APIs e fluxos específicos do Google.
 
@@ -733,7 +733,7 @@ extensions:
 
 ### GSAP animation skills
 
-[greensock/gsap-skills](https://github.com/greensock/gsap-skills) — `Agent Skills` · ★ 19k · Licença: MIT · Funciona com: Todos os clientes
+[greensock/gsap-skills](https://github.com/greensock/gsap-skills) — `Agent Skills` · ★ 20k · Licença: MIT · Funciona com: Todos os clientes
 
 Skills oficiais de IA para o GSAP (GreenSock Animation Platform), ensinando agentes de código padrões corretos de animação, uso de plugins e boas práticas.
 
@@ -1075,7 +1075,7 @@ npx skills add tradingview/lightweight-charts -a universal
 
 ### Google Stitch design skills
 
-[google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) — `Agent Skills` · ★ 14k · Licença: Apache-2.0 · Funciona com: Todos os clientes
+[google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) — `Agent Skills` · ★ 17k · Licença: Apache-2.0 · Funciona com: Todos os clientes
 
 Biblioteca oficial de Agent Skills para o servidor MCP Stitch do Google, cobrindo código-para-design, geração de design, gestão de design systems e exportação de componentes React/shadcn.
 
@@ -1285,13 +1285,13 @@ dsh plugin --profile web add github:yjh051108/dsh-routing-suite
 
 ### SwiftUI agent skill
 
-[twostraws/SwiftUI-Agent-Skill](https://github.com/twostraws/SwiftUI-Agent-Skill) — `Agent Skills` · ★ 6.6k · Licença: MIT · Funciona com: Todos os clientes
+[twostraws/SwiftUI-Agent-Skill](https://github.com/twostraws/SwiftUI-Agent-Skill) — `Agent Skills` · ★ 6.7k · Licença: MIT · Funciona com: Todos os clientes
 
 Agent skill que ensina Claude Code, Codex e outras ferramentas de IA as boas práticas de SwiftUI para construir interfaces iOS/macOS.
 
 **Alternativas:**
 
-- [AvdLee/SwiftUI-Agent-Skill](https://github.com/AvdLee/SwiftUI-Agent-Skill) (★ 3.9k) — Mesma skill de boas práticas de SwiftUI, mantida de forma independente por outro autor.
+- [AvdLee/SwiftUI-Agent-Skill](https://github.com/AvdLee/SwiftUI-Agent-Skill) (★ 4.0k) — Mesma skill de boas práticas de SwiftUI, mantida de forma independente por outro autor.
 - [AvdLee/Swift-Concurrency-Agent-Skill](https://github.com/AvdLee/Swift-Concurrency-Agent-Skill) (★ 1.7k) — Skill complementar focada em Swift Concurrency: padrões seguros de concorrência, performance e orientação para migração ao Swift 6.
 
 <details><summary>Instalar</summary>
@@ -1372,6 +1372,96 @@ npx skills add twostraws/SwiftUI-Agent-Skill -a roo -g
 
 ```bash
 npx skills add twostraws/SwiftUI-Agent-Skill -a universal
+```
+
+</details>
+
+<a id="anti-slop"></a>
+
+### Anti-Slop TypeScript lint rules
+
+[dmmulroy/anti-slop](https://github.com/dmmulroy/anti-slop) — `Agent Skills` · ★ 6.6k · Licença: MIT · Funciona com: Todos os clientes
+
+Skill único que instala regras opinativas do Oxlint para rejeitar padrões de baixa qualidade em TypeScript e JavaScript, comuns em código gerado por IA.
+
+<details><summary>Instalar</summary>
+
+**Claude Code**
+
+```bash
+npx skills add dmmulroy/anti-slop -a claude-code -g
+```
+
+**Codex CLI**
+
+```bash
+npx skills add dmmulroy/anti-slop -a codex -g
+```
+
+**Gemini CLI**
+
+```bash
+npx skills add dmmulroy/anti-slop -a gemini-cli -g
+```
+
+**Cursor**
+
+```bash
+npx skills add dmmulroy/anti-slop -a cursor -g
+```
+
+**VS Code (Copilot)**
+
+```bash
+npx skills add dmmulroy/anti-slop -a github-copilot -g
+```
+
+**OpenCode**
+
+```bash
+npx skills add dmmulroy/anti-slop -a opencode -g
+```
+
+**Cline**
+
+```bash
+npx skills add dmmulroy/anti-slop -a cline -g
+```
+
+**Windsurf**
+
+```bash
+npx skills add dmmulroy/anti-slop -a windsurf -g
+```
+
+**Zed**
+
+```bash
+npx skills add dmmulroy/anti-slop -a zed -g
+```
+
+**Goose**
+
+```bash
+npx skills add dmmulroy/anti-slop -a goose -g
+```
+
+**Kiro**
+
+```bash
+npx skills add dmmulroy/anti-slop -a kiro-cli -g
+```
+
+**Roo Code**
+
+```bash
+npx skills add dmmulroy/anti-slop -a roo -g
+```
+
+**DeepSeek Harness**
+
+```bash
+npx skills add dmmulroy/anti-slop -a universal
 ```
 
 </details>
@@ -1565,101 +1655,11 @@ extensions:
 
 </details>
 
-<a id="anti-slop"></a>
-
-### Anti-Slop TypeScript lint rules
-
-[dmmulroy/anti-slop](https://github.com/dmmulroy/anti-slop) — `Agent Skills` · ★ 6.5k · Licença: MIT · Funciona com: Todos os clientes
-
-Skill único que instala regras opinativas do Oxlint para rejeitar padrões de baixa qualidade em TypeScript e JavaScript, comuns em código gerado por IA.
-
-<details><summary>Instalar</summary>
-
-**Claude Code**
-
-```bash
-npx skills add dmmulroy/anti-slop -a claude-code -g
-```
-
-**Codex CLI**
-
-```bash
-npx skills add dmmulroy/anti-slop -a codex -g
-```
-
-**Gemini CLI**
-
-```bash
-npx skills add dmmulroy/anti-slop -a gemini-cli -g
-```
-
-**Cursor**
-
-```bash
-npx skills add dmmulroy/anti-slop -a cursor -g
-```
-
-**VS Code (Copilot)**
-
-```bash
-npx skills add dmmulroy/anti-slop -a github-copilot -g
-```
-
-**OpenCode**
-
-```bash
-npx skills add dmmulroy/anti-slop -a opencode -g
-```
-
-**Cline**
-
-```bash
-npx skills add dmmulroy/anti-slop -a cline -g
-```
-
-**Windsurf**
-
-```bash
-npx skills add dmmulroy/anti-slop -a windsurf -g
-```
-
-**Zed**
-
-```bash
-npx skills add dmmulroy/anti-slop -a zed -g
-```
-
-**Goose**
-
-```bash
-npx skills add dmmulroy/anti-slop -a goose -g
-```
-
-**Kiro**
-
-```bash
-npx skills add dmmulroy/anti-slop -a kiro-cli -g
-```
-
-**Roo Code**
-
-```bash
-npx skills add dmmulroy/anti-slop -a roo -g
-```
-
-**DeepSeek Harness**
-
-```bash
-npx skills add dmmulroy/anti-slop -a universal
-```
-
-</details>
-
 <a id="dotnet-skills"></a>
 
 ### .NET / C# agent skills
 
-[dotnet/skills](https://github.com/dotnet/skills) — `Agent Skills` · ★ 6.4k · Licença: MIT · Funciona com: Todos os clientes
+[dotnet/skills](https://github.com/dotnet/skills) — `Agent Skills` · ★ 6.5k · Licença: MIT · Funciona com: Todos os clientes
 
 Repositório oficial de skills para ajudar agentes de código com convenções e ferramentas de desenvolvimento em .NET e C#.
 
@@ -1839,7 +1839,7 @@ npx skills add antfu/skills -a universal
 
 ### Gemini API & SDK skills
 
-[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) — `Agent Skills` · ★ 4.9k · Licença: Apache-2.0 · Funciona com: Todos os clientes
+[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) — `Agent Skills` · ★ 5.1k · Licença: Apache-2.0 · Funciona com: Todos os clientes
 
 Skills oficiais para a API do Gemini, o SDK e interações com modelos e agentes, mantidas sob a organização Google Gemini.
 
@@ -2015,6 +2015,96 @@ npx skills add BuilderIO/skills -a universal
 
 </details>
 
+<a id="nvidia-skills"></a>
+
+### NVIDIA agent skills
+
+[NVIDIA/skills](https://github.com/NVIDIA/skills) — `Agent Skills` · ★ 4.4k · Licença: Apache-2.0 · Funciona com: Todos os clientes
+
+Agent Skills oficiais da NVIDIA para agentes de código, cobrindo IA física, robótica, simulação, CUDA e fluxos de RAG de ponta a ponta.
+
+<details><summary>Instalar</summary>
+
+**Claude Code**
+
+```bash
+npx skills add NVIDIA/skills -a claude-code -g
+```
+
+**Codex CLI**
+
+```bash
+npx skills add NVIDIA/skills -a codex -g
+```
+
+**Gemini CLI**
+
+```bash
+npx skills add NVIDIA/skills -a gemini-cli -g
+```
+
+**Cursor**
+
+```bash
+npx skills add NVIDIA/skills -a cursor -g
+```
+
+**VS Code (Copilot)**
+
+```bash
+npx skills add NVIDIA/skills -a github-copilot -g
+```
+
+**OpenCode**
+
+```bash
+npx skills add NVIDIA/skills -a opencode -g
+```
+
+**Cline**
+
+```bash
+npx skills add NVIDIA/skills -a cline -g
+```
+
+**Windsurf**
+
+```bash
+npx skills add NVIDIA/skills -a windsurf -g
+```
+
+**Zed**
+
+```bash
+npx skills add NVIDIA/skills -a zed -g
+```
+
+**Goose**
+
+```bash
+npx skills add NVIDIA/skills -a goose -g
+```
+
+**Kiro**
+
+```bash
+npx skills add NVIDIA/skills -a kiro-cli -g
+```
+
+**Roo Code**
+
+```bash
+npx skills add NVIDIA/skills -a roo -g
+```
+
+**DeepSeek Harness**
+
+```bash
+npx skills add NVIDIA/skills -a universal
+```
+
+</details>
+
 <a id="expo-skills"></a>
 
 ### Expo agent skills
@@ -2105,125 +2195,17 @@ npx skills add expo/skills -a universal
 
 </details>
 
-<a id="nvidia-skills"></a>
-
-### NVIDIA agent skills
-
-[NVIDIA/skills](https://github.com/NVIDIA/skills) — `Agent Skills` · ★ 4.2k · Licença: Apache-2.0 · Funciona com: Todos os clientes
-
-Agent Skills oficiais da NVIDIA para agentes de código, cobrindo IA física, robótica, simulação, CUDA e fluxos de RAG de ponta a ponta.
-
-<details><summary>Instalar</summary>
-
-**Claude Code**
-
-```bash
-npx skills add NVIDIA/skills -a claude-code -g
-```
-
-**Codex CLI**
-
-```bash
-npx skills add NVIDIA/skills -a codex -g
-```
-
-**Gemini CLI**
-
-```bash
-npx skills add NVIDIA/skills -a gemini-cli -g
-```
-
-**Cursor**
-
-```bash
-npx skills add NVIDIA/skills -a cursor -g
-```
-
-**VS Code (Copilot)**
-
-```bash
-npx skills add NVIDIA/skills -a github-copilot -g
-```
-
-**OpenCode**
-
-```bash
-npx skills add NVIDIA/skills -a opencode -g
-```
-
-**Cline**
-
-```bash
-npx skills add NVIDIA/skills -a cline -g
-```
-
-**Windsurf**
-
-```bash
-npx skills add NVIDIA/skills -a windsurf -g
-```
-
-**Zed**
-
-```bash
-npx skills add NVIDIA/skills -a zed -g
-```
-
-**Goose**
-
-```bash
-npx skills add NVIDIA/skills -a goose -g
-```
-
-**Kiro**
-
-```bash
-npx skills add NVIDIA/skills -a kiro-cli -g
-```
-
-**Roo Code**
-
-```bash
-npx skills add NVIDIA/skills -a roo -g
-```
-
-**DeepSeek Harness**
-
-```bash
-npx skills add NVIDIA/skills -a universal
-```
-
-</details>
-
-<a id="cc-skills-golang"></a>
-
-### Go agentic skills collection
-
-[samber/cc-skills-golang](https://github.com/samber/cc-skills-golang) — `Plugin nativo` · ★ 4.0k · Licença: MIT · Funciona com: Gemini CLI apenas
-
-Coleção de skills agênticas focadas em Golang para agentes de código, empacotada como extensão do Gemini CLI.
-
-<details><summary>Instalar</summary>
-
-**Gemini CLI**
-
-```bash
-gemini extensions install https://github.com/samber/cc-skills-golang
-```
-
-</details>
-
 <a id="motion-design-skill"></a>
 
 ### Universal motion design skill
 
-[LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) — `Agent Skills` · ★ 3.9k · Licença: MIT · Funciona com: Todos os clientes
+[LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) — `Agent Skills` · ★ 4.2k · Licença: MIT · Funciona com: Todos os clientes
 
 Skill oficial da LottieFiles que codifica princípios universais de motion design - timing, easing e coreografia adaptados dos princípios de animação da Disney - para animações de UI.
 
 **Alternativas:**
 
-- [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) (★ 6.6k) — Coleção focada de transições prontas de página e componente para aplicações web.
+- [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) (★ 6.7k) — Coleção focada de transições prontas de página e componente para aplicações web.
 
 <details><summary>Instalar</summary>
 
@@ -2307,19 +2289,37 @@ npx skills add LottieFiles/motion-design-skill -a universal
 
 </details>
 
+<a id="cc-skills-golang"></a>
+
+### Go agentic skills collection
+
+[samber/cc-skills-golang](https://github.com/samber/cc-skills-golang) — `Plugin nativo` · ★ 4.1k · Licença: MIT · Funciona com: Gemini CLI apenas
+
+Coleção de skills agênticas focadas em Golang para agentes de código, empacotada como extensão do Gemini CLI.
+
+<details><summary>Instalar</summary>
+
+**Gemini CLI**
+
+```bash
+gemini extensions install https://github.com/samber/cc-skills-golang
+```
+
+</details>
+
 <a id="awesome-design-skills"></a>
 
 ### Awesome design style skills
 
-[bergside/awesome-design-skills](https://github.com/bergside/awesome-design-skills) — `Agent Skills` · ★ 3.8k · Licença: MIT · Funciona com: Todos os clientes
+[bergside/awesome-design-skills](https://github.com/bergside/awesome-design-skills) — `Agent Skills` · ★ 3.9k · Licença: MIT · Funciona com: Todos os clientes
 
 67 arquivos DESIGN.md/SKILL.md, cada um codificando um estilo visual distinto (brutalismo, claymorphism, cyberpunk, corporativo e mais), para ferramentas agentic de geração de UI.
 
 **Alternativas:**
 
-- [MengTo/Skills](https://github.com/MengTo/Skills) (★ 8.7k) — Conjunto mais amplo de skills para designers/builders, incluindo assets 3D e gráficos procedurais.
-- [Nutlope/hallmark](https://github.com/Nutlope/hallmark) (★ 63k) — Skill única e opinativa voltada especificamente a rejeitar o visual genérico de 'AI slop'.
-- [JimLiu/baoyu-design](https://github.com/JimLiu/baoyu-design) (★ 808) — Executa um fluxo local semelhante ao Claude Design para gerar mockups, decks e wireframes refinados.
+- [MengTo/Skills](https://github.com/MengTo/Skills) (★ 9.5k) — Conjunto mais amplo de skills para designers/builders, incluindo assets 3D e gráficos procedurais.
+- [Nutlope/hallmark](https://github.com/Nutlope/hallmark) (★ 68k) — Skill única e opinativa voltada especificamente a rejeitar o visual genérico de 'AI slop'.
+- [JimLiu/baoyu-design](https://github.com/JimLiu/baoyu-design) (★ 1.1k) — Executa um fluxo local semelhante ao Claude Design para gerar mockups, decks e wireframes refinados.
 
 <details><summary>Instalar</summary>
 
@@ -2399,6 +2399,96 @@ npx skills add bergside/awesome-design-skills -a roo -g
 
 ```bash
 npx skills add bergside/awesome-design-skills -a universal
+```
+
+</details>
+
+<a id="agent-rules-books"></a>
+
+### Software design classics skills
+
+[ciembor/agent-rules-books](https://github.com/ciembor/agent-rules-books) — `Agent Skills` · ★ 3.5k · Licença: MIT · Funciona com: Todos os clientes
+
+Skills que destilam clássicos da engenharia de software em orientações para agentes: Clean Code, Clean Architecture, Refactoring, Domain-Driven Design e Designing Data-Intensive Applications.
+
+<details><summary>Instalar</summary>
+
+**Claude Code**
+
+```bash
+npx skills add ciembor/agent-rules-books -a claude-code -g
+```
+
+**Codex CLI**
+
+```bash
+npx skills add ciembor/agent-rules-books -a codex -g
+```
+
+**Gemini CLI**
+
+```bash
+npx skills add ciembor/agent-rules-books -a gemini-cli -g
+```
+
+**Cursor**
+
+```bash
+npx skills add ciembor/agent-rules-books -a cursor -g
+```
+
+**VS Code (Copilot)**
+
+```bash
+npx skills add ciembor/agent-rules-books -a github-copilot -g
+```
+
+**OpenCode**
+
+```bash
+npx skills add ciembor/agent-rules-books -a opencode -g
+```
+
+**Cline**
+
+```bash
+npx skills add ciembor/agent-rules-books -a cline -g
+```
+
+**Windsurf**
+
+```bash
+npx skills add ciembor/agent-rules-books -a windsurf -g
+```
+
+**Zed**
+
+```bash
+npx skills add ciembor/agent-rules-books -a zed -g
+```
+
+**Goose**
+
+```bash
+npx skills add ciembor/agent-rules-books -a goose -g
+```
+
+**Kiro**
+
+```bash
+npx skills add ciembor/agent-rules-books -a kiro-cli -g
+```
+
+**Roo Code**
+
+```bash
+npx skills add ciembor/agent-rules-books -a roo -g
+```
+
+**DeepSeek Harness**
+
+```bash
+npx skills add ciembor/agent-rules-books -a universal
 ```
 
 </details>
@@ -2493,92 +2583,96 @@ npx skills add vuejs-ai/skills -a universal
 
 </details>
 
-<a id="agent-rules-books"></a>
+<a id="microsoft-skills"></a>
 
-### Software design classics skills
+### Microsoft SDK skills & agents
 
-[ciembor/agent-rules-books](https://github.com/ciembor/agent-rules-books) — `Agent Skills` · ★ 3.4k · Licença: MIT · Funciona com: Todos os clientes
+[microsoft/skills](https://github.com/microsoft/skills) — `Agent Skills` · ★ 3.3k · Licença: MIT · Funciona com: Todos os clientes
 
-Skills que destilam clássicos da engenharia de software em orientações para agentes: Clean Code, Clean Architecture, Refactoring, Domain-Driven Design e Designing Data-Intensive Applications.
+Skills, servidores MCP, agentes personalizados e arquivos Agents.md que orientam agentes de código nos SDKs e plataformas da Microsoft.
+
+**Alternativas:**
+
+- [microsoft/azure-skills](https://github.com/microsoft/azure-skills) (★ 1.7k) — Mesma ideia focada no Azure: skills e configurações de servidor MCP para cenários específicos do Azure.
 
 <details><summary>Instalar</summary>
 
 **Claude Code**
 
 ```bash
-npx skills add ciembor/agent-rules-books -a claude-code -g
+npx skills add microsoft/skills -a claude-code -g
 ```
 
 **Codex CLI**
 
 ```bash
-npx skills add ciembor/agent-rules-books -a codex -g
+npx skills add microsoft/skills -a codex -g
 ```
 
 **Gemini CLI**
 
 ```bash
-npx skills add ciembor/agent-rules-books -a gemini-cli -g
+npx skills add microsoft/skills -a gemini-cli -g
 ```
 
 **Cursor**
 
 ```bash
-npx skills add ciembor/agent-rules-books -a cursor -g
+npx skills add microsoft/skills -a cursor -g
 ```
 
 **VS Code (Copilot)**
 
 ```bash
-npx skills add ciembor/agent-rules-books -a github-copilot -g
+npx skills add microsoft/skills -a github-copilot -g
 ```
 
 **OpenCode**
 
 ```bash
-npx skills add ciembor/agent-rules-books -a opencode -g
+npx skills add microsoft/skills -a opencode -g
 ```
 
 **Cline**
 
 ```bash
-npx skills add ciembor/agent-rules-books -a cline -g
+npx skills add microsoft/skills -a cline -g
 ```
 
 **Windsurf**
 
 ```bash
-npx skills add ciembor/agent-rules-books -a windsurf -g
+npx skills add microsoft/skills -a windsurf -g
 ```
 
 **Zed**
 
 ```bash
-npx skills add ciembor/agent-rules-books -a zed -g
+npx skills add microsoft/skills -a zed -g
 ```
 
 **Goose**
 
 ```bash
-npx skills add ciembor/agent-rules-books -a goose -g
+npx skills add microsoft/skills -a goose -g
 ```
 
 **Kiro**
 
 ```bash
-npx skills add ciembor/agent-rules-books -a kiro-cli -g
+npx skills add microsoft/skills -a kiro-cli -g
 ```
 
 **Roo Code**
 
 ```bash
-npx skills add ciembor/agent-rules-books -a roo -g
+npx skills add microsoft/skills -a roo -g
 ```
 
 **DeepSeek Harness**
 
 ```bash
-npx skills add ciembor/agent-rules-books -a universal
+npx skills add microsoft/skills -a universal
 ```
 
 </details>
@@ -2741,100 +2835,6 @@ extensions:
         serverName: shipswift
         transport: streamable-http
         url: https://api.shipswift.app/mcp
-```
-
-</details>
-
-<a id="microsoft-skills"></a>
-
-### Microsoft SDK skills & agents
-
-[microsoft/skills](https://github.com/microsoft/skills) — `Agent Skills` · ★ 3.3k · Licença: MIT · Funciona com: Todos os clientes
-
-Skills, servidores MCP, agentes personalizados e arquivos Agents.md que orientam agentes de código nos SDKs e plataformas da Microsoft.
-
-**Alternativas:**
-
-- [microsoft/azure-skills](https://github.com/microsoft/azure-skills) (★ 1.7k) — Mesma ideia focada no Azure: skills e configurações de servidor MCP para cenários específicos do Azure.
-
-<details><summary>Instalar</summary>
-
-**Claude Code**
-
-```bash
-npx skills add microsoft/skills -a claude-code -g
-```
-
-**Codex CLI**
-
-```bash
-npx skills add microsoft/skills -a codex -g
-```
-
-**Gemini CLI**
-
-```bash
-npx skills add microsoft/skills -a gemini-cli -g
-```
-
-**Cursor**
-
-```bash
-npx skills add microsoft/skills -a cursor -g
-```
-
-**VS Code (Copilot)**
-
-```bash
-npx skills add microsoft/skills -a github-copilot -g
-```
-
-**OpenCode**
-
-```bash
-npx skills add microsoft/skills -a opencode -g
-```
-
-**Cline**
-
-```bash
-npx skills add microsoft/skills -a cline -g
-```
-
-**Windsurf**
-
-```bash
-npx skills add microsoft/skills -a windsurf -g
-```
-
-**Zed**
-
-```bash
-npx skills add microsoft/skills -a zed -g
-```
-
-**Goose**
-
-```bash
-npx skills add microsoft/skills -a goose -g
-```
-
-**Kiro**
-
-```bash
-npx skills add microsoft/skills -a kiro-cli -g
-```
-
-**Roo Code**
-
-```bash
-npx skills add microsoft/skills -a roo -g
-```
-
-**DeepSeek Harness**
-
-```bash
-npx skills add microsoft/skills -a universal
 ```
 
 </details>
@@ -3870,7 +3870,7 @@ extensions:
 
 ### Microsoft Hypervelocity Engineering
 
-[microsoft/hve-core](https://github.com/microsoft/hve-core) — `Agent Skills` · ★ 1.6k · Licença: MIT · Funciona com: Todos os clientes
+[microsoft/hve-core](https://github.com/microsoft/hve-core) — `Agent Skills` · ★ 1.7k · Licença: MIT · Funciona com: Todos os clientes
 
 Coleção oficial da Microsoft de skills, prompts e agentes de engenharia cobrindo acessibilidade, revisão de código, fundamentos de ciência de dados, DataOps e design de avaliação.
 
@@ -3956,101 +3956,11 @@ npx skills add microsoft/hve-core -a universal
 
 </details>
 
-<a id="paper2code"></a>
-
-### Paper-to-code skill
-
-[PrathamLearnsToCode/paper2code](https://github.com/PrathamLearnsToCode/paper2code) — `Agent Skills` · ★ 1.6k · Licença: MIT · Funciona com: Todos os clientes
-
-Skill de agente focada em transformar qualquer artigo do arXiv em uma implementação de código funcional.
-
-<details><summary>Instalar</summary>
-
-**Claude Code**
-
-```bash
-npx skills add PrathamLearnsToCode/paper2code -a claude-code -g
-```
-
-**Codex CLI**
-
-```bash
-npx skills add PrathamLearnsToCode/paper2code -a codex -g
-```
-
-**Gemini CLI**
-
-```bash
-npx skills add PrathamLearnsToCode/paper2code -a gemini-cli -g
-```
-
-**Cursor**
-
-```bash
-npx skills add PrathamLearnsToCode/paper2code -a cursor -g
-```
-
-**VS Code (Copilot)**
-
-```bash
-npx skills add PrathamLearnsToCode/paper2code -a github-copilot -g
-```
-
-**OpenCode**
-
-```bash
-npx skills add PrathamLearnsToCode/paper2code -a opencode -g
-```
-
-**Cline**
-
-```bash
-npx skills add PrathamLearnsToCode/paper2code -a cline -g
-```
-
-**Windsurf**
-
-```bash
-npx skills add PrathamLearnsToCode/paper2code -a windsurf -g
-```
-
-**Zed**
-
-```bash
-npx skills add PrathamLearnsToCode/paper2code -a zed -g
-```
-
-**Goose**
-
-```bash
-npx skills add PrathamLearnsToCode/paper2code -a goose -g
-```
-
-**Kiro**
-
-```bash
-npx skills add PrathamLearnsToCode/paper2code -a kiro-cli -g
-```
-
-**Roo Code**
-
-```bash
-npx skills add PrathamLearnsToCode/paper2code -a roo -g
-```
-
-**DeepSeek Harness**
-
-```bash
-npx skills add PrathamLearnsToCode/paper2code -a universal
-```
-
-</details>
-
 <a id="ros-mcp-server"></a>
 
 ### Connect AI models to ROS robots
 
-[robotmcp/ros-mcp-server](https://github.com/robotmcp/ros-mcp-server) — `Servidor MCP` · ★ 1.5k · Licença: Apache-2.0 · Funciona com: Todos os clientes
+[robotmcp/ros-mcp-server](https://github.com/robotmcp/ros-mcp-server) — `Servidor MCP` · ★ 1.6k · Licença: Apache-2.0 · Funciona com: Todos os clientes
 
 Conecta modelos de IA a robôs ROS para desenvolvimento de robótica.
 
@@ -4223,6 +4133,96 @@ extensions:
         args: ["ros-mcp"]
         env: {}
         cwd: !!js process.cwd()
+```
+
+</details>
+
+<a id="paper2code"></a>
+
+### Paper-to-code skill
+
+[PrathamLearnsToCode/paper2code](https://github.com/PrathamLearnsToCode/paper2code) — `Agent Skills` · ★ 1.6k · Licença: MIT · Funciona com: Todos os clientes
+
+Skill de agente focada em transformar qualquer artigo do arXiv em uma implementação de código funcional.
+
+<details><summary>Instalar</summary>
+
+**Claude Code**
+
+```bash
+npx skills add PrathamLearnsToCode/paper2code -a claude-code -g
+```
+
+**Codex CLI**
+
+```bash
+npx skills add PrathamLearnsToCode/paper2code -a codex -g
+```
+
+**Gemini CLI**
+
+```bash
+npx skills add PrathamLearnsToCode/paper2code -a gemini-cli -g
+```
+
+**Cursor**
+
+```bash
+npx skills add PrathamLearnsToCode/paper2code -a cursor -g
+```
+
+**VS Code (Copilot)**
+
+```bash
+npx skills add PrathamLearnsToCode/paper2code -a github-copilot -g
+```
+
+**OpenCode**
+
+```bash
+npx skills add PrathamLearnsToCode/paper2code -a opencode -g
+```
+
+**Cline**
+
+```bash
+npx skills add PrathamLearnsToCode/paper2code -a cline -g
+```
+
+**Windsurf**
+
+```bash
+npx skills add PrathamLearnsToCode/paper2code -a windsurf -g
+```
+
+**Zed**
+
+```bash
+npx skills add PrathamLearnsToCode/paper2code -a zed -g
+```
+
+**Goose**
+
+```bash
+npx skills add PrathamLearnsToCode/paper2code -a goose -g
+```
+
+**Kiro**
+
+```bash
+npx skills add PrathamLearnsToCode/paper2code -a kiro-cli -g
+```
+
+**Roo Code**
+
+```bash
+npx skills add PrathamLearnsToCode/paper2code -a roo -g
+```
+
+**DeepSeek Harness**
+
+```bash
+npx skills add PrathamLearnsToCode/paper2code -a universal
 ```
 
 </details>
@@ -4427,7 +4427,7 @@ Executa com segurança código gerado por LLM em contêineres isolados, em 7 lin
 **Alternativas:**
 
 - [taybenlor/runno](https://github.com/taybenlor/runno) (★ 774) — Executa código em um sandbox WebAssembly no navegador, o Runno.
-- [formulahendry/mcp-server-code-runner](https://github.com/formulahendry/mcp-server-code-runner) (★ 241) — Executa código em várias linguagens de programação via a extensão Code Runner.
+- [formulahendry/mcp-server-code-runner](https://github.com/formulahendry/mcp-server-code-runner) (★ 240) — Executa código em várias linguagens de programação via a extensão Code Runner.
 
 <details><summary>Instalar</summary>
 
@@ -4795,7 +4795,7 @@ extensions:
 
 ### Sentry MCP
 
-[Sentry MCP](https://github.com/getsentry/sentry-mcp) — `Servidor MCP` · ★ 977 · Licença: ver repo · Funciona com: Todos os clientes
+[Sentry MCP](https://github.com/getsentry/sentry-mcp) — `Servidor MCP` · ★ 990 · Licença: ver repo · Funciona com: Todos os clientes
 
 Consulte issues, eventos, traces e releases do Sentry pelo agente; login OAuth no endpoint remoto.
 
@@ -4957,7 +4957,7 @@ extensions:
 
 ### Next.js development tools
 
-[vercel/next-devtools-mcp](https://github.com/vercel/next-devtools-mcp) — `Servidor MCP` · ★ 835 · Licença: ver repo · Funciona com: Todos os clientes
+[vercel/next-devtools-mcp](https://github.com/vercel/next-devtools-mcp) — `Servidor MCP` · ★ 836 · Licença: ver repo · Funciona com: Todos os clientes
 
 Servidor de ferramentas de desenvolvimento do Next.js com transporte stdio.
 
@@ -5146,7 +5146,7 @@ extensions:
 
 ### Public tunnels for localhost services
 
-[rustunnel](https://github.com/joaoh82/rustunnel) — `Servidor MCP` · ★ 667 · Licença: AGPL-3.0 · Funciona com: Todos os clientes
+[rustunnel](https://github.com/joaoh82/rustunnel) — `Servidor MCP` · ★ 669 · Licença: AGPL-3.0 · Funciona com: Todos os clientes
 
 Dá a agentes URLs públicas HTTPS/TCP/UDP para qualquer serviço local; é open source e pode ser auto-hospedado.
 
@@ -5347,11 +5347,34 @@ extensions:
 
 </details>
 
+<a id="dsh-dsh-skills-manager"></a>
+
+### Manage skills from a settings panel
+
+[MichengAI/dsh-skills-manager](https://github.com/MichengAI/dsh-skills-manager) — `Plugin nativo` · ★ 650 · Licença: Apache-2.0 · Funciona com: DeepSeek Harness apenas
+
+Gerencia skills locais do DeepSeek Harness pela tela de Configurações e exibe as skills de Agente compartilhadas pela equipe como itens somente leitura.
+
+**Alternativas:**
+
+- [minivv/dsh-agent-skills](https://github.com/minivv/dsh-agent-skills) (★ 17) — Também navega e ativa/desativa skills vindas de Codex, OpenCode, Gemini e diretórios personalizados
+- [Fishquito7/dsh-skill-mcp-panel](https://github.com/Fishquito7/dsh-skill-mcp-panel) (★ 297) — Adiciona CRUD de servidores MCP (stdio/HTTP) com testes de conexão, ocultação de segredos e migração em lote
+
+<details><summary>Instalar</summary>
+
+**DeepSeek Harness**
+
+```bash
+dsh plugin --profile web add github:MichengAI/dsh-skills-manager
+```
+
+</details>
+
 <a id="touchdesigner-mcp"></a>
 
 ### Control TouchDesigner projects
 
-[8beeeaaat/touchdesigner-mcp](https://github.com/8beeeaaat/touchdesigner-mcp) — `Servidor MCP` · ★ 642 · Licença: MIT · Funciona com: Todos os clientes
+[8beeeaaat/touchdesigner-mcp](https://github.com/8beeeaaat/touchdesigner-mcp) — `Servidor MCP` · ★ 649 · Licença: MIT · Funciona com: Todos os clientes
 
 Controla e opera projetos do TouchDesigner por meio de agentes de IA.
 
@@ -5536,42 +5559,19 @@ extensions:
 
 </details>
 
-<a id="dsh-dsh-skills-manager"></a>
-
-### Manage skills from a settings panel
-
-[MichengAI/dsh-skills-manager](https://github.com/MichengAI/dsh-skills-manager) — `Plugin nativo` · ★ 631 · Licença: Apache-2.0 · Funciona com: DeepSeek Harness apenas
-
-Gerencia skills locais do DeepSeek Harness pela tela de Configurações e exibe as skills de Agente compartilhadas pela equipe como itens somente leitura.
-
-**Alternativas:**
-
-- [minivv/dsh-agent-skills](https://github.com/minivv/dsh-agent-skills) (★ 17) — Também navega e ativa/desativa skills vindas de Codex, OpenCode, Gemini e diretórios personalizados
-- [Fishquito7/dsh-skill-mcp-panel](https://github.com/Fishquito7/dsh-skill-mcp-panel) (★ 292) — Adiciona CRUD de servidores MCP (stdio/HTTP) com testes de conexão, ocultação de segredos e migração em lote
-
-<details><summary>Instalar</summary>
-
-**DeepSeek Harness**
-
-```bash
-dsh plugin --profile web add github:MichengAI/dsh-skills-manager
-```
-
-</details>
-
 <a id="godot-mcp"></a>
 
 ### Godot 4.x engine control
 
-[Godot MCP](https://github.com/tugcantopaloglu/godot-mcp) — `Servidor MCP` · ★ 546 · Licença: MIT · Funciona com: Todos os clientes
+[Godot MCP](https://github.com/tugcantopaloglu/godot-mcp) — `Servidor MCP` · ★ 554 · Licença: MIT · Funciona com: Todos os clientes
 
 Controle completo do motor Godot 4.x com 165 ferramentas para desenvolvimento de jogos guiado por IA.
 
 **Alternativas:**
 
 - [tomyud1/godot-mcp/tree/main/mcp-server](https://github.com/tomyud1/godot-mcp/tree/main/mcp-server) — Controla o editor Godot a partir da IA para integração com o motor Godot.
-- [HaD0Yun/godot-mcp](https://github.com/HaD0Yun/godot-mcp) (★ 276) — Mais de 95 ferramentas para o Godot Engine, com suporte a LSP, DAP e capturas de tela.
-- [Glade-tool/glade-mcp](https://github.com/Glade-tool/glade-mcp) (★ 199) — Controla tanto o editor Unity quanto o Godot: cenas, scripts, física e materiais.
+- [HaD0Yun/godot-mcp](https://github.com/HaD0Yun/godot-mcp) (★ 277) — Mais de 95 ferramentas para o Godot Engine, com suporte a LSP, DAP e capturas de tela.
+- [Glade-tool/glade-mcp](https://github.com/Glade-tool/glade-mcp) (★ 197) — Controla tanto o editor Unity quanto o Godot: cenas, scripts, física e materiais.
 
 <details><summary>Instalar</summary>
 
@@ -5758,7 +5758,7 @@ extensions:
 
 ### AI-powered E2E testing, 10 platforms
 
-[ai-dashboad/flutter-skill](https://github.com/ai-dashboad/flutter-skill) — `Servidor MCP` · ★ 415 · Licença: MIT · Funciona com: Todos os clientes
+[ai-dashboad/flutter-skill](https://github.com/ai-dashboad/flutter-skill) — `Servidor MCP` · ★ 417 · Licença: MIT · Funciona com: Todos os clientes
 
 Testes E2E com IA para 10 plataformas, com 253 ferramentas, sem exigir código de teste.
 
@@ -6136,7 +6136,7 @@ extensions:
 
 ### RStudio AI assistant connection
 
-[ClaudeR - RStudio MCP Server](https://github.com/IMNMV/ClaudeR) — `Servidor MCP` · ★ 378 · Licença: ver repo · Funciona com: Todos os clientes
+[ClaudeR - RStudio MCP Server](https://github.com/IMNMV/ClaudeR) — `Servidor MCP` · ★ 381 · Licença: ver repo · Funciona com: Todos os clientes
 
 Conecta o RStudio a assistentes de IA para codificação interativa em R e análise de dados.
 
@@ -6317,7 +6317,7 @@ extensions:
 
 ### Website QA audits
 
-[squirrelscan](https://github.com/squirrelscan/squirrelscan) — `Servidor MCP` · ★ 339 · Licença: MIT · Funciona com: Todos os clientes
+[squirrelscan](https://github.com/squirrelscan/squirrelscan) — `Servidor MCP` · ★ 344 · Licença: MIT · Funciona com: Todos os clientes
 
 QA de sites para agentes de código: audita SEO, performance, segurança e acessibilidade.
 
@@ -6483,7 +6483,7 @@ extensions:
 
 ### Full Postman platform access
 
-[Postman MCP Server](https://github.com/postmanlabs/postman-mcp-server) — `Servidor MCP` · ★ 335 · Licença: Apache-2.0 · Funciona com: Todos os clientes
+[Postman MCP Server](https://github.com/postmanlabs/postman-mcp-server) — `Servidor MCP` · ★ 337 · Licença: Apache-2.0 · Funciona com: Todos os clientes
 
 Servidor oficial que dá a agentes de IA acesso confiável a toda a plataforma Postman; exige POSTMAN_API_KEY.
 
@@ -6716,7 +6716,7 @@ dsh plugin --profile web add github:hust-open-atom-club/oh-dsh
 
 ### Expose GraphQL operations as tools
 
-[Apollo MCP Server](https://github.com/apollographql/apollo-mcp-server) — `Servidor MCP` · ★ 323 · Licença: MIT · Funciona com: Todos os clientes
+[Apollo MCP Server](https://github.com/apollographql/apollo-mcp-server) — `Servidor MCP` · ★ 324 · Licença: MIT · Funciona com: Todos os clientes
 
 Servidor oficial da Apollo que expõe operações GraphQL como ferramentas para modelos de IA.
 
@@ -6921,7 +6921,7 @@ extensions:
 
 ### LLM app tracing and evaluation
 
-[Opik MCP Server](https://github.com/comet-ml/opik-mcp) — `Servidor MCP` · ★ 227 · Licença: Apache-2.0 · Funciona com: Todos os clientes
+[Opik MCP Server](https://github.com/comet-ml/opik-mcp) — `Servidor MCP` · ★ 226 · Licença: Apache-2.0 · Funciona com: Todos os clientes
 
 Interage com prompts, traces, datasets e métricas do Opik para depurar aplicações de LLM; exige OPIK_API_KEY.
 
@@ -7182,7 +7182,7 @@ dsh plugin --profile web add github:6Mikao9/dsh-wsl-workspace
 
 ### MCP client runtime status panel
 
-[PerryLink/dsh-mcp-panel](https://github.com/PerryLink/dsh-mcp-panel) — `Plugin nativo` · ★ 101 · Licença: Apache-2.0 · Funciona com: DeepSeek Harness apenas
+[PerryLink/dsh-mcp-panel](https://github.com/PerryLink/dsh-mcp-panel) — `Plugin nativo` · ★ 100 · Licença: Apache-2.0 · Funciona com: DeepSeek Harness apenas
 
 Painel de runtime somente leitura para o cliente MCP oficial do DSH: mostra status de conexão, ferramentas registradas, erros e contagem de reconexões pelo comando /mcp e por uma aba de Configurações, com exibição sanitizada e sugestões de patch para ativar/desativar.
 
@@ -7206,7 +7206,7 @@ Converte eventos de sessão, loop do agente, LLM e ciclo de vida de ferramentas 
 
 **Alternativas:**
 
-- [PerryLink/dsh-observe](https://github.com/PerryLink/dsh-observe) (★ 18) — Também exporta traces e métricas sanitizados e bufferizados diretamente para o Langfuse
+- [PerryLink/dsh-observe](https://github.com/PerryLink/dsh-observe) (★ 19) — Também exporta traces e métricas sanitizados e bufferizados diretamente para o Langfuse
 - [xxiaoxiong/dsh-prometheus](https://github.com/xxiaoxiong/dsh-prometheus) (★ 1) — Expõe métricas Prometheus com um dashboard Grafana em um endpoint restrito a loopback por padrão
 
 <details><summary>Instalar</summary>

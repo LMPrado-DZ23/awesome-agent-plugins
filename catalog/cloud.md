@@ -11,8 +11,8 @@
 - [Google Cloud agent development CLI](#agents-cli) — CLI and skills that turn any coding assistant into an expert at creating, evaluating and deploying AI agents o…
 - [Cloudflare MCP servers](#cloudflare-mcp) — Cloudflare's remote MCP servers (Workers bindings, builds, browser rendering, DNS analytics, audit logs…). The…
 - [Microsoft MCP catalog](#microsoft-mcp) — Catalog of official Microsoft MCP servers (Azure, Microsoft 365, dev tools) with links to each implementation.
-- [Grafana dashboards and data](#mcp-grafana) — Official server giving access to Grafana dashboards, data sources, and more.
 - [AWS agent toolkit](#agent-toolkit-for-aws) — Official AWS-supported MCP servers, skills and plugins that help AI agents build and operate on AWS.
+- [Grafana dashboards and data](#mcp-grafana) — Official server giving access to Grafana dashboards, data sources, and more.
 - [Cloudflare agent skills](#cloudflare-skills) — Skills that teach coding agents how to build applications and infrastructure on Cloudflare's platform.
 - [Supabase MCP](#supabase-mcp) — Manage Supabase projects from the agent: tables, SQL, migrations, edge functions, logs and docs. Supports read…
 - [FHIR healthcare data platform](#medplum-mcp) — Securely accesses and manages FHIR healthcare data stored in Medplum.
@@ -211,13 +211,13 @@ extensions:
 
 ### Query databases via saved connections
 
-[t8y2/dbx](https://github.com/t8y2/dbx) — `MCP server` · ★ 32k · License: Apache-2.0 · Works with: All clients
+[t8y2/dbx](https://github.com/t8y2/dbx) — `MCP server` · ★ 33k · License: Apache-2.0 · Works with: All clients
 
 Queries databases from AI agents using connections already configured in DBX.
 
 **Alternatives:**
 
-- [DBHub](https://github.com/bytebase/dbhub) (★ 4.0k) — Minimal, token-efficient server for PostgreSQL, MySQL, SQL Server, SQLite, and MariaDB.
+- [DBHub](https://github.com/bytebase/dbhub) (★ 4.1k) — Minimal, token-efficient server for PostgreSQL, MySQL, SQL Server, SQLite, and MariaDB.
 
 <details><summary>Install</summary>
 
@@ -758,6 +758,96 @@ extensions:
 
 Catalog of official Microsoft MCP servers (Azure, Microsoft 365, dev tools) with links to each implementation.
 
+<a id="agent-toolkit-for-aws"></a>
+
+### AWS agent toolkit
+
+[aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) — `Agent Skills` · ★ 3.8k · License: Apache-2.0 · Works with: All clients
+
+Official AWS-supported MCP servers, skills and plugins that help AI agents build and operate on AWS.
+
+<details><summary>Install</summary>
+
+**Claude Code**
+
+```bash
+npx skills add aws/agent-toolkit-for-aws -a claude-code -g
+```
+
+**Codex CLI**
+
+```bash
+npx skills add aws/agent-toolkit-for-aws -a codex -g
+```
+
+**Gemini CLI**
+
+```bash
+npx skills add aws/agent-toolkit-for-aws -a gemini-cli -g
+```
+
+**Cursor**
+
+```bash
+npx skills add aws/agent-toolkit-for-aws -a cursor -g
+```
+
+**VS Code (Copilot)**
+
+```bash
+npx skills add aws/agent-toolkit-for-aws -a github-copilot -g
+```
+
+**OpenCode**
+
+```bash
+npx skills add aws/agent-toolkit-for-aws -a opencode -g
+```
+
+**Cline**
+
+```bash
+npx skills add aws/agent-toolkit-for-aws -a cline -g
+```
+
+**Windsurf**
+
+```bash
+npx skills add aws/agent-toolkit-for-aws -a windsurf -g
+```
+
+**Zed**
+
+```bash
+npx skills add aws/agent-toolkit-for-aws -a zed -g
+```
+
+**Goose**
+
+```bash
+npx skills add aws/agent-toolkit-for-aws -a goose -g
+```
+
+**Kiro**
+
+```bash
+npx skills add aws/agent-toolkit-for-aws -a kiro-cli -g
+```
+
+**Roo Code**
+
+```bash
+npx skills add aws/agent-toolkit-for-aws -a roo -g
+```
+
+**DeepSeek Harness**
+
+```bash
+npx skills add aws/agent-toolkit-for-aws -a universal
+```
+
+</details>
+
 <a id="mcp-grafana"></a>
 
 ### Grafana dashboards and data
@@ -1055,101 +1145,11 @@ extensions:
 
 </details>
 
-<a id="agent-toolkit-for-aws"></a>
-
-### AWS agent toolkit
-
-[aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) — `Agent Skills` · ★ 3.6k · License: Apache-2.0 · Works with: All clients
-
-Official AWS-supported MCP servers, skills and plugins that help AI agents build and operate on AWS.
-
-<details><summary>Install</summary>
-
-**Claude Code**
-
-```bash
-npx skills add aws/agent-toolkit-for-aws -a claude-code -g
-```
-
-**Codex CLI**
-
-```bash
-npx skills add aws/agent-toolkit-for-aws -a codex -g
-```
-
-**Gemini CLI**
-
-```bash
-npx skills add aws/agent-toolkit-for-aws -a gemini-cli -g
-```
-
-**Cursor**
-
-```bash
-npx skills add aws/agent-toolkit-for-aws -a cursor -g
-```
-
-**VS Code (Copilot)**
-
-```bash
-npx skills add aws/agent-toolkit-for-aws -a github-copilot -g
-```
-
-**OpenCode**
-
-```bash
-npx skills add aws/agent-toolkit-for-aws -a opencode -g
-```
-
-**Cline**
-
-```bash
-npx skills add aws/agent-toolkit-for-aws -a cline -g
-```
-
-**Windsurf**
-
-```bash
-npx skills add aws/agent-toolkit-for-aws -a windsurf -g
-```
-
-**Zed**
-
-```bash
-npx skills add aws/agent-toolkit-for-aws -a zed -g
-```
-
-**Goose**
-
-```bash
-npx skills add aws/agent-toolkit-for-aws -a goose -g
-```
-
-**Kiro**
-
-```bash
-npx skills add aws/agent-toolkit-for-aws -a kiro-cli -g
-```
-
-**Roo Code**
-
-```bash
-npx skills add aws/agent-toolkit-for-aws -a roo -g
-```
-
-**DeepSeek Harness**
-
-```bash
-npx skills add aws/agent-toolkit-for-aws -a universal
-```
-
-</details>
-
 <a id="cloudflare-skills"></a>
 
 ### Cloudflare agent skills
 
-[cloudflare/skills](https://github.com/cloudflare/skills) — `Agent Skills` · ★ 3.5k · License: Apache-2.0 · Works with: All clients
+[cloudflare/skills](https://github.com/cloudflare/skills) — `Agent Skills` · ★ 3.6k · License: Apache-2.0 · Works with: All clients
 
 Skills that teach coding agents how to build applications and infrastructure on Cloudflare's platform.
 
@@ -3049,7 +3049,7 @@ extensions:
 
 ### Query ClickHouse clusters
 
-[ClickHouse](https://github.com/ClickHouse/mcp-clickhouse) — `MCP server` · ★ 918 · License: Apache-2.0 · Works with: All clients
+[ClickHouse](https://github.com/ClickHouse/mcp-clickhouse) — `MCP server` · ★ 921 · License: Apache-2.0 · Works with: All clients
 
 Official server for querying and exploring ClickHouse clusters and chDB.
 
@@ -3274,7 +3274,7 @@ extensions:
 
 ### Proxmox VE management
 
-[ProxmoxMCP-Plus](https://github.com/RekklesNA/ProxmoxMCP-Plus) — `MCP server` · ★ 675 · License: MIT · Works with: All clients
+[ProxmoxMCP-Plus](https://github.com/RekklesNA/ProxmoxMCP-Plus) — `MCP server` · ★ 684 · License: MIT · Works with: All clients
 
 Manages Proxmox VE VMs, LXCs, snapshots, backups, storage, and cluster operations.
 
@@ -3508,7 +3508,7 @@ extensions:
 
 ### Neon serverless Postgres management
 
-[Neon](https://github.com/neondatabase/mcp-server-neon) — `MCP server` · ★ 666 · License: MIT · Works with: All clients
+[Neon](https://github.com/neondatabase/mcp-server-neon) — `MCP server` · ★ 670 · License: MIT · Works with: All clients
 
 Official server for managing Neon projects and Lakebase Postgres databases; needs an Authorization token.
 
@@ -3911,7 +3911,7 @@ extensions:
 
 ### MotherDuck SQL analytics
 
-[motherduckdb/mcp-server-motherduck](https://github.com/motherduckdb/mcp-server-motherduck) — `MCP server` · ★ 545 · License: MIT · Works with: All clients
+[motherduckdb/mcp-server-motherduck](https://github.com/motherduckdb/mcp-server-motherduck) — `MCP server` · ★ 547 · License: MIT · Works with: All clients
 
 SQL analytics and data engineering for AI assistants and IDEs via MotherDuck; needs a MOTHERDUCK_TOKEN.
 
@@ -4145,7 +4145,7 @@ extensions:
 
 ### Prometheus metrics and PromQL
 
-[Prometheus MCP Server](https://github.com/pab1it0/prometheus-mcp-server) — `MCP server` · ★ 526 · License: MIT · Works with: All clients
+[Prometheus MCP Server](https://github.com/pab1it0/prometheus-mcp-server) — `MCP server` · ★ 527 · License: MIT · Works with: All clients
 
 Provides Prometheus metrics access and PromQL query execution for AI assistants.
 
@@ -4442,7 +4442,7 @@ extensions:
 
 ### AI-driven Kubernetes deployment
 
-[vfarcic/dot-ai](https://github.com/vfarcic/dot-ai) — `MCP server` · ★ 340 · License: MIT · Works with: All clients
+[vfarcic/dot-ai](https://github.com/vfarcic/dot-ai) — `MCP server` · ★ 338 · License: MIT · Works with: All clients
 
 AI-powered development platform for Kubernetes deployments and intelligent automation.
 
@@ -4631,7 +4631,7 @@ extensions:
 
 ### Elasticsearch queries
 
-[cr7258/elasticsearch-mcp-server](https://github.com/cr7258/elasticsearch-mcp-server) — `MCP server` · ★ 322 · License: Apache-2.0 · Works with: All clients
+[cr7258/elasticsearch-mcp-server](https://github.com/cr7258/elasticsearch-mcp-server) — `MCP server` · ★ 324 · License: Apache-2.0 · Works with: All clients
 
 Interacts with Elasticsearch for search and analytics; needs an ELASTICSEARCH_API_KEY or password.
 
@@ -5063,7 +5063,7 @@ extensions:
 
 ### Enterprise PostgreSQL with hybrid search
 
-[pgEdge/pgedge-postgres-mcp](https://github.com/pgEdge/pgedge-postgres-mcp) — `MCP server` · ★ 251 · License: PostgreSQL · Works with: All clients
+[pgEdge/pgedge-postgres-mcp](https://github.com/pgEdge/pgedge-postgres-mcp) — `MCP server` · ★ 253 · License: PostgreSQL · Works with: All clients
 
 Enterprise PostgreSQL server with natural-language queries, hybrid search (pgvector plus BM25), and a web UI.
 
@@ -5268,7 +5268,7 @@ extensions:
 
 ### VictoriaMetrics integration
 
-[VictoriaMetrics/mcp-victoriametrics](https://github.com/VictoriaMetrics/mcp-victoriametrics) — `MCP server` · ★ 248 · License: Apache-2.0 · Works with: All clients
+[VictoriaMetrics/mcp-victoriametrics](https://github.com/VictoriaMetrics/mcp-victoriametrics) — `MCP server` · ★ 251 · License: Apache-2.0 · Works with: All clients
 
 Integrates with the VictoriaMetrics API and documentation; needs a VictoriaMetrics bearer token.
 
