@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../../../schema/entry.schema.json
+id: lead-scorer-mcp
+name: Lead Scorer MCP
+url: https://lead-scorer.com/mcp-server
+type: mcp-server
+category: integrations
+license: null
+tags: [crm, sales, marketing, linkedin]
+description:
+  en: Connects an AI agent to a Lead Scorer workspace via OAuth to monitor posts and comments, schedule approved LinkedIn content, score leads and track sales opportunities.
+  pt: Conecta um agente de IA ao espaço de trabalho do Lead Scorer via OAuth para acompanhar publicações e comentários, agendar conteúdo aprovado no LinkedIn, pontuar leads e acompanhar oportunidades de venda.
+mcp:
+  name: lead-scorer
+  http:
+    url: https://mcp.lead-scorer.com/mcp

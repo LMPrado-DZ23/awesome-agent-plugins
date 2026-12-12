@@ -50,6 +50,7 @@
 - [Responsible AI-origin analysis rules](#responsible-ai-origin-analysis) — Permanent project instruction (Portuguese) for any agent: never treat one pattern as proof of AI authorship, s…
 - [AI Origin Analysis](#ai-origin-analysis) — Skill for assessing whether text, code or a repository may have been AI-generated without treating style as pr…
 - [Clean AI traces from Russian text](#dsh-humanizer-ru-dsh) — Cleans AI traces from Russian text: finds chatbot copy-paste artefacts from major AI tools, strips hidden zero…
+- [Lead Scorer Outreach Skills](#lead-scorer-skills) — A publisher-maintained pack of 32 skills for a connected Lead Scorer workspace, including CRM hygiene audits, …
 
 <a id="superpowers"></a>
 
@@ -3068,6 +3069,96 @@ Cleans AI traces from Russian text: finds chatbot copy-paste artefacts from majo
 
 ```bash
 dsh plugin --profile web add github:Vladimir-Human/humanizer-ru#path:/dsh
+```
+
+</details>
+
+<a id="lead-scorer-skills"></a>
+
+### Lead Scorer Outreach Skills
+
+[Lead Scorer Outreach Skills](https://github.com/nymphar-ai/lead-scorer-plugin) — `Agent Skills` · License: see repo · Works with: All clients
+
+A publisher-maintained pack of 32 skills for a connected Lead Scorer workspace, including CRM hygiene audits, editorial calendars, prospect qualification and reply review.
+
+<details><summary>Install</summary>
+
+**Claude Code**
+
+```bash
+npx skills add nymphar-ai/lead-scorer-plugin -a claude-code -g
+```
+
+**Codex CLI**
+
+```bash
+npx skills add nymphar-ai/lead-scorer-plugin -a codex -g
+```
+
+**Gemini CLI**
+
+```bash
+npx skills add nymphar-ai/lead-scorer-plugin -a gemini-cli -g
+```
+
+**Cursor**
+
+```bash
+npx skills add nymphar-ai/lead-scorer-plugin -a cursor -g
+```
+
+**VS Code (Copilot)**
+
+```bash
+npx skills add nymphar-ai/lead-scorer-plugin -a github-copilot -g
+```
+
+**OpenCode**
+
+```bash
+npx skills add nymphar-ai/lead-scorer-plugin -a opencode -g
+```
+
+**Cline**
+
+```bash
+npx skills add nymphar-ai/lead-scorer-plugin -a cline -g
+```
+
+**Windsurf**
+
+```bash
+npx skills add nymphar-ai/lead-scorer-plugin -a windsurf -g
+```
+
+**Zed**
+
+```bash
+npx skills add nymphar-ai/lead-scorer-plugin -a zed -g
+```
+
+**Goose**
+
+```bash
+npx skills add nymphar-ai/lead-scorer-plugin -a goose -g
+```
+
+**Kiro**
+
+```bash
+npx skills add nymphar-ai/lead-scorer-plugin -a kiro-cli -g
+```
+
+**Roo Code**
+
+```bash
+npx skills add nymphar-ai/lead-scorer-plugin -a roo -g
+```
+
+**DeepSeek Harness**
+
+```bash
+npx skills add nymphar-ai/lead-scorer-plugin -a universal
 ```
 
 </details>
