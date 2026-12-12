@@ -12,6 +12,7 @@
 - [Proactive per-provider rate limiting](#dsh-dsh-rate-limiter) — Queues requests that would exceed a per-provider token-bucket rate limit before they are sent, preventing upst…
 - [Per-session usage and cost dashboard](#dsh-dsh-usage-dashboard-plus) — Shows DeepSeek balance and estimated daily spend, merges external vision-call records, and adds a per-session …
 - [Multi-provider quota auto-discovery](#dsh-dsh-quota-panel) — Bottom-right capsule that auto-discovers every configured provider (DeepSeek, OpenRouter, SiliconFlow, GLM, on…
+- [Work Address Agent Tracker](#work-address-agent-tracker) — Records supported coding-agent session time by client project for Work Address reports.
 
 <a id="dsh-dsh-context"></a>
 
@@ -179,3 +180,11 @@ dsh plugin --profile web add github:wenzetan/dsh-quota-panel
 ```
 
 </details>
+
+<a id="work-address-agent-tracker"></a>
+
+### Work Address Agent Tracker
+
+[Work Address Agent Tracker](https://github.com/work-address/dashboard/tree/main/packages/agent-tracker) — `Developer tool` · License: MIT · Works with: —
+
+Records supported coding-agent session time by client project for Work Address reports.

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 589,
+ "count": 590,
  "clients": {
   "claude-code": {
    "name": "Claude Code",
@@ -19398,6 +19398,23 @@
    "origin": {
     "list": "mcp-registry",
     "ref": "io.github.ykarapazar/word-mcp-live"
+   }
+  },
+  {
+   "id": "work-address-agent-tracker",
+   "name": "Work Address Agent Tracker",
+   "url": "https://github.com/work-address/dashboard/tree/main/packages/agent-tracker",
+   "type": "tool",
+   "category": "usage",
+   "license": "MIT",
+   "tags": [
+    "time-tracking",
+    "sessions",
+    "reporting"
+   ],
+   "description": {
+    "en": "Records supported coding-agent session time by client project for Work Address reports.",
+    "pt": "Registra a duração das sessões de agentes de programação compatíveis por projeto de cliente para os relatórios do Work Address."
    }
   },
   {
