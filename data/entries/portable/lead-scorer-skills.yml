@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../../schema/entry.schema.json
+id: lead-scorer-skills
+name: Lead Scorer Outreach Skills
+url: https://github.com/nymphar-ai/lead-scorer-plugin
+type: skill-pack
+category: skills
+license: null
+tags: [crm, sales, marketing, linkedin]
+description:
+  en: A publisher-maintained pack of 32 skills for a connected Lead Scorer workspace, including CRM hygiene audits, editorial calendars, prospect qualification and reply review.
+  pt: Pacote de 32 skills mantido pela equipe do Lead Scorer para auditar dados do CRM, montar calendários editoriais, qualificar contatos e revisar respostas com o espaço de trabalho conectado.
+skill:
+  source: nymphar-ai/lead-scorer-plugin

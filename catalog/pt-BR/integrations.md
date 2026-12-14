@@ -60,6 +60,7 @@
 - [Build walkerOS event pipelines](#walkeros-mcp) — Constrói, valida, simula e implanta pipelines de eventos do walkerOS; exige WALKEROS_TOKEN.
 - [Commerce preflight checks](#agent-safe-pipeline-commerce-mcp) — Verificações prévias de comércio, autorização D365 e evidências e relatórios assinados, sem escritas em market…
 - [Desktop pet status bridge](#dsh-openpets-dsh) — Conecta o status do ciclo de vida do harness, erros e pedidos de aprovação a um companheiro de desktop OpenPet…
+- [Lead Scorer MCP](#lead-scorer-mcp) — Conecta um agente de IA ao espaço de trabalho do Lead Scorer via OAuth para acompanhar publicações e comentári…
 - [Market data across 100+ exchanges](#ccxt-mcp) — Servidor oficial do CCXT para dados de mercado e negociação em mais de 100 exchanges de cripto e mercados de p…
 - [Mindwtr task automation](#mindwtr-mcp-server) — Automação de tarefas e projetos para dados locais e auto-hospedados do Mindwtr Cloud, somente leitura por padr…
 - [PostHog product analytics](#posthog-mcp) — Servidor oficial do PostHog para analytics de produto, feature flags e experimentos; exige token de Authorizat…
@@ -9092,6 +9093,168 @@ Conecta o status do ciclo de vida do harness, erros e pedidos de aprovação a u
 
 ```bash
 dsh plugin --profile web add github:alvinunreal/openpets#path:/packages/dsh
+```
+
+</details>
+
+<a id="lead-scorer-mcp"></a>
+
+### Lead Scorer MCP
+
+[Lead Scorer MCP](https://lead-scorer.com/mcp-server) — `Servidor MCP` · Licença: ver repo · Funciona com: Todos os clientes
+
+Conecta um agente de IA ao espaço de trabalho do Lead Scorer via OAuth para acompanhar publicações e comentários, agendar conteúdo aprovado no LinkedIn, pontuar leads e acompanhar oportunidades de venda.
+
+<details><summary>Instalar</summary>
+
+**Claude Code**
+
+```bash
+claude mcp add --transport http lead-scorer https://mcp.lead-scorer.com/mcp
+```
+
+**Codex CLI**
+
+```bash
+codex mcp add lead-scorer --url https://mcp.lead-scorer.com/mcp
+```
+
+**Gemini CLI**
+
+```bash
+gemini mcp add --transport http lead-scorer https://mcp.lead-scorer.com/mcp
+```
+
+**Cursor** — Arquivo: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "lead-scorer": {
+      "url": "https://mcp.lead-scorer.com/mcp"
+    }
+  }
+}
+```
+
+**VS Code (Copilot)** — Arquivo: `.vscode/mcp.json`
+
+```json
+{
+  "servers": {
+    "lead-scorer": {
+      "type": "http",
+      "url": "https://mcp.lead-scorer.com/mcp"
+    }
+  }
+}
+```
+
+**OpenCode** — Arquivo: `opencode.json`
+
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "lead-scorer": {
+      "type": "remote",
+      "url": "https://mcp.lead-scorer.com/mcp",
+      "enabled": true
+    }
+  }
+}
+```
+
+**Cline** — Arquivo: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
+
+```json
+{
+  "mcpServers": {
+    "lead-scorer": {
+      "type": "streamableHttp",
+      "url": "https://mcp.lead-scorer.com/mcp"
+    }
+  }
+}
+```
+
+**Windsurf** — Arquivo: `~/.codeium/windsurf/mcp_config.json`
+
+```json
+{
+  "mcpServers": {
+    "lead-scorer": {
+      "serverUrl": "https://mcp.lead-scorer.com/mcp"
+    }
+  }
+}
+```
+
+**Zed** — Arquivo: `~/.config/zed/settings.json (or .zed/settings.json)`
+
+```json
+{
+  "context_servers": {
+    "lead-scorer": {
+      "source": "custom",
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.lead-scorer.com/mcp"
+      ]
+    }
+  }
+}
+```
+_Remote server bridged through the mcp-remote stdio proxy._
+
+**Goose** — Arquivo: `~/.config/goose/config.yaml`
+
+```yaml
+extensions:
+  lead-scorer:
+    type: streamable_http
+    uri: https://mcp.lead-scorer.com/mcp
+    enabled: true
+```
+
+**Kiro** — Arquivo: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "lead-scorer": {
+      "type": "streamable-http",
+      "url": "https://mcp.lead-scorer.com/mcp"
+    }
+  }
+}
+```
+
+**Roo Code** — Arquivo: `.roo/mcp.json`
+
+```json
+{
+  "mcpServers": {
+    "lead-scorer": {
+      "type": "streamable-http",
+      "url": "https://mcp.lead-scorer.com/mcp"
+    }
+  }
+}
+```
+
+**DeepSeek Harness** — Arquivo: `lead-scorer.cordis.yml  →  dsh web --patch ./lead-scorer.cordis.yml`
+
+```yaml
+- insert:
+    - id: mcp-lead-scorer
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: lead-scorer
+        transport: streamable-http
+        url: https://mcp.lead-scorer.com/mcp
 ```
 
 </details>
