@@ -14,22 +14,22 @@
 - [Vision bridge for text-only models](#dsh-modlens) — Turns pasted images into structured JSON evidence — OCR, layout, and semantics — so text-only models can under…
 - [Meeting bot and transcripts](#vexa-mcp) — Meeting bot and transcripts for Google Meet, Teams, and Zoom, live or after the fact, with speakers labelled; …
 - [Local video understanding](#claude-real-video-mcp) — Lets an LLM watch a video locally and search everything it has ever watched.
-- [Arcads ad-video generation skills](#arcads-claude-code) — Official Arcads API skill pack for AI-generated ad creatives: cloning ads, building thumbnails, image ads and …
 - [Drive Google Flow video generation](#gflow-cli-mcp) — Drives Google Flow from an agent for Veo video and Imagen image generation.
+- [Arcads ad-video generation skills](#arcads-claude-code) — Official Arcads API skill pack for AI-generated ad creatives: cloning ads, building thumbnails, image ads and …
 - [Natural voice conversations](#voicemode-mcp) — Natural voice conversations for AI assistants via speech-to-text and text-to-speech; needs an OPENAI_API_KEY.
 - [Adobe Photoshop automation](#photoshop-mcp) — 116 tools for controlling Adobe Photoshop, combining generative AI actions with recipes, plus a standalone web…
 - [ComfyUI workflow control](#comfyui-mcp) — Server and Claude Code plugin for ComfyUI: run workflows, generate images, and manage models and VRAM.
 - [Gemini image generation and editing](#nanobanana-mcp-server) — Provides image generation and editing capabilities via Gemini; needs a GEMINI_API_KEY.
-- [Glif's media-generation agent](#glif-mcp-server) — Generates images, video, and audio with Glif's media-generation agent.
 - [AI image generation](#dsh-dsh-imagegen) — Adds text-to-image and image-to-image generation to the DSH Web GUI through a configurable OpenAI-compatible e…
+- [Glif's media-generation agent](#glif-mcp-server) — Generates images, video, and audio with Glif's media-generation agent.
 - [Drive ComfyUI image/video workflows](#dsh-dsh-comfyui) — Drives a local or remote ComfyUI server: tools to run workflows, inspect nodes, and edit graphs, with a templa…
 - [muapi generative media skills](#generative-media-skills) — 73 skills for high-quality multi-modal image, video and audio generation through the muapi API, covering ad cr…
 - [Design-fidelity visual QA](#dsh-dsh-design-qa) — Lets a text-only model judge whether an implementation matches its design mock, via a deepseek_vision tool tha…
 - [Read replies aloud (TTS)](#dsh-dsh-speak) — Announces final replies, approvals, and questions with the system's built-in natural voice on Windows and macO…
 - [TTS/ASR utility toolkit](#dsh-dsh-voice) — A voice utility toolkit: free edge-tts speech synthesis, OpenAI-compatible ASR transcription, a voice list, ba…
 - [UI sound effects and alerts](#dsh-dsh-plugin-uisfx) — Adds semantic UI sound effects for task start, success, and failure, plus per-button cues, with 12 sound packs…
-- [Screenshot capture into composer](#dsh-dsh-plugin-appshot) — Captures the frontmost active window via a global shortcut and mounts it directly into the composer for agent …
 - [Agent-initiated voice calls](#dsh-dsh-voice-call) — Lets the agent ring the human with an offer_call tool; if accepted, it synthesizes and plays speech locally vi…
+- [Screenshot capture into composer](#dsh-dsh-plugin-appshot) — Captures the frontmost active window via a global shortcut and mounts it directly into the composer for agent …
 - [Voice dictation and read-aloud](#dsh-dsh-chatvoice) — A free voice closed loop for the Web UI: browser speech recognition for mic input with live interim results, p…
 - [Unified text/vision/image-gen routing](#dsh-dsh-vision-mix) — Routes each request to the right modality inside one Mix model: text-only goes to the chat model, images go to…
 - [On-device audio transcription](#funasr-mcp-server) — Transcribes local audio with FunASR and SenseVoice using private, on-device inference.
@@ -40,7 +40,7 @@
 
 ### HyperFrames
 
-[HyperFrames](https://github.com/heygen-com/hyperframes) — `Agent Skills` · ★ 97k · License: Apache-2.0 · Works with: All clients
+[HyperFrames](https://github.com/heygen-com/hyperframes) — `Agent Skills` · ★ 102k · License: Apache-2.0 · Works with: All clients
 
 Skills and CLI for writing videos as HTML compositions and rendering them to MP4/WebM, built for agents.
 
@@ -130,7 +130,7 @@ npx skills add heygen-com/hyperframes -a universal
 
 ### Cinematic video shot skill
 
-[Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) — `Curated list / registry` · ★ 25k · License: Apache-2.0 · Works with: —
+[Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) — `Curated list / registry` · ★ 27k · License: Apache-2.0 · Works with: —
 
 AI video skill for Claude Code and Codex that produces cinematic product videos with Remotion, backed by 152 shot-recipe cards and 209 motion previews.
 
@@ -138,7 +138,7 @@ AI video skill for Claude Code and Codex that produces cinematic product videos 
 
 ### Give Claude the ability to watch video
 
-[bradautomates/claude-video](https://github.com/bradautomates/claude-video) — `Agent Skills` · ★ 23k · License: MIT · Works with: All clients
+[bradautomates/claude-video](https://github.com/bradautomates/claude-video) — `Agent Skills` · ★ 24k · License: MIT · Works with: All clients
 
 Skill that lets Claude watch any video: it downloads it, extracts frames, transcribes the audio, and hands it all back for analysis.
 
@@ -318,7 +318,7 @@ npx skills add pipecat-ai/pipecat -a universal
 
 ### Remotion official video skills
 
-[remotion-dev/skills](https://github.com/remotion-dev/skills) — `Agent Skills` · ★ 8.9k · License: see repo · Works with: All clients
+[remotion-dev/skills](https://github.com/remotion-dev/skills) — `Agent Skills` · ★ 9.3k · License: see repo · Works with: All clients
 
 Official skill pack for Remotion (programmatic video with React), covering best practices, captions, interactivity, maps, rendering and Remotion Studio usage.
 
@@ -498,13 +498,13 @@ npx skills add wuyoscar/GPT-Image2-Skill -a universal
 
 ### Short-drama production skills
 
-[zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) — `Agent Skills` · ★ 5.5k · License: MIT · Works with: All clients
+[zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) — `Agent Skills` · ★ 5.7k · License: MIT · Works with: All clients
 
 Open-source skill collection for AI short-drama and comic-drama creation: scripts, character assets, storyboards, image/video prompts and review, for Claude Code and Codex.
 
 **Alternatives:**
 
-- [eternityspring/shuohao-skills](https://github.com/eternityspring/shuohao-skills) (★ 7.5k) — Smaller, similarly scoped skill set for character breakdown, outlining and shot lists.
+- [eternityspring/shuohao-skills](https://github.com/eternityspring/shuohao-skills) (★ 7.7k) — Smaller, similarly scoped skill set for character breakdown, outlining and shot lists.
 
 <details><summary>Install</summary>
 
@@ -599,7 +599,7 @@ Turns pasted images into structured JSON evidence — OCR, layout, and semantics
 **Alternatives:**
 
 - [ysr666/dsh-vision-router](https://github.com/ysr666/dsh-vision-router) (★ 1.3k) — Adds pixel-level tools: Q&A, grounding, cropping, pixel diff, colors, SVG tracing, and background cutout, via a free keyless chain.
-- [Anionex/dsh-vision-toolkit](https://github.com/Anionex/dsh-vision-toolkit) (★ 961) — Adds multi-image comparison, long-screenshot OCR, and screenshot-to-UI reproduction, via a free hosted service capped at 100 images/day.
+- [Anionex/dsh-vision-toolkit](https://github.com/Anionex/dsh-vision-toolkit) (★ 959) — Adds multi-image comparison, long-screenshot OCR, and screenshot-to-UI reproduction, via a free hosted service capped at 100 images/day.
 - [FuzzySoul/dsh-free-vision](https://github.com/FuzzySoul/dsh-free-vision) (★ 8) — Adds a settings GUI to choose between free-tier vision providers (Qwen3-VL-Flash, Doubao, DeepSeek-OCR).
 - [54xkeee/dsh-youreyes](https://github.com/54xkeee/dsh-youreyes) (★ 2) — Adds evidence memory that survives context compaction, a content-hash cache, and a bilingual client panel.
 
@@ -623,7 +623,7 @@ Meeting bot and transcripts for Google Meet, Teams, and Zoom, live or after the 
 
 **Alternatives:**
 
-- [silverstein/minutes](https://github.com/silverstein/minutes) (★ 1.6k) — Private, self-owned conversation memory layer that records, transcribes, and searches every meeting.
+- [silverstein/minutes](https://github.com/silverstein/minutes) (★ 1.7k) — Private, self-owned conversation memory layer that records, transcribes, and searches every meeting.
 
 <details><summary>Install</summary>
 
@@ -991,101 +991,11 @@ extensions:
 
 </details>
 
-<a id="arcads-claude-code"></a>
-
-### Arcads ad-video generation skills
-
-[krusemediallc/arcads-claude-code](https://github.com/krusemediallc/arcads-claude-code) — `Agent Skills` · ★ 1.7k · License: MIT · Works with: All clients
-
-Official Arcads API skill pack for AI-generated ad creatives: cloning ads, building thumbnails, image ads and short marketing videos from a prompting library.
-
-<details><summary>Install</summary>
-
-**Claude Code**
-
-```bash
-npx skills add krusemediallc/arcads-claude-code -a claude-code -g
-```
-
-**Codex CLI**
-
-```bash
-npx skills add krusemediallc/arcads-claude-code -a codex -g
-```
-
-**Gemini CLI**
-
-```bash
-npx skills add krusemediallc/arcads-claude-code -a gemini-cli -g
-```
-
-**Cursor**
-
-```bash
-npx skills add krusemediallc/arcads-claude-code -a cursor -g
-```
-
-**VS Code (Copilot)**
-
-```bash
-npx skills add krusemediallc/arcads-claude-code -a github-copilot -g
-```
-
-**OpenCode**
-
-```bash
-npx skills add krusemediallc/arcads-claude-code -a opencode -g
-```
-
-**Cline**
-
-```bash
-npx skills add krusemediallc/arcads-claude-code -a cline -g
-```
-
-**Windsurf**
-
-```bash
-npx skills add krusemediallc/arcads-claude-code -a windsurf -g
-```
-
-**Zed**
-
-```bash
-npx skills add krusemediallc/arcads-claude-code -a zed -g
-```
-
-**Goose**
-
-```bash
-npx skills add krusemediallc/arcads-claude-code -a goose -g
-```
-
-**Kiro**
-
-```bash
-npx skills add krusemediallc/arcads-claude-code -a kiro-cli -g
-```
-
-**Roo Code**
-
-```bash
-npx skills add krusemediallc/arcads-claude-code -a roo -g
-```
-
-**DeepSeek Harness**
-
-```bash
-npx skills add krusemediallc/arcads-claude-code -a universal
-```
-
-</details>
-
 <a id="gflow-cli-mcp"></a>
 
 ### Drive Google Flow video generation
 
-[gflow-cli](https://github.com/ffroliva/gflow-cli) — `MCP server` · ★ 1.6k · License: MIT · Works with: All clients
+[gflow-cli](https://github.com/ffroliva/gflow-cli) — `MCP server` · ★ 2.2k · License: MIT · Works with: All clients
 
 Drives Google Flow from an agent for Veo video and Imagen image generation.
 
@@ -1258,6 +1168,96 @@ extensions:
         args: ["gflow-cli"]
         env: {}
         cwd: !!js process.cwd()
+```
+
+</details>
+
+<a id="arcads-claude-code"></a>
+
+### Arcads ad-video generation skills
+
+[krusemediallc/arcads-claude-code](https://github.com/krusemediallc/arcads-claude-code) — `Agent Skills` · ★ 1.7k · License: MIT · Works with: All clients
+
+Official Arcads API skill pack for AI-generated ad creatives: cloning ads, building thumbnails, image ads and short marketing videos from a prompting library.
+
+<details><summary>Install</summary>
+
+**Claude Code**
+
+```bash
+npx skills add krusemediallc/arcads-claude-code -a claude-code -g
+```
+
+**Codex CLI**
+
+```bash
+npx skills add krusemediallc/arcads-claude-code -a codex -g
+```
+
+**Gemini CLI**
+
+```bash
+npx skills add krusemediallc/arcads-claude-code -a gemini-cli -g
+```
+
+**Cursor**
+
+```bash
+npx skills add krusemediallc/arcads-claude-code -a cursor -g
+```
+
+**VS Code (Copilot)**
+
+```bash
+npx skills add krusemediallc/arcads-claude-code -a github-copilot -g
+```
+
+**OpenCode**
+
+```bash
+npx skills add krusemediallc/arcads-claude-code -a opencode -g
+```
+
+**Cline**
+
+```bash
+npx skills add krusemediallc/arcads-claude-code -a cline -g
+```
+
+**Windsurf**
+
+```bash
+npx skills add krusemediallc/arcads-claude-code -a windsurf -g
+```
+
+**Zed**
+
+```bash
+npx skills add krusemediallc/arcads-claude-code -a zed -g
+```
+
+**Goose**
+
+```bash
+npx skills add krusemediallc/arcads-claude-code -a goose -g
+```
+
+**Kiro**
+
+```bash
+npx skills add krusemediallc/arcads-claude-code -a kiro-cli -g
+```
+
+**Roo Code**
+
+```bash
+npx skills add krusemediallc/arcads-claude-code -a roo -g
+```
+
+**DeepSeek Harness**
+
+```bash
+npx skills add krusemediallc/arcads-claude-code -a universal
 ```
 
 </details>
@@ -1473,13 +1473,13 @@ extensions:
 
 ### Adobe Photoshop automation
 
-[alisaitteke/photoshop-mcp](https://github.com/alisaitteke/photoshop-mcp) — `MCP server` · ★ 1.0k · License: MIT · Works with: All clients
+[alisaitteke/photoshop-mcp](https://github.com/alisaitteke/photoshop-mcp) — `MCP server` · ★ 1.1k · License: MIT · Works with: All clients
 
 116 tools for controlling Adobe Photoshop, combining generative AI actions with recipes, plus a standalone web UI.
 
 **Alternatives:**
 
-- [MCP for Adobe Premiere Pro](https://github.com/leancoderkavy/premiere-pro-mcp) (★ 635) — Local-first server for supported Adobe Premiere Pro workflows, starting with a read-only connection check.
+- [MCP for Adobe Premiere Pro](https://github.com/leancoderkavy/premiere-pro-mcp) (★ 656) — Local-first server for supported Adobe Premiere Pro workflows, starting with a read-only connection check.
 
 <details><summary>Install</summary>
 
@@ -1666,7 +1666,7 @@ extensions:
 
 ### ComfyUI workflow control
 
-[artokun/comfyui-mcp](https://github.com/artokun/comfyui-mcp) — `MCP server` · ★ 984 · License: MIT · Works with: All clients
+[artokun/comfyui-mcp](https://github.com/artokun/comfyui-mcp) — `MCP server` · ★ 1.0k · License: MIT · Works with: All clients
 
 Server and Claude Code plugin for ComfyUI: run workflows, generate images, and manage models and VRAM.
 
@@ -1855,13 +1855,13 @@ extensions:
 
 ### Gemini image generation and editing
 
-[zhongweili/nanobanana-mcp-server](https://github.com/zhongweili/nanobanana-mcp-server) — `MCP server` · ★ 411 · License: MIT · Works with: All clients
+[zhongweili/nanobanana-mcp-server](https://github.com/zhongweili/nanobanana-mcp-server) — `MCP server` · ★ 419 · License: MIT · Works with: All clients
 
 Provides image generation and editing capabilities via Gemini; needs a GEMINI_API_KEY.
 
 **Alternatives:**
 
-- [RLabs-Inc/gemini-mcp](https://github.com/RLabs-Inc/gemini-mcp) (★ 239) — Broader Gemini 3 toolkit with 30+ tools: images, video, research, TTS, and code execution; needs a GEMINI_API_KEY.
+- [RLabs-Inc/gemini-mcp](https://github.com/RLabs-Inc/gemini-mcp) (★ 258) — Broader Gemini 3 toolkit with 30+ tools: images, video, research, TTS, and code execution; needs a GEMINI_API_KEY.
 
 <details><summary>Install</summary>
 
@@ -2062,6 +2062,28 @@ extensions:
 
 </details>
 
+<a id="dsh-dsh-imagegen"></a>
+
+### AI image generation
+
+[dickpy/dsh-imagegen](https://github.com/dickpy/dsh-imagegen) — `Native plugin` · ★ 227 · License: Apache-2.0 · Works with: DeepSeek Harness only
+
+Adds text-to-image and image-to-image generation to the DSH Web GUI through a configurable OpenAI-compatible endpoint (gpt-image or dall-e-3), with a settings card and a sidebar generation studio.
+
+**Alternatives:**
+
+- [lsjspl/dsh-plugin-grok2api-media-tool](https://github.com/lsjspl/dsh-plugin-grok2api-media-tool) (★ 3) — Generates images and videos through the grok2api API instead of an OpenAI-compatible endpoint.
+
+<details><summary>Install</summary>
+
+**DeepSeek Harness**
+
+```bash
+dsh plugin --profile web add github:dickpy/dsh-imagegen
+```
+
+</details>
+
 <a id="glif-mcp-server"></a>
 
 ### Glif's media-generation agent
@@ -2224,33 +2246,11 @@ extensions:
 
 </details>
 
-<a id="dsh-dsh-imagegen"></a>
-
-### AI image generation
-
-[dickpy/dsh-imagegen](https://github.com/dickpy/dsh-imagegen) — `Native plugin` · ★ 223 · License: Apache-2.0 · Works with: DeepSeek Harness only
-
-Adds text-to-image and image-to-image generation to the DSH Web GUI through a configurable OpenAI-compatible endpoint (gpt-image or dall-e-3), with a settings card and a sidebar generation studio.
-
-**Alternatives:**
-
-- [lsjspl/dsh-plugin-grok2api-media-tool](https://github.com/lsjspl/dsh-plugin-grok2api-media-tool) (★ 3) — Generates images and videos through the grok2api API instead of an OpenAI-compatible endpoint.
-
-<details><summary>Install</summary>
-
-**DeepSeek Harness**
-
-```bash
-dsh plugin --profile web add github:dickpy/dsh-imagegen
-```
-
-</details>
-
 <a id="dsh-dsh-comfyui"></a>
 
 ### Drive ComfyUI image/video workflows
 
-[fandc520/dsh-comfyui](https://github.com/fandc520/dsh-comfyui) — `Native plugin` · ★ 201 · License: MIT · Works with: DeepSeek Harness only
+[fandc520/dsh-comfyui](https://github.com/fandc520/dsh-comfyui) — `Native plugin` · ★ 206 · License: MIT · Works with: DeepSeek Harness only
 
 Drives a local or remote ComfyUI server: tools to run workflows, inspect nodes, and edit graphs, with a template library, live queue, SDXL and Wan 2.1 templates, and a same-origin media proxy.
 
@@ -2268,7 +2268,7 @@ dsh plugin --profile web add github:fandc520/dsh-comfyui
 
 ### muapi generative media skills
 
-[SamurAIGPT/Generative-Media-Skills](https://github.com/SamurAIGPT/Generative-Media-Skills) — `Agent Skills` · ★ 68 · License: MIT · Works with: All clients
+[SamurAIGPT/Generative-Media-Skills](https://github.com/SamurAIGPT/Generative-Media-Skills) — `Agent Skills` · ★ 78 · License: MIT · Works with: All clients
 
 73 skills for high-quality multi-modal image, video and audio generation through the muapi API, covering ad creatives, social video, product ads and cinematic direction.
 
@@ -2383,8 +2383,8 @@ Announces final replies, approvals, and questions with the system's built-in nat
 **Alternatives:**
 
 - [PolinniZhong/dsh-omi-voice](https://github.com/PolinniZhong/dsh-omi-voice) (★ 76) — Adds tap-to-read-aloud with natural Doubao TTS voices (bring your own key), filtering out code, tables, and diagrams from what gets read.
-- [1624318455/dsh-plugin-tts](https://github.com/1624318455/dsh-plugin-tts) (★ 66) — Adds RVC custom voice models with one-click voice-pack installs from a registry, alongside free Edge TTS.
-- [ppy-web/dsh-plugin-xiaomi-mimo-tts](https://github.com/ppy-web/dsh-plugin-xiaomi-mimo-tts) (★ 79) — Adds Xiaomi MiMo text-to-speech with preset voices and custom voice design.
+- [1624318455/dsh-plugin-tts](https://github.com/1624318455/dsh-plugin-tts) (★ 67) — Adds RVC custom voice models with one-click voice-pack installs from a registry, alongside free Edge TTS.
+- [ppy-web/dsh-plugin-xiaomi-mimo-tts](https://github.com/ppy-web/dsh-plugin-xiaomi-mimo-tts) (★ 86) — Adds Xiaomi MiMo text-to-speech with preset voices and custom voice design.
 
 <details><summary>Install</summary>
 
@@ -2400,7 +2400,7 @@ dsh plugin --profile web add github:Alan2Z/dsh-speak
 
 ### TTS/ASR utility toolkit
 
-[STARDUSTLC666/dsh-voice](https://github.com/STARDUSTLC666/dsh-voice) — `Native plugin` · ★ 6 · License: MIT · Works with: DeepSeek Harness only
+[STARDUSTLC666/dsh-voice](https://github.com/STARDUSTLC666/dsh-voice) — `Native plugin` · ★ 7 · License: MIT · Works with: DeepSeek Harness only
 
 A voice utility toolkit: free edge-tts speech synthesis, OpenAI-compatible ASR transcription, a voice list, batch voice preview, and a health self-check.
 
@@ -2438,6 +2438,24 @@ dsh plugin --profile web add github:XanthanL/dsh-plugin-uisfx
 
 </details>
 
+<a id="dsh-dsh-voice-call"></a>
+
+### Agent-initiated voice calls
+
+[PandaPolo/dsh-voice-call](https://github.com/PandaPolo/dsh-voice-call) — `Native plugin` · ★ 5 · License: MIT · Works with: DeepSeek Harness only
+
+Lets the agent ring the human with an offer_call tool; if accepted, it synthesizes and plays speech locally via CrispASR and Qwen3-TTS (9 speakers, 2 Chinese dialects), and returns the decision if rejected.
+
+<details><summary>Install</summary>
+
+**DeepSeek Harness**
+
+```bash
+dsh plugin --profile web add github:PandaPolo/dsh-voice-call
+```
+
+</details>
+
 <a id="dsh-dsh-plugin-appshot"></a>
 
 ### Screenshot capture into composer
@@ -2452,24 +2470,6 @@ Captures the frontmost active window via a global shortcut and mounts it directl
 
 ```bash
 dsh plugin --profile web add github:TaurusWood/dsh-plugin-appshot
-```
-
-</details>
-
-<a id="dsh-dsh-voice-call"></a>
-
-### Agent-initiated voice calls
-
-[PandaPolo/dsh-voice-call](https://github.com/PandaPolo/dsh-voice-call) — `Native plugin` · ★ 4 · License: MIT · Works with: DeepSeek Harness only
-
-Lets the agent ring the human with an offer_call tool; if accepted, it synthesizes and plays speech locally via CrispASR and Qwen3-TTS (9 speakers, 2 Chinese dialects), and returns the decision if rejected.
-
-<details><summary>Install</summary>
-
-**DeepSeek Harness**
-
-```bash
-dsh plugin --profile web add github:PandaPolo/dsh-voice-call
 ```
 
 </details>

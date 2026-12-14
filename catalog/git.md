@@ -307,7 +307,7 @@ npx skills add alibaba/open-code-review -a universal
 
 ### GitLab projects and merge requests
 
-[zereight/gitlab-mcp](https://github.com/zereight/gitlab-mcp) — `MCP server` · ★ 2.1k · License: MIT · Works with: All clients
+[zereight/gitlab-mcp](https://github.com/zereight/gitlab-mcp) — `MCP server` · ★ 2.2k · License: MIT · Works with: All clients
 
 GitLab server for projects, merge requests, issues, pipelines, wikis, and releases; needs a GITLAB_PERSONAL_ACCESS_TOKEN.
 
@@ -531,7 +531,7 @@ extensions:
 
 ### Manage repos across Git hosts
 
-[gitkraken/gk-cli](https://github.com/gitkraken/gk-cli) — `MCP server` · ★ 474 · License: see repo · Works with: All clients
+[gitkraken/gk-cli](https://github.com/gitkraken/gk-cli) — `MCP server` · ★ 472 · License: see repo · Works with: All clients
 
 The GitKraken server for managing repos, pull requests, and issues across GitHub, GitLab, and Bitbucket.
 
@@ -954,7 +954,7 @@ dsh plugin --profile web add github:wloops/dsh-git-worktree
 
 ### Find UX issues in React code
 
-[DietCokewithSugar/dsh-user-experience](https://github.com/DietCokewithSugar/dsh-user-experience) — `Native plugin` · ★ 21 · License: MIT · Works with: DeepSeek Harness only
+[DietCokewithSugar/dsh-user-experience](https://github.com/DietCokewithSugar/dsh-user-experience) — `Native plugin` · ★ 22 · License: MIT · Works with: DeepSeek Harness only
 
 Finds potential UX issues in a project by automatically reviewing React/TypeScript code, pinpointing each problem and giving concrete suggestions.
 
@@ -972,7 +972,7 @@ dsh plugin --profile web add github:DietCokewithSugar/dsh-user-experience
 
 ### Explore and audit GitHub via gh CLI
 
-[Fectivnfy112357/github-explore](https://github.com/Fectivnfy112357/github-explore) — `Native plugin` · ★ 11 · License: MIT · Works with: DeepSeek Harness only
+[Fectivnfy112357/github-explore](https://github.com/Fectivnfy112357/github-explore) — `Native plugin` · ★ 12 · License: MIT · Works with: DeepSeek Harness only
 
 GitHub search, discovery and audit scripts wrapped as a SKILL.md pack around the gh CLI: repo search, multi-axis exploration, trending, repo summaries, similar projects, code search, and issue/PR search and org audits.
 
@@ -1060,7 +1060,7 @@ GitHub Device Flow connection plus an in-conversation PR workflow: a status bar 
 
 **Alternatives:**
 
-- [Moon-shiyue/dsh-github-connect](https://github.com/Moon-shiyue/dsh-github-connect) (★ 18) — Connects via OAuth device flow or a personal access token and calls the GitHub API directly through a github_api tool
+- [Moon-shiyue/dsh-github-connect](https://github.com/Moon-shiyue/dsh-github-connect) (★ 19) — Connects via OAuth device flow or a personal access token and calls the GitHub API directly through a github_api tool
 - [Noob-stupid/dsh-github-login](https://github.com/Noob-stupid/dsh-github-login) (★ 8) — Adds an in-window device-flow login with no terminal needed, syncing the token into the gh CLI plus host status endpoints
 
 <details><summary>Install</summary>

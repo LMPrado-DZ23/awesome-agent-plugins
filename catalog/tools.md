@@ -16,25 +16,25 @@
 - [DeepEval LLM evaluation](#deepeval) — Open-source LLM evaluation framework for testing and scoring the outputs of language models and agent pipeline…
 - [Quarkdown markup compiler skill](#quarkdown) — Skill for a Markdown-superset compiler that turns marked-up text into papers, presentations, websites, books a…
 - [Diagrams-as-code (draw.io) skill](#drawio-skill) — Skill that turns natural language, code, Terraform/Kubernetes manifests, SQL, OpenAPI, AsyncAPI, Protobuf and …
-- [Desktop Commander](#desktop-commander) — Terminal control, long-running process management, file-system search and diff-based file editing for agents.
 - [Paid API catalog for agents](#dsh-treg) — Tool catalog for agents: searches about 2,600 external endpoints (SEO/SERP, backlinks, social, people/company …
-- [Interactive draw.io diagrams](#drawio-mcp) — Creates diagrams in chat rendered as live, interactive draw.io diagrams, with over 10,000 searchable shapes.
+- [Desktop Commander](#desktop-commander) — Terminal control, long-running process management, file-system search and diff-based file editing for agents.
 - [Study top app screens and paywalls](#appllama-skills-mcp) — Studies screens, flows, and paywalls from top-earning iOS apps to inform new app designs.
+- [Interactive draw.io diagrams](#drawio-mcp) — Creates diagrams in chat rendered as live, interactive draw.io diagrams, with over 10,000 searchable shapes.
 - [Progressive MCP tool exposure](#klavis-mcp) — Server for progressive tool usage at scale, exposing large MCP tool sets incrementally to agents.
 - [Website design-system extractor](#design-extract) — Extracts a website's full design system into DTCG design tokens, with emitters for iOS SwiftUI, Android Compos…
 - [Vibe Tools CLI for Cursor Agent](#vibe-tools) — Command-line toolkit that gives Cursor Agent an extended AI team and advanced skills through external tool int…
 - [Multi-model consensus runner](#claude-octopus) — Runs the same research, design or coding task against multiple AI models in parallel and surfaces where they d…
 - [AntV chart generation](#mcp-server-chart) — Generates charts using the AntV visualization library; needs a SERVICE_ID.
 - [Obsidian agent memory framework](#obsidian-wiki) — Skill framework letting AI agents build and maintain a personal knowledge base ('digital brain') inside Obsidi…
-- [Academic diagram generation](#paperbanana-mcp) — Generates academic diagrams and statistical plots from text using multi-agent AI.
 - [Figma design context for agents](#mcp-server-guide) — Official Figma server bringing Figma design context directly into an AI coding workflow.
+- [Academic diagram generation](#paperbanana-mcp) — Generates academic diagrams and statistical plots from text using multi-agent AI.
 - [Design system prompts for coding agents](#typeui-mcp) — Design systems, UI prompts, and layout variations for AI coding tools.
 - [Real website design references](#inspo-mcp) — Real production websites for coding agents: color palettes, fonts, fold layouts, and reference JSX; needs a TO…
 - [Verify agent work from video evidence](#watch-skill-mcp) — Watches video and live sessions, keeps timestamped evidence, and verifies an agent's own work.
 - [Context-window token optimization](#token-optimizer-mcp) — Context-window optimization with caching, compression, and smart file tools, cutting tokens 60-90%.
 - [Backup and migrate DSH config](#dsh-dsh-config-manager) — Backs up, exports, imports, and migrates a whole DSH config: settings, plugins, MCP, skills, workspaces. Secre…
-- [Interactive equation graphing](#equation-io-mcp) — Creates interactive 2D and 3D graphs from validated equations, with shareable links and PNG previews.
 - [Manage multiple SSH workspaces](#dsh-dsh-remote-flymysql) — Manages many SSH hosts as workspaces: pick a local or remote workspace from the native Add-workspace flow, mir…
+- [Interactive equation graphing](#equation-io-mcp) — Creates interactive 2D and 3D graphs from validated equations, with shareable links and PNG previews.
 - [Organize Claude Code configuration](#claude-code-organizer-mcp) — Organizes Claude Code memories, skills, MCP servers, commands, and agents via drag-and-drop.
 - [PyTorch architecture diagrams](#visualtorch-mcp) — Renders PyTorch model architecture diagrams and animated GIF reveals from a trusted model source.
 - [Stata regression analysis](#stata-mcp) — Lets an LLM help run regression analysis with Stata.
@@ -46,8 +46,8 @@
 - [Blender 3D production plugin](#dsh-blender) — Blender 3D production plugin with 30 modeling/reconstruction skills, 13 runtime tools, and 26 deterministic he…
 - [Deep-read books and articles](#dsh-dsh-deepread) — Deep-reads books and articles in five modes (quick, deep, knowledge map, Feynman, full book), producing claim-…
 - [Cross-platform academic search](#dsh-dsh-ai4scholar) — AI4Scholar academic search: 38 tools over Semantic Scholar, PubMed, Google Scholar, arXiv, bioRxiv/medRxiv, an…
-- [Academic writing polish guard](#dsh-dsh-plugin-writing-guard) — Bilingual (EN/ZH) academic writing guard: removes AI-style defensive writing, protects scientific evidence (nu…
 - [Hash-anchored file editing](#dsh-dsh-better-edit) — Hash-anchored read / edit / batch_edit / undo_last_edit tools: every line gets a unique 3-character content ha…
+- [Academic writing polish guard](#dsh-dsh-plugin-writing-guard) — Bilingual (EN/ZH) academic writing guard: removes AI-style defensive writing, protects scientific evidence (nu…
 - [Language server actions](#dsh-dsh-lsp-actions) — LSP action surface for DSH: diagnostics, formatting, completion, code actions, symbols, signature help, inlay …
 - [Git-based session rewind](#dsh-dsh-checkpoint-rewind) — Claude Code style /rewind for DeepSeek Harness: takes git-first workspace snapshots before every mutating tool…
 - [Two-way Codex-DSH skill sync](#dsh-dsh-codex-sync) — Two-way Codex to DSH bridge: imports skills from ~/.codex/skills, imports sessions with workspace attach, live…
@@ -70,7 +70,7 @@
 
 ### Claude Mem persistent context
 
-[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) — `Agent Skills` · ★ 122k · License: Apache-2.0 · Works with: All clients
+[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) — `Agent Skills` · ★ 123k · License: Apache-2.0 · Works with: All clients
 
 Captures what an agent does during a session, compresses it with AI, and injects the relevant memories back into future sessions across Claude Code, Codex, Gemini and more.
 
@@ -78,7 +78,7 @@ Captures what an agent does during a session, compresses it with AI, and injects
 
 - [MemPalace/mempalace](https://github.com/MemPalace/mempalace) (★ 61k) — Alternative persistent AI memory system marketed as the best-benchmarked open-source option, and free.
 - [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory) (★ 31k) — Persistent memory layer for coding agents built around published real-world benchmarks.
-- [volcengine/OpenViking](https://github.com/volcengine/OpenViking) (★ 43k) — Self-evolving context database that unifies agent memory, knowledge RAG and skills in one store.
+- [volcengine/OpenViking](https://github.com/volcengine/OpenViking) (★ 44k) — Self-evolving context database that unifies agent memory, knowledge RAG and skills in one store.
 - [memodb-io/Acontext](https://github.com/memodb-io/Acontext) (★ 3.7k) — Treats Agent Skills themselves as the memory layer, rather than a separate database.
 
 <details><summary>Install</summary>
@@ -262,7 +262,7 @@ npx skills add Egonex-AI/Understand-Anything -a universal
 
 ### AI PowerPoint generation skill
 
-[hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) — `Agent Skills` · ★ 83k · License: MIT · Works with: All clients
+[hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) — `Agent Skills` · ★ 84k · License: MIT · Works with: All clients
 
 Turns documents or topics into native, editable PowerPoint decks with real shapes, transitions, data-backed charts, tables and optional narration.
 
@@ -357,13 +357,13 @@ npx skills add hugohe3/ppt-master -a universal
 
 ### Last-30-days research skill
 
-[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) — `Agent Skills` · ★ 82k · License: MIT · Works with: All clients
+[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) — `Agent Skills` · ★ 84k · License: MIT · Works with: All clients
 
 Agent skill that researches a topic across Reddit, X, YouTube, Hacker News, Polymarket and the wider web, then synthesizes a grounded summary.
 
 **Alternatives:**
 
-- [Jesseovo/last30days-skill-cn](https://github.com/Jesseovo/last30days-skill-cn) (★ 2.3k) — Same idea adapted to mainland Chinese platforms: searches eight major Chinese sites from the last 30 days.
+- [Jesseovo/last30days-skill-cn](https://github.com/Jesseovo/last30days-skill-cn) (★ 2.4k) — Same idea adapted to mainland Chinese platforms: searches eight major Chinese sites from the last 30 days.
 
 <details><summary>Install</summary>
 
@@ -451,7 +451,7 @@ npx skills add mvanhorn/last30days-skill -a universal
 
 ### Editorial diagram design skill
 
-[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) — `Agent Skills` · ★ 80k · License: MIT · Works with: All clients
+[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) — `Agent Skills` · ★ 82k · License: MIT · Works with: All clients
 
 Skill for generating clean, editorial-style diagrams as self-contained HTML and SVG, without shadows or generic Mermaid output.
 
@@ -546,7 +546,7 @@ npx skills add cathrynlavery/diagram-design -a universal
 
 ### CLI-Anything agent-native CLIs
 
-[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) — `Agent Skills` · ★ 72k · License: Apache-2.0 · Works with: All clients
+[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) — `Agent Skills` · ★ 73k · License: Apache-2.0 · Works with: All clients
 
 Makes any command-line software agent-native, via a CLI hub and a large library of skills that describe how to drive each tool.
 
@@ -636,14 +636,14 @@ npx skills add HKUDS/CLI-Anything -a universal
 
 ### Obsidian agent skills
 
-[kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) — `Agent Skills` · ★ 57k · License: MIT · Works with: All clients
+[kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) — `Agent Skills` · ★ 59k · License: MIT · Works with: All clients
 
 Agent skills that teach a coding agent to use the Obsidian CLI and open formats such as Markdown, Bases and JSON Canvas.
 
 **Alternatives:**
 
 - [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) (★ 17k) — Turns Obsidian plus Claude Code into a self-organizing second brain, filing any dropped source into a connected knowledge graph.
-- [eugeniughelbur/obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain) (★ 5.6k) — Persistent memory for Claude Code and 6 other CLI agents, stored as markdown in an Obsidian vault, with 45+ commands.
+- [eugeniughelbur/obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain) (★ 5.7k) — Persistent memory for Claude Code and 6 other CLI agents, stored as markdown in an Obsidian vault, with 45+ commands.
 
 <details><summary>Install</summary>
 
@@ -1026,7 +1026,7 @@ Skill that turns natural language, code, Terraform/Kubernetes manifests, SQL, Op
 **Alternatives:**
 
 - [markdown-viewer/skills](https://github.com/markdown-viewer/skills) (★ 3.4k) — Generates architecture, network, BPMN, UML and mindmap diagrams natively inside Markdown.
-- [yctimlin/mcp_excalidraw](https://github.com/yctimlin/mcp_excalidraw) (★ 2.7k) — MCP server plus skill for programmatic, real-time Excalidraw canvas diagrams.
+- [yctimlin/mcp_excalidraw](https://github.com/yctimlin/mcp_excalidraw) (★ 2.8k) — MCP server plus skill for programmatic, real-time Excalidraw canvas diagrams.
 
 <details><summary>Install</summary>
 
@@ -1106,6 +1106,24 @@ npx skills add Agents365-ai/drawio-skill -a roo -g
 
 ```bash
 npx skills add Agents365-ai/drawio-skill -a universal
+```
+
+</details>
+
+<a id="dsh-treg"></a>
+
+### Paid API catalog for agents
+
+[superdesigndev/treg](https://github.com/superdesigndev/treg) — `Native plugin` · ★ 11k · License: see repo · Works with: DeepSeek Harness only
+
+Tool catalog for agents: searches about 2,600 external endpoints (SEO/SERP, backlinks, social, people/company enrichment, ad libraries, scraping) by task, reads each one's parameters and price, then calls it with the credential injected server-side.
+
+<details><summary>Install</summary>
+
+**DeepSeek Harness**
+
+```bash
+dsh plugin --profile web add github:superdesigndev/treg
 ```
 
 </details>
@@ -1299,196 +1317,11 @@ extensions:
 
 </details>
 
-<a id="dsh-treg"></a>
-
-### Paid API catalog for agents
-
-[superdesigndev/treg](https://github.com/superdesigndev/treg) — `Native plugin` · ★ 10k · License: see repo · Works with: DeepSeek Harness only
-
-Tool catalog for agents: searches about 2,600 external endpoints (SEO/SERP, backlinks, social, people/company enrichment, ad libraries, scraping) by task, reads each one's parameters and price, then calls it with the credential injected server-side.
-
-<details><summary>Install</summary>
-
-**DeepSeek Harness**
-
-```bash
-dsh plugin --profile web add github:superdesigndev/treg
-```
-
-</details>
-
-<a id="drawio-mcp"></a>
-
-### Interactive draw.io diagrams
-
-[draw.io](https://github.com/jgraph/drawio-mcp) — `MCP server` · ★ 5.9k · License: Apache-2.0 · Works with: All clients
-
-Creates diagrams in chat rendered as live, interactive draw.io diagrams, with over 10,000 searchable shapes.
-
-**Alternatives:**
-
-- [TerraVision](https://github.com/patrickchugh/terravision) (★ 1.7k) — Generates cloud architecture diagrams from a terraform plan, with official AWS, Azure, and GCP icons.
-- [Vrun-design/openflowkit](https://github.com/Vrun-design/openflowkit) (★ 1.0k) — Local-first node-based flow diagramming tools for MCP clients.
-
-<details><summary>Install</summary>
-
-**Claude Code**
-
-```bash
-claude mcp add --transport http mcp https://mcp.draw.io/mcp
-```
-
-**Codex CLI**
-
-```bash
-codex mcp add mcp --url https://mcp.draw.io/mcp
-```
-
-**Gemini CLI**
-
-```bash
-gemini mcp add --transport http mcp https://mcp.draw.io/mcp
-```
-
-**Cursor** — File: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
-
-```json
-{
-  "mcpServers": {
-    "mcp": {
-      "url": "https://mcp.draw.io/mcp"
-    }
-  }
-}
-```
-
-**VS Code (Copilot)** — File: `.vscode/mcp.json`
-
-```json
-{
-  "servers": {
-    "mcp": {
-      "type": "http",
-      "url": "https://mcp.draw.io/mcp"
-    }
-  }
-}
-```
-
-**OpenCode** — File: `opencode.json`
-
-```json
-{
-  "$schema": "https://opencode.ai/config.json",
-  "mcp": {
-    "mcp": {
-      "type": "remote",
-      "url": "https://mcp.draw.io/mcp",
-      "enabled": true
-    }
-  }
-}
-```
-
-**Cline** — File: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
-
-```json
-{
-  "mcpServers": {
-    "mcp": {
-      "type": "streamableHttp",
-      "url": "https://mcp.draw.io/mcp"
-    }
-  }
-}
-```
-
-**Windsurf** — File: `~/.codeium/windsurf/mcp_config.json`
-
-```json
-{
-  "mcpServers": {
-    "mcp": {
-      "serverUrl": "https://mcp.draw.io/mcp"
-    }
-  }
-}
-```
-
-**Zed** — File: `~/.config/zed/settings.json (or .zed/settings.json)`
-
-```json
-{
-  "context_servers": {
-    "mcp": {
-      "source": "custom",
-      "command": "npx",
-      "args": [
-        "-y",
-        "mcp-remote",
-        "https://mcp.draw.io/mcp"
-      ]
-    }
-  }
-}
-```
-_Remote server bridged through the mcp-remote stdio proxy._
-
-**Goose** — File: `~/.config/goose/config.yaml`
-
-```yaml
-extensions:
-  mcp:
-    type: streamable_http
-    uri: https://mcp.draw.io/mcp
-    enabled: true
-```
-
-**Kiro** — File: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
-
-```json
-{
-  "mcpServers": {
-    "mcp": {
-      "type": "streamable-http",
-      "url": "https://mcp.draw.io/mcp"
-    }
-  }
-}
-```
-
-**Roo Code** — File: `.roo/mcp.json`
-
-```json
-{
-  "mcpServers": {
-    "mcp": {
-      "type": "streamable-http",
-      "url": "https://mcp.draw.io/mcp"
-    }
-  }
-}
-```
-
-**DeepSeek Harness** — File: `mcp.cordis.yml  →  dsh web --patch ./mcp.cordis.yml`
-
-```yaml
-- insert:
-    - id: mcp-mcp
-      name: '@deepseek-ai/dsh-mcp-client'
-      config:
-        serverName: mcp
-        transport: streamable-http
-        url: https://mcp.draw.io/mcp
-```
-
-</details>
-
 <a id="appllama-skills-mcp"></a>
 
 ### Study top app screens and paywalls
 
-[Appllama](https://github.com/Appllama/appllama-skills) — `MCP server` · ★ 5.8k · License: MIT · Works with: All clients
+[Appllama](https://github.com/Appllama/appllama-skills) — `MCP server` · ★ 6.1k · License: MIT · Works with: All clients
 
 Studies screens, flows, and paywalls from top-earning iOS apps to inform new app designs.
 
@@ -1642,6 +1475,173 @@ extensions:
         serverName: appllama
         transport: streamable-http
         url: https://mcp.appllama.io/mcp
+```
+
+</details>
+
+<a id="drawio-mcp"></a>
+
+### Interactive draw.io diagrams
+
+[draw.io](https://github.com/jgraph/drawio-mcp) — `MCP server` · ★ 6.0k · License: Apache-2.0 · Works with: All clients
+
+Creates diagrams in chat rendered as live, interactive draw.io diagrams, with over 10,000 searchable shapes.
+
+**Alternatives:**
+
+- [TerraVision](https://github.com/patrickchugh/terravision) (★ 1.7k) — Generates cloud architecture diagrams from a terraform plan, with official AWS, Azure, and GCP icons.
+- [Vrun-design/openflowkit](https://github.com/Vrun-design/openflowkit) (★ 1.1k) — Local-first node-based flow diagramming tools for MCP clients.
+
+<details><summary>Install</summary>
+
+**Claude Code**
+
+```bash
+claude mcp add --transport http mcp https://mcp.draw.io/mcp
+```
+
+**Codex CLI**
+
+```bash
+codex mcp add mcp --url https://mcp.draw.io/mcp
+```
+
+**Gemini CLI**
+
+```bash
+gemini mcp add --transport http mcp https://mcp.draw.io/mcp
+```
+
+**Cursor** — File: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "mcp": {
+      "url": "https://mcp.draw.io/mcp"
+    }
+  }
+}
+```
+
+**VS Code (Copilot)** — File: `.vscode/mcp.json`
+
+```json
+{
+  "servers": {
+    "mcp": {
+      "type": "http",
+      "url": "https://mcp.draw.io/mcp"
+    }
+  }
+}
+```
+
+**OpenCode** — File: `opencode.json`
+
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "mcp": {
+      "type": "remote",
+      "url": "https://mcp.draw.io/mcp",
+      "enabled": true
+    }
+  }
+}
+```
+
+**Cline** — File: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
+
+```json
+{
+  "mcpServers": {
+    "mcp": {
+      "type": "streamableHttp",
+      "url": "https://mcp.draw.io/mcp"
+    }
+  }
+}
+```
+
+**Windsurf** — File: `~/.codeium/windsurf/mcp_config.json`
+
+```json
+{
+  "mcpServers": {
+    "mcp": {
+      "serverUrl": "https://mcp.draw.io/mcp"
+    }
+  }
+}
+```
+
+**Zed** — File: `~/.config/zed/settings.json (or .zed/settings.json)`
+
+```json
+{
+  "context_servers": {
+    "mcp": {
+      "source": "custom",
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.draw.io/mcp"
+      ]
+    }
+  }
+}
+```
+_Remote server bridged through the mcp-remote stdio proxy._
+
+**Goose** — File: `~/.config/goose/config.yaml`
+
+```yaml
+extensions:
+  mcp:
+    type: streamable_http
+    uri: https://mcp.draw.io/mcp
+    enabled: true
+```
+
+**Kiro** — File: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "mcp": {
+      "type": "streamable-http",
+      "url": "https://mcp.draw.io/mcp"
+    }
+  }
+}
+```
+
+**Roo Code** — File: `.roo/mcp.json`
+
+```json
+{
+  "mcpServers": {
+    "mcp": {
+      "type": "streamable-http",
+      "url": "https://mcp.draw.io/mcp"
+    }
+  }
+}
+```
+
+**DeepSeek Harness** — File: `mcp.cordis.yml  →  dsh web --patch ./mcp.cordis.yml`
+
+```yaml
+- insert:
+    - id: mcp-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: mcp
+        transport: streamable-http
+        url: https://mcp.draw.io/mcp
 ```
 
 </details>
@@ -1910,7 +1910,7 @@ Command-line toolkit that gives Cursor Agent an extended AI team and advanced sk
 
 ### Multi-model consensus runner
 
-[nyldn/claude-octopus](https://github.com/nyldn/claude-octopus) — `Agent Skills` · ★ 4.5k · License: MIT · Works with: All clients
+[nyldn/claude-octopus](https://github.com/nyldn/claude-octopus) — `Agent Skills` · ★ 4.6k · License: MIT · Works with: All clients
 
 Runs the same research, design or coding task against multiple AI models in parallel and surfaces where they disagree before you ship.
 
@@ -2219,7 +2219,7 @@ extensions:
 
 ### Obsidian agent memory framework
 
-[Ar9av/obsidian-wiki](https://github.com/Ar9av/obsidian-wiki) — `Agent Skills` · ★ 3.9k · License: MIT · Works with: All clients
+[Ar9av/obsidian-wiki](https://github.com/Ar9av/obsidian-wiki) — `Agent Skills` · ★ 4.0k · License: MIT · Works with: All clients
 
 Skill framework letting AI agents build and maintain a personal knowledge base ('digital brain') inside Obsidian, with cross-linking, graph coloring and history ingestion.
 
@@ -2301,6 +2301,173 @@ npx skills add Ar9av/obsidian-wiki -a roo -g
 
 ```bash
 npx skills add Ar9av/obsidian-wiki -a universal
+```
+
+</details>
+
+<a id="mcp-server-guide"></a>
+
+### Figma design context for agents
+
+[Figma MCP Server](https://github.com/figma/mcp-server-guide) — `MCP server` · ★ 2.6k · License: see repo · Works with: All clients
+
+Official Figma server bringing Figma design context directly into an AI coding workflow.
+
+**Alternatives:**
+
+- [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) (★ 16k) — Gives a coding agent access to Figma data to implement designs in any framework in one shot; needs a FIGMA_API_KEY.
+- [TranHoaiHung/figma-ui-mcp](https://github.com/TranHoaiHung/figma-ui-mcp) (★ 274) — Bidirectional Figma server: an agent draws UI on the Figma canvas and reads designs back.
+
+<details><summary>Install</summary>
+
+**Claude Code**
+
+```bash
+claude mcp add --transport http mcp https://mcp.figma.com/mcp
+```
+
+**Codex CLI**
+
+```bash
+codex mcp add mcp --url https://mcp.figma.com/mcp
+```
+
+**Gemini CLI**
+
+```bash
+gemini mcp add --transport http mcp https://mcp.figma.com/mcp
+```
+
+**Cursor** — File: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "mcp": {
+      "url": "https://mcp.figma.com/mcp"
+    }
+  }
+}
+```
+
+**VS Code (Copilot)** — File: `.vscode/mcp.json`
+
+```json
+{
+  "servers": {
+    "mcp": {
+      "type": "http",
+      "url": "https://mcp.figma.com/mcp"
+    }
+  }
+}
+```
+
+**OpenCode** — File: `opencode.json`
+
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "mcp": {
+      "type": "remote",
+      "url": "https://mcp.figma.com/mcp",
+      "enabled": true
+    }
+  }
+}
+```
+
+**Cline** — File: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
+
+```json
+{
+  "mcpServers": {
+    "mcp": {
+      "type": "streamableHttp",
+      "url": "https://mcp.figma.com/mcp"
+    }
+  }
+}
+```
+
+**Windsurf** — File: `~/.codeium/windsurf/mcp_config.json`
+
+```json
+{
+  "mcpServers": {
+    "mcp": {
+      "serverUrl": "https://mcp.figma.com/mcp"
+    }
+  }
+}
+```
+
+**Zed** — File: `~/.config/zed/settings.json (or .zed/settings.json)`
+
+```json
+{
+  "context_servers": {
+    "mcp": {
+      "source": "custom",
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.figma.com/mcp"
+      ]
+    }
+  }
+}
+```
+_Remote server bridged through the mcp-remote stdio proxy._
+
+**Goose** — File: `~/.config/goose/config.yaml`
+
+```yaml
+extensions:
+  mcp:
+    type: streamable_http
+    uri: https://mcp.figma.com/mcp
+    enabled: true
+```
+
+**Kiro** — File: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "mcp": {
+      "type": "streamable-http",
+      "url": "https://mcp.figma.com/mcp"
+    }
+  }
+}
+```
+
+**Roo Code** — File: `.roo/mcp.json`
+
+```json
+{
+  "mcpServers": {
+    "mcp": {
+      "type": "streamable-http",
+      "url": "https://mcp.figma.com/mcp"
+    }
+  }
+}
+```
+
+**DeepSeek Harness** — File: `mcp.cordis.yml  →  dsh web --patch ./mcp.cordis.yml`
+
+```yaml
+- insert:
+    - id: mcp-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: mcp
+        transport: streamable-http
+        url: https://mcp.figma.com/mcp
 ```
 
 </details>
@@ -2486,173 +2653,6 @@ extensions:
 
 </details>
 
-<a id="mcp-server-guide"></a>
-
-### Figma design context for agents
-
-[Figma MCP Server](https://github.com/figma/mcp-server-guide) — `MCP server` · ★ 2.5k · License: see repo · Works with: All clients
-
-Official Figma server bringing Figma design context directly into an AI coding workflow.
-
-**Alternatives:**
-
-- [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) (★ 16k) — Gives a coding agent access to Figma data to implement designs in any framework in one shot; needs a FIGMA_API_KEY.
-- [TranHoaiHung/figma-ui-mcp](https://github.com/TranHoaiHung/figma-ui-mcp) (★ 272) — Bidirectional Figma server: an agent draws UI on the Figma canvas and reads designs back.
-
-<details><summary>Install</summary>
-
-**Claude Code**
-
-```bash
-claude mcp add --transport http mcp https://mcp.figma.com/mcp
-```
-
-**Codex CLI**
-
-```bash
-codex mcp add mcp --url https://mcp.figma.com/mcp
-```
-
-**Gemini CLI**
-
-```bash
-gemini mcp add --transport http mcp https://mcp.figma.com/mcp
-```
-
-**Cursor** — File: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
-
-```json
-{
-  "mcpServers": {
-    "mcp": {
-      "url": "https://mcp.figma.com/mcp"
-    }
-  }
-}
-```
-
-**VS Code (Copilot)** — File: `.vscode/mcp.json`
-
-```json
-{
-  "servers": {
-    "mcp": {
-      "type": "http",
-      "url": "https://mcp.figma.com/mcp"
-    }
-  }
-}
-```
-
-**OpenCode** — File: `opencode.json`
-
-```json
-{
-  "$schema": "https://opencode.ai/config.json",
-  "mcp": {
-    "mcp": {
-      "type": "remote",
-      "url": "https://mcp.figma.com/mcp",
-      "enabled": true
-    }
-  }
-}
-```
-
-**Cline** — File: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
-
-```json
-{
-  "mcpServers": {
-    "mcp": {
-      "type": "streamableHttp",
-      "url": "https://mcp.figma.com/mcp"
-    }
-  }
-}
-```
-
-**Windsurf** — File: `~/.codeium/windsurf/mcp_config.json`
-
-```json
-{
-  "mcpServers": {
-    "mcp": {
-      "serverUrl": "https://mcp.figma.com/mcp"
-    }
-  }
-}
-```
-
-**Zed** — File: `~/.config/zed/settings.json (or .zed/settings.json)`
-
-```json
-{
-  "context_servers": {
-    "mcp": {
-      "source": "custom",
-      "command": "npx",
-      "args": [
-        "-y",
-        "mcp-remote",
-        "https://mcp.figma.com/mcp"
-      ]
-    }
-  }
-}
-```
-_Remote server bridged through the mcp-remote stdio proxy._
-
-**Goose** — File: `~/.config/goose/config.yaml`
-
-```yaml
-extensions:
-  mcp:
-    type: streamable_http
-    uri: https://mcp.figma.com/mcp
-    enabled: true
-```
-
-**Kiro** — File: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
-
-```json
-{
-  "mcpServers": {
-    "mcp": {
-      "type": "streamable-http",
-      "url": "https://mcp.figma.com/mcp"
-    }
-  }
-}
-```
-
-**Roo Code** — File: `.roo/mcp.json`
-
-```json
-{
-  "mcpServers": {
-    "mcp": {
-      "type": "streamable-http",
-      "url": "https://mcp.figma.com/mcp"
-    }
-  }
-}
-```
-
-**DeepSeek Harness** — File: `mcp.cordis.yml  →  dsh web --patch ./mcp.cordis.yml`
-
-```yaml
-- insert:
-    - id: mcp-mcp
-      name: '@deepseek-ai/dsh-mcp-client'
-      config:
-        serverName: mcp
-        transport: streamable-http
-        url: https://mcp.figma.com/mcp
-```
-
-</details>
-
 <a id="typeui-mcp"></a>
 
 ### Design system prompts for coding agents
@@ -2824,7 +2824,7 @@ extensions:
 
 ### Real website design references
 
-[Nutlope/inspo](https://github.com/Nutlope/inspo) — `MCP server` · ★ 1.1k · License: MIT · Works with: All clients
+[Nutlope/inspo](https://github.com/Nutlope/inspo) — `MCP server` · ★ 1.2k · License: MIT · Works with: All clients
 
 Real production websites for coding agents: color palettes, fonts, fold layouts, and reference JSX; needs a TOGETHER_API_KEY.
 
@@ -3039,7 +3039,7 @@ extensions:
 
 ### Verify agent work from video evidence
 
-[oxbshw/watch-skill](https://github.com/oxbshw/watch-skill) — `MCP server` · ★ 645 · License: MIT · Works with: All clients
+[oxbshw/watch-skill](https://github.com/oxbshw/watch-skill) — `MCP server` · ★ 671 · License: MIT · Works with: All clients
 
 Watches video and live sessions, keeps timestamped evidence, and verifies an agent's own work.
 
@@ -3220,7 +3220,7 @@ extensions:
 
 ### Context-window token optimization
 
-[ooples/token-optimizer-mcp](https://github.com/ooples/token-optimizer-mcp) — `MCP server` · ★ 600 · License: MIT · Works with: All clients
+[ooples/token-optimizer-mcp](https://github.com/ooples/token-optimizer-mcp) — `MCP server` · ★ 609 · License: MIT · Works with: All clients
 
 Context-window optimization with caching, compression, and smart file tools, cutting tokens 60-90%.
 
@@ -3413,7 +3413,7 @@ extensions:
 
 ### Backup and migrate DSH config
 
-[xiajiajun516/dsh-config-manager](https://github.com/xiajiajun516/dsh-config-manager) — `Native plugin` · ★ 425 · License: MIT · Works with: DeepSeek Harness only
+[xiajiajun516/dsh-config-manager](https://github.com/xiajiajun516/dsh-config-manager) — `Native plugin` · ★ 442 · License: MIT · Works with: DeepSeek Harness only
 
 Backs up, exports, imports, and migrates a whole DSH config: settings, plugins, MCP, skills, workspaces. Secrets are excluded by default or AES-256-GCM encrypted if enabled. Imports preview first with rollback; profiles hold multiple setups; remote sync via a Git repo.
 
@@ -3423,6 +3423,28 @@ Backs up, exports, imports, and migrates a whole DSH config: settings, plugins, 
 
 ```bash
 dsh plugin --profile web add github:xiajiajun516/dsh-config-manager
+```
+
+</details>
+
+<a id="dsh-dsh-remote-flymysql"></a>
+
+### Manage multiple SSH workspaces
+
+[flymysql/dsh-remote](https://github.com/flymysql/dsh-remote) — `Native plugin` · ★ 434 · License: MIT · Works with: DeepSeek Harness only
+
+Manages many SSH hosts as workspaces: pick a local or remote workspace from the native Add-workspace flow, mirror a remote workspace to a real local folder, and operate it with rw_* tools; a centered picker modal auto-fills / for remote paths with live directory completion.
+
+**Alternatives:**
+
+- [caoyiwei850/dsh-ssh-ops](https://github.com/caoyiwei850/dsh-ssh-ops) (★ 66) — Adds an SSH ops terminal that drives a connected server from the main conversation, with an interactive xterm.js terminal alongside it
+
+<details><summary>Install</summary>
+
+**DeepSeek Harness**
+
+```bash
+dsh plugin --profile web add github:flymysql/dsh-remote
 ```
 
 </details>
@@ -3589,28 +3611,6 @@ extensions:
 
 </details>
 
-<a id="dsh-dsh-remote-flymysql"></a>
-
-### Manage multiple SSH workspaces
-
-[flymysql/dsh-remote](https://github.com/flymysql/dsh-remote) — `Native plugin` · ★ 403 · License: MIT · Works with: DeepSeek Harness only
-
-Manages many SSH hosts as workspaces: pick a local or remote workspace from the native Add-workspace flow, mirror a remote workspace to a real local folder, and operate it with rw_* tools; a centered picker modal auto-fills / for remote paths with live directory completion.
-
-**Alternatives:**
-
-- [caoyiwei850/dsh-ssh-ops](https://github.com/caoyiwei850/dsh-ssh-ops) (★ 64) — Adds an SSH ops terminal that drives a connected server from the main conversation, with an interactive xterm.js terminal alongside it
-
-<details><summary>Install</summary>
-
-**DeepSeek Harness**
-
-```bash
-dsh plugin --profile web add github:flymysql/dsh-remote
-```
-
-</details>
-
 <a id="claude-code-organizer-mcp"></a>
 
 ### Organize Claude Code configuration
@@ -3621,7 +3621,7 @@ Organizes Claude Code memories, skills, MCP servers, commands, and agents via dr
 
 **Alternatives:**
 
-- [mcptoon](https://github.com/activeing123/mcptoon) (★ 447) — Zero-dependency MCP client keeping one synced config across agents, with compact tool listings.
+- [mcptoon](https://github.com/activeing123/mcptoon) (★ 451) — Zero-dependency MCP client keeping one synced config across agents, with compact tool listings.
 
 <details><summary>Install</summary>
 
@@ -3808,7 +3808,7 @@ extensions:
 
 ### PyTorch architecture diagrams
 
-[VisualTorch](https://github.com/willyfh/visualtorch) — `MCP server` · ★ 355 · License: MIT · Works with: All clients
+[VisualTorch](https://github.com/willyfh/visualtorch) — `MCP server` · ★ 356 · License: MIT · Works with: All clients
 
 Renders PyTorch model architecture diagrams and animated GIF reveals from a trusted model source.
 
@@ -3989,7 +3989,7 @@ extensions:
 
 ### Stata regression analysis
 
-[SepineTam/stata-mcp](https://github.com/SepineTam/stata-mcp) — `MCP server` · ★ 285 · License: AGPL-3.0 · Works with: All clients
+[SepineTam/stata-mcp](https://github.com/SepineTam/stata-mcp) — `MCP server` · ★ 288 · License: AGPL-3.0 · Works with: All clients
 
 Lets an LLM help run regression analysis with Stata.
 
@@ -4170,7 +4170,7 @@ extensions:
 
 ### shadcn/ui components for Laravel Blade
 
-[anousss007/blatui](https://github.com/anousss007/blatui) — `MCP server` · ★ 270 · License: see repo · Works with: All clients
+[anousss007/blatui](https://github.com/anousss007/blatui) — `MCP server` · ★ 272 · License: see repo · Works with: All clients
 
 shadcn/ui for Laravel Blade: discover, read, and install BlatUI components, blocks, and charts.
 
@@ -4332,7 +4332,7 @@ extensions:
 
 ### Build presentations with Demo Time
 
-[estruyf/vscode-demo-time](https://github.com/estruyf/vscode-demo-time) — `MCP server` · ★ 251 · License: see repo · Works with: All clients
+[estruyf/vscode-demo-time](https://github.com/estruyf/vscode-demo-time) — `MCP server` · ★ 252 · License: see repo · Works with: All clients
 
 Lets AI assistants interact with the Demo Time VS Code extension to help build presentations and demos.
 
@@ -4521,7 +4521,7 @@ extensions:
 
 ### AI database connection and SQL
 
-[omdsh-dev/dsh-data-agent](https://github.com/omdsh-dev/dsh-data-agent) — `Native plugin` · ★ 160 · License: MIT · Works with: DeepSeek Harness only
+[omdsh-dev/dsh-data-agent](https://github.com/omdsh-dev/dsh-data-agent) — `Native plugin` · ★ 161 · License: MIT · Works with: DeepSeek Harness only
 
 Lets the agent connect to databases and write SQL queries on your behalf.
 
@@ -4543,7 +4543,7 @@ dsh plugin --profile web add github:omdsh-dev/dsh-data-agent
 
 ### Accessibility-first computer use
 
-[Anionex/dsh-computer-use](https://github.com/Anionex/dsh-computer-use) — `Native plugin` · ★ 116 · License: MIT · Works with: DeepSeek Harness only
+[Anionex/dsh-computer-use](https://github.com/Anionex/dsh-computer-use) — `Native plugin` · ★ 118 · License: MIT · Works with: DeepSeek Harness only
 
 Accessibility-first macOS computer use: takes fresh observations before acting, rejects stale state, scopes permissions, and enforces safe input.
 
@@ -4565,7 +4565,7 @@ dsh plugin --profile web add github:Anionex/dsh-computer-use
 
 ### Zotero evidence store for agents
 
-[Vncntvx/dsh-zotero](https://github.com/Vncntvx/dsh-zotero) — `Native plugin` · ★ 94 · License: MIT · Works with: DeepSeek Harness only
+[Vncntvx/dsh-zotero](https://github.com/Vncntvx/dsh-zotero) — `Native plugin` · ★ 98 · License: MIT · Works with: DeepSeek Harness only
 
 Uses Zotero as an evidence store for agents: searches your library, inspects metadata and notes, retrieves evidence passages, opens source PDFs, and generates citations and bibliographies.
 
@@ -4587,7 +4587,7 @@ dsh plugin --profile web add github:Vncntvx/dsh-zotero
 
 ### Blender 3D production plugin
 
-[CheshireJCat/blender](https://github.com/CheshireJCat/blender) — `Native plugin` · ★ 85 · License: MIT · Works with: DeepSeek Harness only
+[CheshireJCat/blender](https://github.com/CheshireJCat/blender) — `Native plugin` · ★ 86 · License: MIT · Works with: DeepSeek Harness only
 
 Blender 3D production plugin with 30 modeling/reconstruction skills, 13 runtime tools, and 26 deterministic helpers for reference fitting, rendering, validation, animation, and portable export; installable as dsh-blender.
 
@@ -4623,7 +4623,7 @@ dsh plugin --profile web add github:xiehuan123/dsh-deepread
 
 ### Cross-platform academic search
 
-[literaf/dsh-ai4scholar](https://github.com/literaf/dsh-ai4scholar) — `Native plugin` · ★ 52 · License: MIT · Works with: DeepSeek Harness only
+[literaf/dsh-ai4scholar](https://github.com/literaf/dsh-ai4scholar) — `Native plugin` · ★ 54 · License: MIT · Works with: DeepSeek Harness only
 
 AI4Scholar academic search: 38 tools over Semantic Scholar, PubMed, Google Scholar, arXiv, bioRxiv/medRxiv, and DOI resolution, covering search, citation graphs, recommendations, sliced PDF text, auto-cite, and figures, with de-duplicated search and per-call credit accounting.
 
@@ -4633,6 +4633,24 @@ AI4Scholar academic search: 38 tools over Semantic Scholar, PubMed, Google Schol
 
 ```bash
 dsh plugin --profile web add github:literaf/dsh-ai4scholar
+```
+
+</details>
+
+<a id="dsh-dsh-better-edit"></a>
+
+### Hash-anchored file editing
+
+[Rianico/dsh-better-edit](https://github.com/Rianico/dsh-better-edit) — `Native plugin` · ★ 52 · License: MIT · Works with: DeepSeek Harness only
+
+Hash-anchored read / edit / batch_edit / undo_last_edit tools: every line gets a unique 3-character content hash, edits target hashes instead of line numbers, and served-state verification rejects stale ranges with fresh anchors.
+
+<details><summary>Install</summary>
+
+**DeepSeek Harness**
+
+```bash
+dsh plugin --profile web add github:Rianico/dsh-better-edit
 ```
 
 </details>
@@ -4659,24 +4677,6 @@ dsh plugin --profile web add github:xmutfyh/dsh-plugin-writing-guard
 
 </details>
 
-<a id="dsh-dsh-better-edit"></a>
-
-### Hash-anchored file editing
-
-[Rianico/dsh-better-edit](https://github.com/Rianico/dsh-better-edit) — `Native plugin` · ★ 49 · License: MIT · Works with: DeepSeek Harness only
-
-Hash-anchored read / edit / batch_edit / undo_last_edit tools: every line gets a unique 3-character content hash, edits target hashes instead of line numbers, and served-state verification rejects stale ranges with fresh anchors.
-
-<details><summary>Install</summary>
-
-**DeepSeek Harness**
-
-```bash
-dsh plugin --profile web add github:Rianico/dsh-better-edit
-```
-
-</details>
-
 <a id="dsh-dsh-lsp-actions"></a>
 
 ### Language server actions
@@ -4699,7 +4699,7 @@ dsh plugin --profile web add github:PerryLink/dsh-lsp-actions
 
 ### Git-based session rewind
 
-[PerryLink/dsh-checkpoint-rewind](https://github.com/PerryLink/dsh-checkpoint-rewind) — `Native plugin` · ★ 35 · License: Apache-2.0 · Works with: DeepSeek Harness only
+[PerryLink/dsh-checkpoint-rewind](https://github.com/PerryLink/dsh-checkpoint-rewind) — `Native plugin` · ★ 34 · License: Apache-2.0 · Works with: DeepSeek Harness only
 
 Claude Code style /rewind for DeepSeek Harness: takes git-first workspace snapshots before every mutating tool execution, forks the session at each turn boundary, and restores files while forking the session back to a chosen checkpoint with one command.
 

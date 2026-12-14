@@ -13,8 +13,8 @@
 - [awesome-claude-code](#awesome-claude-code) — Curated resources for Claude Code: slash commands, CLAUDE.md files, hooks, workflows and tooling.
 - [awesome-dsh-plugin](#awesome-dsh-plugin) — The full list of ~3,900 DeepSeek Harness plugins. This catalog imports its best entries and folds near-duplica…
 - [Skill-Seekers skill generator](#skill-seekers) — Toolkit that converts documentation sites, GitHub repositories, PDFs and other sources into installable Claude…
-- [Validated skill registry](#tech-leads-club-agent-skills) — Secure, validated skill registry for professional AI coding agents, extending Antigravity, Claude Code, Cursor…
 - [Everything Claude Code toolkit](#everything-claude-code) — Single-repo Claude Code toolkit bundling agents, commands, skills, rules and hooks for productive AI-assisted …
+- [Validated skill registry](#tech-leads-club-agent-skills) — Secure, validated skill registry for professional AI coding agents, extending Antigravity, Claude Code, Cursor…
 - [Official community plugin mirror](#claude-plugins-community) — Read-only mirror of the official community plugin marketplace for Claude Cowork and Claude Code, maintained by…
 - [Claude ecosystem discovery hub](#buildwithclaude) — Single hub for finding Claude skills, agents, commands, hooks, plugins and marketplace collections in one plac…
 - [Cross-agent skill portability kit](#skillkit) — Tool and skill set that installs, translates and shares agent skills across Claude Code, Cursor, Codex, Copilo…
@@ -27,7 +27,7 @@
 
 ### Claude Code official plugin directory
 
-[Claude Code official plugin directory](https://github.com/anthropics/claude-plugins-official) — `Plugin marketplace` · ★ 49k · License: Apache-2.0 · Works with: Claude Code only
+[Claude Code official plugin directory](https://github.com/anthropics/claude-plugins-official) — `Plugin marketplace` · ★ 50k · License: Apache-2.0 · Works with: Claude Code only
 
 Anthropic-managed directory of Claude Code plugins (commands, agents, skills, hooks, MCP servers) installable with /plugin.
 
@@ -45,7 +45,7 @@ Anthropic-managed directory of Claude Code plugins (commands, agents, skills, ho
 
 ### skills (npx skills)
 
-[skills (npx skills)](https://github.com/vercel-labs/skills) — `Developer tool` · ★ 43k · License: MIT · Works with: —
+[skills (npx skills)](https://github.com/vercel-labs/skills) — `Developer tool` · ★ 44k · License: MIT · Works with: —
 
 CLI that installs, updates, lists and removes Agent Skills from any Git source into 75+ agents (Claude Code, Codex, Cursor, Gemini CLI, OpenCode…). Used by this catalog for skill installs.
 
@@ -53,7 +53,7 @@ CLI that installs, updates, lists and removes Agent Skills from any Git source i
 
 ### dsh-market
 
-[dsh-market](https://github.com/dsh-market/dsh-market) — `Plugin marketplace` · ★ 14k · License: MIT · Works with: DeepSeek Harness only
+[dsh-market](https://github.com/dsh-market/dsh-market) — `Plugin marketplace` · ★ 15k · License: MIT · Works with: DeepSeek Harness only
 
 Plugin market inside DeepSeek Harness Settings: search, one-click install/upgrade and theme switching for every plugin in awesome-dsh-plugin.
 
@@ -78,7 +78,7 @@ dsh plugin --profile web add dshmarket
 
 ### MCP Registry
 
-[MCP Registry](https://github.com/modelcontextprotocol/registry) — `Curated list / registry` · ★ 7.5k · License: see repo · Works with: —
+[MCP Registry](https://github.com/modelcontextprotocol/registry) — `Curated list / registry` · ★ 7.6k · License: see repo · Works with: —
 
 Official community-driven registry service for MCP servers, with a public API for discovering published servers and their install metadata.
 
@@ -86,16 +86,16 @@ Official community-driven registry service for MCP servers, with a public API fo
 
 ### ECC agent harness optimizer
 
-[affaan-m/ECC](https://github.com/affaan-m/ECC) — `Agent Skills` · ★ 318k · License: MIT · Works with: All clients
+[affaan-m/ECC](https://github.com/affaan-m/ECC) — `Agent Skills` · ★ 323k · License: MIT · Works with: All clients
 
 Performance-optimization system for coding-agent harnesses bundling skills, instincts, memory, security and research-first development across Claude Code, Codex, OpenCode and Cursor.
 
 **Alternatives:**
 
-- [ruvnet/ruflo](https://github.com/ruvnet/ruflo) (★ 83k) — Long-running multi-agent harness that deploys swarms, coordinates autonomous workflows and adds adaptive memory and vector RAG.
+- [ruvnet/ruflo](https://github.com/ruvnet/ruflo) (★ 84k) — Long-running multi-agent harness that deploys swarms, coordinates autonomous workflows and adds adaptive memory and vector RAG.
 - [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) (★ 31k) — Very large bundle of 846 skills, 198 agents and 282 commands spanning engineering, marketing, product, compliance and research.
 - [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (★ 51k) — Local, agent-first control plane over a catalog of 2,000+ skills, with its own CLI, MCP server and validation workbench.
-- [wshobson/agents](https://github.com/wshobson/agents) (★ 43k) — Multi-harness plugin marketplace bundling 183 skills, 202 agents and 105 commands for Claude Code, Codex, Cursor and more.
+- [wshobson/agents](https://github.com/wshobson/agents) (★ 44k) — Multi-harness plugin marketplace bundling 183 skills, 202 agents and 105 commands for Claude Code, Codex, Cursor and more.
 
 <details><summary>Install</summary>
 
@@ -199,7 +199,7 @@ Curated resources for Claude Code: slash commands, CLAUDE.md files, hooks, workf
 
 ### awesome-dsh-plugin
 
-[awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) — `Curated list / registry` · ★ 26k · License: CC0-1.0 · Works with: —
+[awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) — `Curated list / registry` · ★ 27k · License: CC0-1.0 · Works with: —
 
 The full list of ~3,900 DeepSeek Harness plugins. This catalog imports its best entries and folds near-duplicates; browse the original for everything else.
 
@@ -207,7 +207,7 @@ The full list of ~3,900 DeepSeek Harness plugins. This catalog imports its best 
 
 ### Skill-Seekers skill generator
 
-[yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) — `Agent Skills` · ★ 15k · License: MIT · Works with: All clients
+[yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) — `Agent Skills` · ★ 16k · License: MIT · Works with: All clients
 
 Toolkit that converts documentation sites, GitHub repositories, PDFs and other sources into installable Claude AI skills, with automatic conflict detection.
 
@@ -297,11 +297,101 @@ npx skills add yusufkaraaslan/Skill_Seekers -a universal
 
 </details>
 
+<a id="everything-claude-code"></a>
+
+### Everything Claude Code toolkit
+
+[WorldFlowAI/everything-claude-code](https://github.com/WorldFlowAI/everything-claude-code) — `Agent Skills` · ★ 7.5k · License: see repo · Works with: All clients
+
+Single-repo Claude Code toolkit bundling agents, commands, skills, rules and hooks for productive AI-assisted development.
+
+<details><summary>Install</summary>
+
+**Claude Code**
+
+```bash
+npx skills add WorldFlowAI/everything-claude-code -a claude-code -g
+```
+
+**Codex CLI**
+
+```bash
+npx skills add WorldFlowAI/everything-claude-code -a codex -g
+```
+
+**Gemini CLI**
+
+```bash
+npx skills add WorldFlowAI/everything-claude-code -a gemini-cli -g
+```
+
+**Cursor**
+
+```bash
+npx skills add WorldFlowAI/everything-claude-code -a cursor -g
+```
+
+**VS Code (Copilot)**
+
+```bash
+npx skills add WorldFlowAI/everything-claude-code -a github-copilot -g
+```
+
+**OpenCode**
+
+```bash
+npx skills add WorldFlowAI/everything-claude-code -a opencode -g
+```
+
+**Cline**
+
+```bash
+npx skills add WorldFlowAI/everything-claude-code -a cline -g
+```
+
+**Windsurf**
+
+```bash
+npx skills add WorldFlowAI/everything-claude-code -a windsurf -g
+```
+
+**Zed**
+
+```bash
+npx skills add WorldFlowAI/everything-claude-code -a zed -g
+```
+
+**Goose**
+
+```bash
+npx skills add WorldFlowAI/everything-claude-code -a goose -g
+```
+
+**Kiro**
+
+```bash
+npx skills add WorldFlowAI/everything-claude-code -a kiro-cli -g
+```
+
+**Roo Code**
+
+```bash
+npx skills add WorldFlowAI/everything-claude-code -a roo -g
+```
+
+**DeepSeek Harness**
+
+```bash
+npx skills add WorldFlowAI/everything-claude-code -a universal
+```
+
+</details>
+
 <a id="tech-leads-club-agent-skills"></a>
 
 ### Validated skill registry
 
-[tech-leads-club/agent-skills](https://github.com/tech-leads-club/agent-skills) — `Agent Skills` · ★ 7.2k · License: see repo · Works with: All clients
+[tech-leads-club/agent-skills](https://github.com/tech-leads-club/agent-skills) — `Agent Skills` · ★ 7.3k · License: see repo · Works with: All clients
 
 Secure, validated skill registry for professional AI coding agents, extending Antigravity, Claude Code, Cursor, Copilot and more.
 
@@ -387,96 +477,6 @@ npx skills add tech-leads-club/agent-skills -a roo -g
 
 ```bash
 npx skills add tech-leads-club/agent-skills -a universal
-```
-
-</details>
-
-<a id="everything-claude-code"></a>
-
-### Everything Claude Code toolkit
-
-[WorldFlowAI/everything-claude-code](https://github.com/WorldFlowAI/everything-claude-code) — `Agent Skills` · ★ 7.2k · License: see repo · Works with: All clients
-
-Single-repo Claude Code toolkit bundling agents, commands, skills, rules and hooks for productive AI-assisted development.
-
-<details><summary>Install</summary>
-
-**Claude Code**
-
-```bash
-npx skills add WorldFlowAI/everything-claude-code -a claude-code -g
-```
-
-**Codex CLI**
-
-```bash
-npx skills add WorldFlowAI/everything-claude-code -a codex -g
-```
-
-**Gemini CLI**
-
-```bash
-npx skills add WorldFlowAI/everything-claude-code -a gemini-cli -g
-```
-
-**Cursor**
-
-```bash
-npx skills add WorldFlowAI/everything-claude-code -a cursor -g
-```
-
-**VS Code (Copilot)**
-
-```bash
-npx skills add WorldFlowAI/everything-claude-code -a github-copilot -g
-```
-
-**OpenCode**
-
-```bash
-npx skills add WorldFlowAI/everything-claude-code -a opencode -g
-```
-
-**Cline**
-
-```bash
-npx skills add WorldFlowAI/everything-claude-code -a cline -g
-```
-
-**Windsurf**
-
-```bash
-npx skills add WorldFlowAI/everything-claude-code -a windsurf -g
-```
-
-**Zed**
-
-```bash
-npx skills add WorldFlowAI/everything-claude-code -a zed -g
-```
-
-**Goose**
-
-```bash
-npx skills add WorldFlowAI/everything-claude-code -a goose -g
-```
-
-**Kiro**
-
-```bash
-npx skills add WorldFlowAI/everything-claude-code -a kiro-cli -g
-```
-
-**Roo Code**
-
-```bash
-npx skills add WorldFlowAI/everything-claude-code -a roo -g
-```
-
-**DeepSeek Harness**
-
-```bash
-npx skills add WorldFlowAI/everything-claude-code -a universal
 ```
 
 </details>
@@ -575,7 +575,7 @@ npx skills add anthropics/claude-plugins-community -a universal
 
 ### Claude ecosystem discovery hub
 
-[davepoon/buildwithclaude](https://github.com/davepoon/buildwithclaude) — `Agent Skills` · ★ 3.8k · License: MIT · Works with: All clients
+[davepoon/buildwithclaude](https://github.com/davepoon/buildwithclaude) — `Agent Skills` · ★ 3.9k · License: MIT · Works with: All clients
 
 Single hub for finding Claude skills, agents, commands, hooks, plugins and marketplace collections in one place.
 
@@ -678,8 +678,8 @@ Tool and skill set that installs, translates and shares agent skills across Clau
 
 **Alternatives:**
 
-- [runkids/skillshare](https://github.com/runkids/skillshare) (★ 3.6k) — Focuses on one-command syncing and team sharing of skills across CLI tools.
-- [xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager) (★ 8.0k) — Desktop GUI app for browsing and organizing skills across 50+ coding tools.
+- [runkids/skillshare](https://github.com/runkids/skillshare) (★ 3.7k) — Focuses on one-command syncing and team sharing of skills across CLI tools.
+- [xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager) (★ 8.1k) — Desktop GUI app for browsing and organizing skills across 50+ coding tools.
 - [numman-ali/openskills](https://github.com/numman-ali/openskills) (★ 11k) — Lightweight universal skills loader distributed as an npm package.
 
 <details><summary>Install</summary>
@@ -768,7 +768,7 @@ npx skills add rohitg00/skillkit -a universal
 
 ### Native skin marketplace
 
-[kingOfSoySauce/dsh-skin-market](https://github.com/kingOfSoySauce/dsh-skin-market) — `Native plugin` · ★ 354 · License: MIT · Works with: DeepSeek Harness only
+[kingOfSoySauce/dsh-skin-market](https://github.com/kingOfSoySauce/dsh-skin-market) — `Native plugin` · ★ 359 · License: MIT · Works with: DeepSeek Harness only
 
 Discovers community skins, shows previews and compatibility status, and provides verified one-click or manual installation paths.
 
@@ -786,7 +786,7 @@ dsh plugin --profile web add github:kingOfSoySauce/dsh-skin-market
 
 ### Chat-based plugin discovery
 
-[awesome-dsh-plugin/dsh-find-plugin](https://github.com/awesome-dsh-plugin/dsh-find-plugin) — `Native plugin` · ★ 245 · License: MIT · Works with: DeepSeek Harness only
+[awesome-dsh-plugin/dsh-find-plugin](https://github.com/awesome-dsh-plugin/dsh-find-plugin) — `Native plugin` · ★ 246 · License: MIT · Works with: DeepSeek Harness only
 
 Searches a curated plugin registry by keyword or category from inside the agent conversation and returns ready-to-run install commands, without opening the Settings UI.
 

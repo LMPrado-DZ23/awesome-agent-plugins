@@ -7,8 +7,8 @@
 - [Visual non-linear conversation map](#dsh-dsh-synapse) — Espaço de conversa visual e não linear para o DeepSeek Harness: sessões, continuações e ramificações viram um …
 - [Archived-session management panel](#dsh-dsh-archive-manager) — Adiciona uma página de sessões arquivadas em Settings para buscar, restaurar e excluir sessões arquivadas do D…
 - [Cross-tool session import and export](#dsh-dsh-chat-import) — Importa históricos de chat com fidelidade total de 13 agentes de codificação (Claude Code, Codex, ChatGPT, Cur…
-- [Conversation rewind via change ledger](#dsh-dsh-turn-rewind) — Retrocede o estado da conversa e do workspace, com base em um Change Ledger persistente.
 - [Cross-workspace session manager](#dsh-dsh-session-manager) — Gerenciador de sessões para a Web UI do DeepSeek Harness: exclui sessões, arquiva sessões, move sessões entre …
+- [Conversation rewind via change ledger](#dsh-dsh-turn-rewind) — Retrocede o estado da conversa e do workspace, com base em um Change Ledger persistente.
 - [Branch-based message editing and reroll](#dsh-dsh-message-edit) — Edição de mensagens baseada em ramificações, reroll, retry e uma linha do tempo de versões.
 - [One-click conversation sharing](#dsh-dsh-share) — Compartilha suas conversas com um clique.
 - [Full-session message history browser](#dsh-dsh-history) — Navega por todas as mensagens enviadas na sessão atual: listagem completa do histórico ordenada do mais novo, …
@@ -19,7 +19,7 @@
 
 ### Visual non-linear conversation map
 
-[liangmianya/dsh-synapse](https://github.com/liangmianya/dsh-synapse) — `Plugin nativo` · ★ 1.1k · Licença: MIT · Funciona com: DeepSeek Harness apenas
+[liangmianya/dsh-synapse](https://github.com/liangmianya/dsh-synapse) — `Plugin nativo` · ★ 1.3k · Licença: MIT · Funciona com: DeepSeek Harness apenas
 
 Espaço de conversa visual e não linear para o DeepSeek Harness: sessões, continuações e ramificações viram um mapa de conversa navegável.
 
@@ -37,13 +37,13 @@ dsh plugin --profile web add github:liangmianya/dsh-synapse
 
 ### Archived-session management panel
 
-[MichengAI/dsh-archive-manager](https://github.com/MichengAI/dsh-archive-manager) — `Plugin nativo` · ★ 423 · Licença: Apache-2.0 · Funciona com: DeepSeek Harness apenas
+[MichengAI/dsh-archive-manager](https://github.com/MichengAI/dsh-archive-manager) — `Plugin nativo` · ★ 445 · Licença: Apache-2.0 · Funciona com: DeepSeek Harness apenas
 
 Adiciona uma página de sessões arquivadas em Settings para buscar, restaurar e excluir sessões arquivadas do DeepSeek Harness por workspace.
 
 **Alternativas:**
 
-- [Ultronen/dsh-archived-chats](https://github.com/Ultronen/dsh-archived-chats) (★ 32) — Adiciona backup e restauração em ZIP, lixeira protegida por snapshot, contabilidade de armazenamento e tags/notas.
+- [Ultronen/dsh-archived-chats](https://github.com/Ultronen/dsh-archived-chats) (★ 34) — Adiciona backup e restauração em ZIP, lixeira protegida por snapshot, contabilidade de armazenamento e tags/notas.
 - [jasonrale/dsh-archive-manager](https://github.com/jasonrale/dsh-archive-manager) (★ 7) — Permite reabrir uma sessão arquivada e continuar conversando, ou excluí-la definitivamente, com busca de mensagens.
 
 <details><summary>Instalar</summary>
@@ -66,9 +66,9 @@ Importa históricos de chat com fidelidade total de 13 agentes de codificação 
 
 **Alternativas:**
 
-- [PerryLink/dsh-claude-move](https://github.com/PerryLink/dsh-claude-move) (★ 38) — Também migra memórias, habilidades, instruções e comandos de barra de quatro fontes, com um portão de aprovação.
+- [PerryLink/dsh-claude-move](https://github.com/PerryLink/dsh-claude-move) (★ 37) — Também migra memórias, habilidades, instruções e comandos de barra de quatro fontes, com um portão de aprovação.
 - [huguangyu666/dsh-plugin-session-import](https://github.com/huguangyu666/dsh-plugin-session-import) (★ 9) — Preserva chamadas de ferramentas e adiciona proteção contra sessões grandes demais e restauração de compactação do zcode.
-- [kirkchinese/claude2dsh](https://github.com/kirkchinese/claude2dsh) (★ 18) — Também importa habilidades e ativos de plugin, com sincronização bidirecional de volta para o JSONL do Claude Code.
+- [kirkchinese/claude2dsh](https://github.com/kirkchinese/claude2dsh) (★ 19) — Também importa habilidades e ativos de plugin, com sincronização bidirecional de volta para o JSONL do Claude Code.
 
 <details><summary>Instalar</summary>
 
@@ -80,34 +80,11 @@ dsh plugin --profile web add github:Nwflower/dsh-chat-import
 
 </details>
 
-<a id="dsh-dsh-turn-rewind"></a>
-
-### Conversation rewind via change ledger
-
-[Anionex/dsh-turn-rewind](https://github.com/Anionex/dsh-turn-rewind) — `Plugin nativo` · ★ 161 · Licença: BSD-3-Clause · Funciona com: DeepSeek Harness apenas
-
-Retrocede o estado da conversa e do workspace, com base em um Change Ledger persistente.
-
-**Alternativas:**
-
-- [SiriLee/dsh-rewind](https://github.com/SiriLee/dsh-rewind) (★ 327) — Retrocede no próprio lugar sem bifurcar a sessão, com restauração opcional de arquivos a partir do disco.
-- [limbo947/dsh-recall-plugin](https://github.com/limbo947/dsh-recall-plugin) (★ 56) — Adiciona um painel de confirmação com prévia de diff antes de reverter a conversa e os arquivos do workspace.
-
-<details><summary>Instalar</summary>
-
-**DeepSeek Harness**
-
-```bash
-dsh plugin --profile web add github:Anionex/dsh-turn-rewind
-```
-
-</details>
-
 <a id="dsh-dsh-session-manager"></a>
 
 ### Cross-workspace session manager
 
-[hkkz9522/dsh-session-manager](https://github.com/hkkz9522/dsh-session-manager) — `Plugin nativo` · ★ 153 · Licença: MIT · Funciona com: DeepSeek Harness apenas
+[hkkz9522/dsh-session-manager](https://github.com/hkkz9522/dsh-session-manager) — `Plugin nativo` · ★ 171 · Licença: MIT · Funciona com: DeepSeek Harness apenas
 
 Gerenciador de sessões para a Web UI do DeepSeek Harness: exclui sessões, arquiva sessões, move sessões entre workspaces e migra o preset de agente de uma sessão.
 
@@ -117,6 +94,29 @@ Gerenciador de sessões para a Web UI do DeepSeek Harness: exclui sessões, arqu
 
 ```bash
 dsh plugin --profile web add github:hkkz9522/dsh-session-manager
+```
+
+</details>
+
+<a id="dsh-dsh-turn-rewind"></a>
+
+### Conversation rewind via change ledger
+
+[Anionex/dsh-turn-rewind](https://github.com/Anionex/dsh-turn-rewind) — `Plugin nativo` · ★ 162 · Licença: BSD-3-Clause · Funciona com: DeepSeek Harness apenas
+
+Retrocede o estado da conversa e do workspace, com base em um Change Ledger persistente.
+
+**Alternativas:**
+
+- [SiriLee/dsh-rewind](https://github.com/SiriLee/dsh-rewind) (★ 337) — Retrocede no próprio lugar sem bifurcar a sessão, com restauração opcional de arquivos a partir do disco.
+- [limbo947/dsh-recall-plugin](https://github.com/limbo947/dsh-recall-plugin) (★ 57) — Adiciona um painel de confirmação com prévia de diff antes de reverter a conversa e os arquivos do workspace.
+
+<details><summary>Instalar</summary>
+
+**DeepSeek Harness**
+
+```bash
+dsh plugin --profile web add github:Anionex/dsh-turn-rewind
 ```
 
 </details>

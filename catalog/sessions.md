@@ -7,8 +7,8 @@
 - [Visual non-linear conversation map](#dsh-dsh-synapse) — Visual, non-linear conversation workspace for DeepSeek Harness: sessions, follow-ups, and branches become a br…
 - [Archived-session management panel](#dsh-dsh-archive-manager) — Adds an archived-sessions page in Settings to search, restore, and delete archived DeepSeek Harness sessions b…
 - [Cross-tool session import and export](#dsh-dsh-chat-import) — Import full-fidelity chat histories from 13 coding agents (Claude Code, Codex, ChatGPT, Cursor, Gemini, openco…
-- [Conversation rewind via change ledger](#dsh-dsh-turn-rewind) — Rewind conversation and workspace state, powered by a persistent Change Ledger.
 - [Cross-workspace session manager](#dsh-dsh-session-manager) — Session manager for the DeepSeek Harness Web UI: delete sessions, archive sessions, move sessions across works…
+- [Conversation rewind via change ledger](#dsh-dsh-turn-rewind) — Rewind conversation and workspace state, powered by a persistent Change Ledger.
 - [Branch-based message editing and reroll](#dsh-dsh-message-edit) — Branch-based message editing, reroll, retry, and a version timeline.
 - [One-click conversation sharing](#dsh-dsh-share) — Share your conversations with one click.
 - [Full-session message history browser](#dsh-dsh-history) — Browse every message you sent in the current session: full-history listing with newest-first sort, text filter…
@@ -19,7 +19,7 @@
 
 ### Visual non-linear conversation map
 
-[liangmianya/dsh-synapse](https://github.com/liangmianya/dsh-synapse) — `Native plugin` · ★ 1.1k · License: MIT · Works with: DeepSeek Harness only
+[liangmianya/dsh-synapse](https://github.com/liangmianya/dsh-synapse) — `Native plugin` · ★ 1.3k · License: MIT · Works with: DeepSeek Harness only
 
 Visual, non-linear conversation workspace for DeepSeek Harness: sessions, follow-ups, and branches become a browsable conversation map.
 
@@ -37,13 +37,13 @@ dsh plugin --profile web add github:liangmianya/dsh-synapse
 
 ### Archived-session management panel
 
-[MichengAI/dsh-archive-manager](https://github.com/MichengAI/dsh-archive-manager) — `Native plugin` · ★ 423 · License: Apache-2.0 · Works with: DeepSeek Harness only
+[MichengAI/dsh-archive-manager](https://github.com/MichengAI/dsh-archive-manager) — `Native plugin` · ★ 445 · License: Apache-2.0 · Works with: DeepSeek Harness only
 
 Adds an archived-sessions page in Settings to search, restore, and delete archived DeepSeek Harness sessions by workspace.
 
 **Alternatives:**
 
-- [Ultronen/dsh-archived-chats](https://github.com/Ultronen/dsh-archived-chats) (★ 32) — Adds ZIP backup and restore, a snapshot-protected recycle bin, storage accounting, and tags/notes.
+- [Ultronen/dsh-archived-chats](https://github.com/Ultronen/dsh-archived-chats) (★ 34) — Adds ZIP backup and restore, a snapshot-protected recycle bin, storage accounting, and tags/notes.
 - [jasonrale/dsh-archive-manager](https://github.com/jasonrale/dsh-archive-manager) (★ 7) — Lets you reopen an archived session and keep chatting, or hard-delete it, with message search.
 
 <details><summary>Install</summary>
@@ -66,9 +66,9 @@ Import full-fidelity chat histories from 13 coding agents (Claude Code, Codex, C
 
 **Alternatives:**
 
-- [PerryLink/dsh-claude-move](https://github.com/PerryLink/dsh-claude-move) (★ 38) — Also migrates memories, skills, instructions, and slash commands from four sources, with an approval gate.
+- [PerryLink/dsh-claude-move](https://github.com/PerryLink/dsh-claude-move) (★ 37) — Also migrates memories, skills, instructions, and slash commands from four sources, with an approval gate.
 - [huguangyu666/dsh-plugin-session-import](https://github.com/huguangyu666/dsh-plugin-session-import) (★ 9) — Preserves tool calls and adds oversized-session protection plus zcode compaction restore.
-- [kirkchinese/claude2dsh](https://github.com/kirkchinese/claude2dsh) (★ 18) — Also imports skills and plugin assets, with bidirectional sync back to Claude Code JSONL.
+- [kirkchinese/claude2dsh](https://github.com/kirkchinese/claude2dsh) (★ 19) — Also imports skills and plugin assets, with bidirectional sync back to Claude Code JSONL.
 
 <details><summary>Install</summary>
 
@@ -80,34 +80,11 @@ dsh plugin --profile web add github:Nwflower/dsh-chat-import
 
 </details>
 
-<a id="dsh-dsh-turn-rewind"></a>
-
-### Conversation rewind via change ledger
-
-[Anionex/dsh-turn-rewind](https://github.com/Anionex/dsh-turn-rewind) — `Native plugin` · ★ 161 · License: BSD-3-Clause · Works with: DeepSeek Harness only
-
-Rewind conversation and workspace state, powered by a persistent Change Ledger.
-
-**Alternatives:**
-
-- [SiriLee/dsh-rewind](https://github.com/SiriLee/dsh-rewind) (★ 327) — Rewinds in place without forking the session, with an optional disk-backed file restore.
-- [limbo947/dsh-recall-plugin](https://github.com/limbo947/dsh-recall-plugin) (★ 56) — Adds a diff-preview confirmation panel before rolling back the conversation and workspace files.
-
-<details><summary>Install</summary>
-
-**DeepSeek Harness**
-
-```bash
-dsh plugin --profile web add github:Anionex/dsh-turn-rewind
-```
-
-</details>
-
 <a id="dsh-dsh-session-manager"></a>
 
 ### Cross-workspace session manager
 
-[hkkz9522/dsh-session-manager](https://github.com/hkkz9522/dsh-session-manager) — `Native plugin` · ★ 153 · License: MIT · Works with: DeepSeek Harness only
+[hkkz9522/dsh-session-manager](https://github.com/hkkz9522/dsh-session-manager) — `Native plugin` · ★ 171 · License: MIT · Works with: DeepSeek Harness only
 
 Session manager for the DeepSeek Harness Web UI: delete sessions, archive sessions, move sessions across workspaces, and migrate a session's agent preset.
 
@@ -117,6 +94,29 @@ Session manager for the DeepSeek Harness Web UI: delete sessions, archive sessio
 
 ```bash
 dsh plugin --profile web add github:hkkz9522/dsh-session-manager
+```
+
+</details>
+
+<a id="dsh-dsh-turn-rewind"></a>
+
+### Conversation rewind via change ledger
+
+[Anionex/dsh-turn-rewind](https://github.com/Anionex/dsh-turn-rewind) — `Native plugin` · ★ 162 · License: BSD-3-Clause · Works with: DeepSeek Harness only
+
+Rewind conversation and workspace state, powered by a persistent Change Ledger.
+
+**Alternatives:**
+
+- [SiriLee/dsh-rewind](https://github.com/SiriLee/dsh-rewind) (★ 337) — Rewinds in place without forking the session, with an optional disk-backed file restore.
+- [limbo947/dsh-recall-plugin](https://github.com/limbo947/dsh-recall-plugin) (★ 57) — Adds a diff-preview confirmation panel before rolling back the conversation and workspace files.
+
+<details><summary>Install</summary>
+
+**DeepSeek Harness**
+
+```bash
+dsh plugin --profile web add github:Anionex/dsh-turn-rewind
 ```
 
 </details>

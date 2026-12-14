@@ -423,7 +423,7 @@ extensions:
 
 ### Codebase intelligence for agents
 
-[Repowise](https://github.com/repowise-dev/repowise) — `Servidor MCP` · ★ 8.5k · Licença: AGPL-3.0 · Funciona com: Todos os clientes
+[Repowise](https://github.com/repowise-dev/repowise) — `Servidor MCP` · ★ 8.6k · Licença: AGPL-3.0 · Funciona com: Todos os clientes
 
 Inteligência de código para agentes: grafo de dependências, histórico do git, documentação, decisões e saúde do código.
 
@@ -612,7 +612,7 @@ extensions:
 
 ### Entity-level semantic code diff
 
-[Ataraxy-Labs/sem](https://github.com/Ataraxy-Labs/sem) — `Servidor MCP` · ★ 3.5k · Licença: Apache-2.0 · Funciona com: Todos os clientes
+[Ataraxy-Labs/sem](https://github.com/Ataraxy-Labs/sem) — `Servidor MCP` · ★ 3.7k · Licença: Apache-2.0 · Funciona com: Todos os clientes
 
 Inteligência de código no nível de entidade: diff semântico, análise de impacto, blame e contexto para agentes de IA.
 
@@ -1163,7 +1163,7 @@ extensions:
 
 ### GitHub code research platform
 
-[Octocode MCP - AI Context Platform](https://github.com/bgauryy/octocode-mcp) — `Servidor MCP` · ★ 979 · Licença: MIT · Funciona com: Todos os clientes
+[Octocode MCP - AI Context Platform](https://github.com/bgauryy/octocode-mcp) — `Servidor MCP` · ★ 984 · Licença: MIT · Funciona com: Todos os clientes
 
 Plataforma de pesquisa de código com IA para buscar, analisar e extrair informações de qualquer repositório do GitHub; exige GITHUB_TOKEN.
 
@@ -1378,7 +1378,7 @@ extensions:
 
 ### Layered code graph with SCIP
 
-[Hex Graph](https://github.com/levnikolaevich/claude-code-skills) — `Servidor MCP` · ★ 599 · Licença: MIT · Funciona com: Todos os clientes
+[Hex Graph](https://github.com/levnikolaevich/claude-code-skills) — `Servidor MCP` · ★ 601 · Licença: MIT · Funciona com: Todos os clientes
 
 Servidor de grafo de código determinístico em camadas, com overlays de frameworks e interoperabilidade SCIP.
 
@@ -1567,7 +1567,7 @@ extensions:
 
 ### Local semantic code indexer
 
-[Octocode](https://github.com/muvon/octocode) — `Servidor MCP` · ★ 532 · Licença: Apache-2.0 · Funciona com: Todos os clientes
+[Octocode](https://github.com/muvon/octocode) — `Servidor MCP` · ★ 531 · Licença: Apache-2.0 · Funciona com: Todos os clientes
 
 Indexador de código com IA para um repositório local, com busca semântica e grafos de conhecimento.
 

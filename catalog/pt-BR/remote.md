@@ -27,8 +27,8 @@ Um servidor para automação estilo computer-use no Windows.
 **Alternativas:**
 
 - [Ui.Vision MCP](https://github.com/A9T9/RPA/tree/main/mcp) — Automação RPA de navegador e desktop com OCR, reconhecimento de imagem e controle real de mouse e teclado.
-- [Computer Use](https://github.com/domdomegg/computer-use-mcp) (★ 413) — Controle de computador genérico e multiplataforma via capturas de tela, mouse e teclado.
-- [jfarcand/mirroir-mcp](https://github.com/jfarcand/mirroir-mcp) (★ 477) — Controla um iPhone real via o iPhone Mirroring do macOS: captura de tela, toque, deslize e digitação.
+- [Computer Use](https://github.com/domdomegg/computer-use-mcp) (★ 415) — Controle de computador genérico e multiplataforma via capturas de tela, mouse e teclado.
+- [jfarcand/mirroir-mcp](https://github.com/jfarcand/mirroir-mcp) (★ 545) — Controla um iPhone real via o iPhone Mirroring do macOS: captura de tela, toque, deslize e digitação.
 
 <details><summary>Instalar</summary>
 
@@ -215,7 +215,7 @@ Controla dispositivos Android e iOS reais com agentes de LLM: tocar, deslizar, d
 
 - [mobile-next/mobile-mcp](https://github.com/mobile-next/mobile-mcp) (★ 11k) — Servidor para desenvolvimento, automação e testes mobile em iOS e Android.
 - [agent-device](https://github.com/callstack/agent-device) (★ 5.7k) — Verifica, controla e depura apps reais de iOS, Android, TV e desktop.
-- [Argent](https://github.com/software-mansion/argent) (★ 3.3k) — Controla simuladores de iOS, emuladores de Android, TVs e apps Electron/web a partir de um agente de código.
+- [Argent](https://github.com/software-mansion/argent) (★ 3.4k) — Controla simuladores de iOS, emuladores de Android, TVs e apps Electron/web a partir de um agente de código.
 
 <details><summary>Instalar</summary>
 
@@ -410,7 +410,7 @@ Acesse e controle uma sessão do DeepSeek Harness a partir de um app Android ou 
 - [Blank-not-black/dsh-Remote#plugin](https://github.com/Blank-not-black/dsh-Remote/tree/main/packages/plugin) — Adiciona barra lateral/admin, gateway com token autorrecuperável, transferência /fs até 2GB e troca automática de servidor por latência.
 - [Z-6354/dsh-mobile-hanui](https://github.com/Z-6354/dsh-mobile-hanui) (★ 18) — Adiciona PWA instalável com suporte offline, notificações push e gestos de toque como puxar para atualizar e deslizar da borda para voltar.
 - [zhu1090093659/dsh-web#packages/dsh-remote-web-ui](https://github.com/zhu1090093659/dsh-web/tree/main/packages/dsh-remote-web-ui) — Adiciona pareamento por QR code em canal com token, com sync em tempo real via SSE entre os modos de interface móvel e desktop.
-- [zexadev/dsh-tether](https://github.com/zexadev/dsh-tether) (★ 114) — Adiciona conexão ponto a ponto via iroh, sem necessidade de servidor, com fallback para um relay que só transporta dados cifrados.
+- [zexadev/dsh-tether](https://github.com/zexadev/dsh-tether) (★ 116) — Adiciona conexão ponto a ponto via iroh, sem necessidade de servidor, com fallback para um relay que só transporta dados cifrados.
 
 <details><summary>Instalar</summary>
 
@@ -426,13 +426,13 @@ dsh plugin --profile web add github:saya-ch/dsh-mobile
 
 ### Policy-gated SSH access
 
-[SSH — policy-gated remote access](https://github.com/tufantunc/ssh-mcp) — `Servidor MCP` · ★ 932 · Licença: MIT · Funciona com: Todos os clientes
+[SSH — policy-gated remote access](https://github.com/tufantunc/ssh-mcp) — `Servidor MCP` · ★ 953 · Licença: MIT · Funciona com: Todos os clientes
 
 SSH auditado e controlado por política para hosts Linux e Windows, com papéis, aprovações e log de auditoria; exige senha ou passphrase de SSH.
 
 **Alternativas:**
 
-- [bvisible/mcp-ssh-manager](https://github.com/bvisible/mcp-ssh-manager) (★ 564) — Gestão de servidores SSH para agentes, com modos de segurança somente leitura e allowlist por servidor.
+- [bvisible/mcp-ssh-manager](https://github.com/bvisible/mcp-ssh-manager) (★ 574) — Gestão de servidores SSH para agentes, com modos de segurança somente leitura e allowlist por servidor.
 - [emisar](https://github.com/andrewdryga/emisar) (★ 471) — Permite que a IA opere servidores sem SSH, escolhendo e aprovando mudanças arriscadas com trilha de auditoria completa.
 - [rhel-lightspeed/linux-mcp-server](https://github.com/rhel-lightspeed/linux-mcp-server) (★ 333) — Administração e diagnóstico de sistemas Linux, somente leitura.
 
@@ -665,7 +665,7 @@ extensions:
 
 ### Live iOS device control
 
-[ZSeven-W/dsh-ios](https://github.com/ZSeven-W/dsh-ios) — `Plugin nativo` · ★ 491 · Licença: MIT · Funciona com: DeepSeek Harness apenas
+[ZSeven-W/dsh-ios](https://github.com/ZSeven-W/dsh-ios) — `Plugin nativo` · ★ 496 · Licença: MIT · Funciona com: DeepSeek Harness apenas
 
 Coloca um Simulador iOS ativo ou um iPhone conectado por USB dentro da conversa, com 22 ferramentas para inicializar, compilar, controlar a interface por identidade de acessibilidade ou texto via OCR, e hot-reload de previews SwiftUI.
 
@@ -683,7 +683,7 @@ dsh plugin --profile web add github:ZSeven-W/dsh-ios
 
 ### Live Android device control
 
-[ZSeven-W/dsh-android](https://github.com/ZSeven-W/dsh-android) — `Plugin nativo` · ★ 378 · Licença: MIT · Funciona com: DeepSeek Harness apenas
+[ZSeven-W/dsh-android](https://github.com/ZSeven-W/dsh-android) — `Plugin nativo` · ★ 383 · Licença: MIT · Funciona com: DeepSeek Harness apenas
 
 Coloca um emulador Android ativo ou um telefone via USB dentro da conversa, controlado via adb, com 20 ferramentas para streaming, build/run com Gradle, interação por árvore de UI ou OCR, logcat e inspeção de processos/memória.
 
@@ -701,13 +701,13 @@ dsh plugin --profile web add github:ZSeven-W/dsh-android
 
 ### Drive DSH from chat apps
 
-[wenbin-wb/dsh-bridge](https://github.com/wenbin-wb/dsh-bridge) — `Plugin nativo` · ★ 272 · Licença: MIT · Funciona com: DeepSeek Harness apenas
+[wenbin-wb/dsh-bridge](https://github.com/wenbin-wb/dsh-bridge) — `Plugin nativo` · ★ 274 · Licença: MIT · Funciona com: DeepSeek Harness apenas
 
 Adiciona acesso remoto e móvel via QR code na LAN e túneis Cloudflare ou personalizados, além de integrações de bot com WeChat, QQ, Feishu e Telegram, com autenticação embutida.
 
 **Alternativas:**
 
-- [zhuiyueya/dsh-im-gateway](https://github.com/zhuiyueya/dsh-im-gateway) (★ 61) — Agrega mais de 20 plataformas de chat, incluindo Discord e WhatsApp, em sessões unificadas com aprovações remotas e lista allowedUserIds.
+- [zhuiyueya/dsh-im-gateway](https://github.com/zhuiyueya/dsh-im-gateway) (★ 60) — Agrega mais de 20 plataformas de chat, incluindo Discord e WhatsApp, em sessões unificadas com aprovações remotas e lista allowedUserIds.
 
 <details><summary>Instalar</summary>
 
@@ -729,7 +729,7 @@ Oferece acesso total à API do servidor (settings, credentials, host.listDirecto
 
 **Alternativas:**
 
-- [liguobao/deepseek-harness-remote](https://github.com/liguobao/deepseek-harness-remote) (★ 4.3k) — Usa criptografia ponta a ponta (Noise IK + WebRTC/relay) e restringe clientes a pré-visualização somente leitura, sem shell ou área remota.
+- [liguobao/deepseek-harness-remote](https://github.com/liguobao/deepseek-harness-remote) (★ 4.6k) — Usa criptografia ponta a ponta (Noise IK + WebRTC/relay) e restringe clientes a pré-visualização somente leitura, sem shell ou área remota.
 - [Buzzso/dsh-sev](https://github.com/Buzzso/dsh-sev) (★ 139) — Gerencia seu próprio host DSH remoto pela GUI local via túneis SSH que se autorrecuperam e uma lista combinada de sessões locais e remotas.
 - [Linjiangxian0203/dsh-remote-tunnel](https://github.com/Linjiangxian0203/dsh-remote-tunnel) (★ 8) — Executa o dsh web em servidor Linux remoto via systemd (sem root), atrás de túnel SSH autorreconectável, com portas e auditoria.
 

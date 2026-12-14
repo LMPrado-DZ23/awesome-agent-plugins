@@ -21,8 +21,8 @@
 - [Terraform workflow automation](#terraform-mcp-server) — Servidor oficial da Hashicorp para geração de Terraform mais precisa e workflows automatizados para HCP e Terr…
 - [Application observability agent](#superlog-mcp) — Agente open-source que observa e ajuda a corrigir uma aplicação: consulta logs, traces, métricas e incidentes.
 - [Multi-model database access](#arcadedb-mcp) — Servidor embutido do banco multi-modelo ArcadeDB: grafo, documento, vetor e séries temporais.
-- [MongoDB database access](#mongodb-mcp-server) — Servidor oficial do MongoDB para operações de banco de dados a partir de agentes de IA.
 - [SQL-native cloud provisioning](#stackql-mcp) — Motor de consulta e provisionamento nativo em SQL para infraestrutura de nuvem.
+- [MongoDB database access](#mongodb-mcp-server) — Servidor oficial do MongoDB para operações de banco de dados a partir de agentes de IA.
 - [Amazon SES observability](#sessy-mcp) — Observabilidade somente leitura do Amazon SES: busca eventos, inspeciona bounces e traz estatísticas de entreg…
 - [Query ClickHouse clusters](#mcp-clickhouse) — Servidor oficial para consultar e explorar clusters ClickHouse e o chDB.
 - [Proxmox VE management](#proxmoxmcp-plus) — Gerencia VMs, LXCs, snapshots, backups, storage e operações de cluster no Proxmox VE.
@@ -404,7 +404,7 @@ extensions:
 
 ### AWS MCP servers
 
-[AWS MCP servers](https://github.com/awslabs/mcp) — `Lista / registro` · ★ 10.0k · Licença: Apache-2.0 · Funciona com: —
+[AWS MCP servers](https://github.com/awslabs/mcp) — `Lista / registro` · ★ 10k · Licença: Apache-2.0 · Funciona com: —
 
 Servidores MCP open source para AWS (documentação, CDK, análise de custo, bancos de dados, Lambda e mais), cada um com suas instruções de instalação.
 
@@ -574,7 +574,7 @@ extensions:
 
 ### Google Cloud agent development CLI
 
-[google/agents-cli](https://github.com/google/agents-cli) — `Plugin nativo` · ★ 6.5k · Licença: Apache-2.0 · Funciona com: Gemini CLI apenas
+[google/agents-cli](https://github.com/google/agents-cli) — `Plugin nativo` · ★ 6.6k · Licença: Apache-2.0 · Funciona com: Gemini CLI apenas
 
 CLI e skills que transformam qualquer assistente de código em especialista em criar, avaliar e implantar agentes de IA no Agent Development Kit do Google Cloud.
 
@@ -852,7 +852,7 @@ npx skills add aws/agent-toolkit-for-aws -a universal
 
 ### Grafana dashboards and data
 
-[grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) — `Servidor MCP` · ★ 3.7k · Licença: Apache-2.0 · Funciona com: Todos os clientes
+[grafana/mcp-grafana](https://github.com/grafana/mcp-grafana) — `Servidor MCP` · ★ 3.8k · Licença: Apache-2.0 · Funciona com: Todos os clientes
 
 Servidor oficial que dá acesso a dashboards, fontes de dados e mais recursos do Grafana.
 
@@ -1149,7 +1149,7 @@ extensions:
 
 ### Cloudflare agent skills
 
-[cloudflare/skills](https://github.com/cloudflare/skills) — `Agent Skills` · ★ 3.6k · Licença: Apache-2.0 · Funciona com: Todos os clientes
+[cloudflare/skills](https://github.com/cloudflare/skills) — `Agent Skills` · ★ 3.7k · Licença: Apache-2.0 · Funciona com: Todos os clientes
 
 Skills que ensinam agentes de código a construir aplicações e infraestrutura na plataforma da Cloudflare.
 
@@ -1239,7 +1239,7 @@ npx skills add cloudflare/skills -a universal
 
 ### Supabase MCP
 
-[Supabase MCP](https://github.com/supabase/mcp) — `Servidor MCP` · ★ 3.0k · Licença: Apache-2.0 · Funciona com: Todos os clientes
+[Supabase MCP](https://github.com/supabase/mcp) — `Servidor MCP` · ★ 3.1k · Licença: Apache-2.0 · Funciona com: Todos os clientes
 
 Gerencie projetos Supabase pelo agente: tabelas, SQL, migrations, edge functions, logs e docs. Modos somente leitura e por projeto via parâmetros na URL.
 
@@ -1401,7 +1401,7 @@ extensions:
 
 ### FHIR healthcare data platform
 
-[medplum/medplum](https://github.com/medplum/medplum) — `Servidor MCP` · ★ 2.8k · Licença: Apache-2.0 · Funciona com: Todos os clientes
+[medplum/medplum](https://github.com/medplum/medplum) — `Servidor MCP` · ★ 2.9k · Licença: Apache-2.0 · Funciona com: Todos os clientes
 
 Acessa e gerencia com segurança dados de saúde no formato FHIR armazenados no Medplum.
 
@@ -2410,6 +2410,211 @@ extensions:
 
 </details>
 
+<a id="stackql-mcp"></a>
+
+### SQL-native cloud provisioning
+
+[StackQL MCP Server](https://github.com/stackql/stackql) — `Servidor MCP` · ★ 1.2k · Licença: MIT · Funciona com: Todos os clientes
+
+Motor de consulta e provisionamento nativo em SQL para infraestrutura de nuvem.
+
+<details><summary>Instalar</summary>
+
+**Claude Code**
+
+```bash
+claude mcp add --transport stdio stackql-mcp -- docker run -i --rm docker.io/stackql/stackql-mcp:0.11.669
+```
+
+**Codex CLI**
+
+```bash
+codex mcp add stackql-mcp -- docker run -i --rm docker.io/stackql/stackql-mcp:0.11.669
+```
+
+**Gemini CLI**
+
+```bash
+gemini mcp add stackql-mcp docker run -i --rm docker.io/stackql/stackql-mcp:0.11.669
+```
+
+**Cursor** — Arquivo: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "stackql-mcp": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "docker.io/stackql/stackql-mcp:0.11.669"
+      ]
+    }
+  }
+}
+```
+
+**VS Code (Copilot)** — Arquivo: `.vscode/mcp.json`
+
+```json
+{
+  "servers": {
+    "stackql-mcp": {
+      "type": "stdio",
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "docker.io/stackql/stackql-mcp:0.11.669"
+      ]
+    }
+  }
+}
+```
+
+**OpenCode** — Arquivo: `opencode.json`
+
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "stackql-mcp": {
+      "type": "local",
+      "command": [
+        "docker",
+        "run",
+        "-i",
+        "--rm",
+        "docker.io/stackql/stackql-mcp:0.11.669"
+      ],
+      "enabled": true
+    }
+  }
+}
+```
+
+**Cline** — Arquivo: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
+
+```json
+{
+  "mcpServers": {
+    "stackql-mcp": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "docker.io/stackql/stackql-mcp:0.11.669"
+      ]
+    }
+  }
+}
+```
+
+**Windsurf** — Arquivo: `~/.codeium/windsurf/mcp_config.json`
+
+```json
+{
+  "mcpServers": {
+    "stackql-mcp": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "docker.io/stackql/stackql-mcp:0.11.669"
+      ]
+    }
+  }
+}
+```
+
+**Zed** — Arquivo: `~/.config/zed/settings.json (or .zed/settings.json)`
+
+```json
+{
+  "context_servers": {
+    "stackql-mcp": {
+      "source": "custom",
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "docker.io/stackql/stackql-mcp:0.11.669"
+      ]
+    }
+  }
+}
+```
+
+**Goose** — Arquivo: `~/.config/goose/config.yaml`
+
+```yaml
+extensions:
+  stackql-mcp:
+    type: stdio
+    cmd: docker
+    args: ["run","-i","--rm","docker.io/stackql/stackql-mcp:0.11.669"]
+    enabled: true
+```
+
+**Kiro** — Arquivo: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "stackql-mcp": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "docker.io/stackql/stackql-mcp:0.11.669"
+      ]
+    }
+  }
+}
+```
+
+**Roo Code** — Arquivo: `.roo/mcp.json`
+
+```json
+{
+  "mcpServers": {
+    "stackql-mcp": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "docker.io/stackql/stackql-mcp:0.11.669"
+      ]
+    }
+  }
+}
+```
+
+**DeepSeek Harness** — Arquivo: `stackql-mcp.cordis.yml  →  dsh web --patch ./stackql-mcp.cordis.yml`
+
+```yaml
+- insert:
+    - id: mcp-stackql-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: stackql-mcp
+        transport: stdio
+        command: docker
+        args: ["run","-i","--rm","docker.io/stackql/stackql-mcp:0.11.669"]
+        env: {}
+        cwd: !!js process.cwd()
+```
+
+</details>
+
 <a id="mongodb-mcp-server"></a>
 
 ### MongoDB database access
@@ -2652,216 +2857,11 @@ extensions:
 
 </details>
 
-<a id="stackql-mcp"></a>
-
-### SQL-native cloud provisioning
-
-[StackQL MCP Server](https://github.com/stackql/stackql) — `Servidor MCP` · ★ 1.1k · Licença: MIT · Funciona com: Todos os clientes
-
-Motor de consulta e provisionamento nativo em SQL para infraestrutura de nuvem.
-
-<details><summary>Instalar</summary>
-
-**Claude Code**
-
-```bash
-claude mcp add --transport stdio stackql-mcp -- docker run -i --rm docker.io/stackql/stackql-mcp:0.11.669
-```
-
-**Codex CLI**
-
-```bash
-codex mcp add stackql-mcp -- docker run -i --rm docker.io/stackql/stackql-mcp:0.11.669
-```
-
-**Gemini CLI**
-
-```bash
-gemini mcp add stackql-mcp docker run -i --rm docker.io/stackql/stackql-mcp:0.11.669
-```
-
-**Cursor** — Arquivo: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
-
-```json
-{
-  "mcpServers": {
-    "stackql-mcp": {
-      "command": "docker",
-      "args": [
-        "run",
-        "-i",
-        "--rm",
-        "docker.io/stackql/stackql-mcp:0.11.669"
-      ]
-    }
-  }
-}
-```
-
-**VS Code (Copilot)** — Arquivo: `.vscode/mcp.json`
-
-```json
-{
-  "servers": {
-    "stackql-mcp": {
-      "type": "stdio",
-      "command": "docker",
-      "args": [
-        "run",
-        "-i",
-        "--rm",
-        "docker.io/stackql/stackql-mcp:0.11.669"
-      ]
-    }
-  }
-}
-```
-
-**OpenCode** — Arquivo: `opencode.json`
-
-```json
-{
-  "$schema": "https://opencode.ai/config.json",
-  "mcp": {
-    "stackql-mcp": {
-      "type": "local",
-      "command": [
-        "docker",
-        "run",
-        "-i",
-        "--rm",
-        "docker.io/stackql/stackql-mcp:0.11.669"
-      ],
-      "enabled": true
-    }
-  }
-}
-```
-
-**Cline** — Arquivo: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
-
-```json
-{
-  "mcpServers": {
-    "stackql-mcp": {
-      "command": "docker",
-      "args": [
-        "run",
-        "-i",
-        "--rm",
-        "docker.io/stackql/stackql-mcp:0.11.669"
-      ]
-    }
-  }
-}
-```
-
-**Windsurf** — Arquivo: `~/.codeium/windsurf/mcp_config.json`
-
-```json
-{
-  "mcpServers": {
-    "stackql-mcp": {
-      "command": "docker",
-      "args": [
-        "run",
-        "-i",
-        "--rm",
-        "docker.io/stackql/stackql-mcp:0.11.669"
-      ]
-    }
-  }
-}
-```
-
-**Zed** — Arquivo: `~/.config/zed/settings.json (or .zed/settings.json)`
-
-```json
-{
-  "context_servers": {
-    "stackql-mcp": {
-      "source": "custom",
-      "command": "docker",
-      "args": [
-        "run",
-        "-i",
-        "--rm",
-        "docker.io/stackql/stackql-mcp:0.11.669"
-      ]
-    }
-  }
-}
-```
-
-**Goose** — Arquivo: `~/.config/goose/config.yaml`
-
-```yaml
-extensions:
-  stackql-mcp:
-    type: stdio
-    cmd: docker
-    args: ["run","-i","--rm","docker.io/stackql/stackql-mcp:0.11.669"]
-    enabled: true
-```
-
-**Kiro** — Arquivo: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
-
-```json
-{
-  "mcpServers": {
-    "stackql-mcp": {
-      "command": "docker",
-      "args": [
-        "run",
-        "-i",
-        "--rm",
-        "docker.io/stackql/stackql-mcp:0.11.669"
-      ]
-    }
-  }
-}
-```
-
-**Roo Code** — Arquivo: `.roo/mcp.json`
-
-```json
-{
-  "mcpServers": {
-    "stackql-mcp": {
-      "command": "docker",
-      "args": [
-        "run",
-        "-i",
-        "--rm",
-        "docker.io/stackql/stackql-mcp:0.11.669"
-      ]
-    }
-  }
-}
-```
-
-**DeepSeek Harness** — Arquivo: `stackql-mcp.cordis.yml  →  dsh web --patch ./stackql-mcp.cordis.yml`
-
-```yaml
-- insert:
-    - id: mcp-stackql-mcp
-      name: '@deepseek-ai/dsh-mcp-client'
-      config:
-        serverName: stackql-mcp
-        transport: stdio
-        command: docker
-        args: ["run","-i","--rm","docker.io/stackql/stackql-mcp:0.11.669"]
-        env: {}
-        cwd: !!js process.cwd()
-```
-
-</details>
-
 <a id="sessy-mcp"></a>
 
 ### Amazon SES observability
 
-[Sessy — Amazon SES observability](https://github.com/marckohlbrugge/sessy) — `Servidor MCP` · ★ 945 · Licença: ver repo · Funciona com: Todos os clientes
+[Sessy — Amazon SES observability](https://github.com/marckohlbrugge/sessy) — `Servidor MCP` · ★ 946 · Licença: ver repo · Funciona com: Todos os clientes
 
 Observabilidade somente leitura do Amazon SES: busca eventos, inspeciona bounces e traz estatísticas de entrega; exige token de Authorization.
 
@@ -3049,7 +3049,7 @@ extensions:
 
 ### Query ClickHouse clusters
 
-[ClickHouse](https://github.com/ClickHouse/mcp-clickhouse) — `Servidor MCP` · ★ 921 · Licença: Apache-2.0 · Funciona com: Todos os clientes
+[ClickHouse](https://github.com/ClickHouse/mcp-clickhouse) — `Servidor MCP` · ★ 930 · Licença: Apache-2.0 · Funciona com: Todos os clientes
 
 Servidor oficial para consultar e explorar clusters ClickHouse e o chDB.
 
@@ -3274,7 +3274,7 @@ extensions:
 
 ### Proxmox VE management
 
-[ProxmoxMCP-Plus](https://github.com/RekklesNA/ProxmoxMCP-Plus) — `Servidor MCP` · ★ 684 · Licença: MIT · Funciona com: Todos os clientes
+[ProxmoxMCP-Plus](https://github.com/RekklesNA/ProxmoxMCP-Plus) — `Servidor MCP` · ★ 697 · Licença: MIT · Funciona com: Todos os clientes
 
 Gerencia VMs, LXCs, snapshots, backups, storage e operações de cluster no Proxmox VE.
 
@@ -3508,7 +3508,7 @@ extensions:
 
 ### Neon serverless Postgres management
 
-[Neon](https://github.com/neondatabase/mcp-server-neon) — `Servidor MCP` · ★ 670 · Licença: MIT · Funciona com: Todos os clientes
+[Neon](https://github.com/neondatabase/mcp-server-neon) — `Servidor MCP` · ★ 672 · Licença: MIT · Funciona com: Todos os clientes
 
 Servidor oficial para gerenciar projetos Neon e bancos Postgres Lakebase; exige token de Authorization.
 
@@ -4145,7 +4145,7 @@ extensions:
 
 ### Prometheus metrics and PromQL
 
-[Prometheus MCP Server](https://github.com/pab1it0/prometheus-mcp-server) — `Servidor MCP` · ★ 527 · Licença: MIT · Funciona com: Todos os clientes
+[Prometheus MCP Server](https://github.com/pab1it0/prometheus-mcp-server) — `Servidor MCP` · ★ 529 · Licença: MIT · Funciona com: Todos os clientes
 
 Dá acesso a métricas do Prometheus e execução de consultas PromQL para assistentes de IA.
 
@@ -4631,7 +4631,7 @@ extensions:
 
 ### Elasticsearch queries
 
-[cr7258/elasticsearch-mcp-server](https://github.com/cr7258/elasticsearch-mcp-server) — `Servidor MCP` · ★ 324 · Licença: Apache-2.0 · Funciona com: Todos os clientes
+[cr7258/elasticsearch-mcp-server](https://github.com/cr7258/elasticsearch-mcp-server) — `Servidor MCP` · ★ 325 · Licença: Apache-2.0 · Funciona com: Todos os clientes
 
 Interage com o Elasticsearch para busca e analytics; exige ELASTICSEARCH_API_KEY ou senha.
 
@@ -4847,7 +4847,7 @@ extensions:
 
 ### Snowflake data platform
 
-[OSS Snowflake MCP Server](https://github.com/Snowflake-Labs/mcp) — `Servidor MCP` · ★ 303 · Licença: Apache-2.0 · Funciona com: Todos os clientes
+[OSS Snowflake MCP Server](https://github.com/Snowflake-Labs/mcp) — `Servidor MCP` · ★ 302 · Licença: Apache-2.0 · Funciona com: Todos os clientes
 
 Servidor para o Snowflake, da Snowflake Labs.
 

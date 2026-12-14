@@ -9,8 +9,8 @@
 - [Markdown notes as agent memory](#iwe-mcp) — Runs a Markdown knowledge base as agent memory against the notes directory it is started in.
 - [Cross-agent shared long-term memory](#dsh-dsh-mnemon) — Local-first persistent memory shared across Mnemon-enabled agents: runtime memory, searchable project document…
 - [Obsidian notes access](#obsidian-mcp-server) — Reads, writes, searches, and edits Obsidian notes, tags, and frontmatter; needs an OBSIDIAN_API_KEY.
-- [Typed knowledge-graph memory](#dsh-graph-memory) — Traceable, searchable cross-session memory that stores conversation knowledge as typed graph nodes (task/skill…
 - [Local-first agentic RAG](#haiku-rag-mcp) — Local-first agentic RAG with citations: hybrid search, reranking, and multimodal document retrieval.
+- [Typed knowledge-graph memory](#dsh-graph-memory) — Traceable, searchable cross-session memory that stores conversation knowledge as typed graph nodes (task/skill…
 - [Failure-recovery lessons knowledge base](#dsh-misakanet) — Search and record failure-recovery lessons from real engineering sessions, with BM25 plus semantic RAG retriev…
 - [Anytype encrypted wiki access](#anytype-mcp) — Official server for the Anytype API, an encrypted, local, and collaborative wiki; needs OPENAPI_MCP_HEADERS.
 - [Team chat to knowledge graph](#beever-atlas-mcp) — Open-source knowledge base that turns team chat into a typed knowledge graph and an auto-generated wiki.
@@ -34,7 +34,7 @@
 
 ### Reasoning memory for agents
 
-[Honcho](https://github.com/plastic-labs/honcho) — `MCP server` · ★ 8.4k · License: AGPL-3.0 · Works with: All clients
+[Honcho](https://github.com/plastic-labs/honcho) — `MCP server` · ★ 8.5k · License: AGPL-3.0 · Works with: All clients
 
 Memory that reasons: continual learning for stateful agents, aiming for better context with fewer tokens; needs an Authorization token.
 
@@ -592,7 +592,7 @@ extensions:
 
 ### Cross-agent shared long-term memory
 
-[omdsh-dev/dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) — `Native plugin` · ★ 1.2k · License: MIT · Works with: DeepSeek Harness only
+[omdsh-dev/dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) — `Native plugin` · ★ 1.3k · License: MIT · Works with: DeepSeek Harness only
 
 Local-first persistent memory shared across Mnemon-enabled agents: runtime memory, searchable project documents, semantic recall, a knowledge graph, and a sidebar UI.
 
@@ -600,7 +600,7 @@ Local-first persistent memory shared across Mnemon-enabled agents: runtime memor
 
 - [vectorize-io/hindsight#coding-agents](https://github.com/vectorize-io/hindsight/tree/main/hindsight-integrations/coding-agents) — Adds automatic recall/retain with deep reflection, knowledge pages, and per-repo memory banks.
 - [ZSeven-W/dsh-noema](https://github.com/ZSeven-W/dsh-noema) (★ 151) — Adds import of memories from ten other AI coding tools plus a settings page.
-- [modusensus/dsh-mneme](https://github.com/modusensus/dsh-mneme) (★ 272) — Adds sleep-time auto-consolidation, freezing of conflicting memories for review, and a replayable audit trail.
+- [modusensus/dsh-mneme](https://github.com/modusensus/dsh-mneme) (★ 275) — Adds sleep-time auto-consolidation, freezing of conflicting memories for review, and a replayable audit trail.
 
 <details><summary>Install</summary>
 
@@ -616,7 +616,7 @@ dsh plugin --profile web add github:omdsh-dev/dsh-mnemon
 
 ### Obsidian notes access
 
-[cyanheads/obsidian-mcp-server](https://github.com/cyanheads/obsidian-mcp-server) — `MCP server` · ★ 720 · License: Apache-2.0 · Works with: All clients
+[cyanheads/obsidian-mcp-server](https://github.com/cyanheads/obsidian-mcp-server) — `MCP server` · ★ 731 · License: Apache-2.0 · Works with: All clients
 
 Reads, writes, searches, and edits Obsidian notes, tags, and frontmatter; needs an OBSIDIAN_API_KEY.
 
@@ -827,29 +827,11 @@ extensions:
 
 </details>
 
-<a id="dsh-graph-memory"></a>
-
-### Typed knowledge-graph memory
-
-[adoresever/graph-memory](https://github.com/adoresever/graph-memory) — `Native plugin` · ★ 683 · License: MIT · Works with: DeepSeek Harness only
-
-Traceable, searchable cross-session memory that stores conversation knowledge as typed graph nodes (task/skill/event) connected by typed edges.
-
-<details><summary>Install</summary>
-
-**DeepSeek Harness**
-
-```bash
-dsh plugin --profile web add github:adoresever/graph-memory
-```
-
-</details>
-
 <a id="haiku-rag-mcp"></a>
 
 ### Local-first agentic RAG
 
-[haiku.rag](https://github.com/ggozad/haiku.rag) — `MCP server` · ★ 677 · License: MIT · Works with: All clients
+[haiku.rag](https://github.com/ggozad/haiku.rag) — `MCP server` · ★ 684 · License: MIT · Works with: All clients
 
 Local-first agentic RAG with citations: hybrid search, reranking, and multimodal document retrieval.
 
@@ -1026,11 +1008,29 @@ extensions:
 
 </details>
 
+<a id="dsh-graph-memory"></a>
+
+### Typed knowledge-graph memory
+
+[adoresever/graph-memory](https://github.com/adoresever/graph-memory) — `Native plugin` · ★ 682 · License: MIT · Works with: DeepSeek Harness only
+
+Traceable, searchable cross-session memory that stores conversation knowledge as typed graph nodes (task/skill/event) connected by typed edges.
+
+<details><summary>Install</summary>
+
+**DeepSeek Harness**
+
+```bash
+dsh plugin --profile web add github:adoresever/graph-memory
+```
+
+</details>
+
 <a id="dsh-misakanet"></a>
 
 ### Failure-recovery lessons knowledge base
 
-[Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet) — `Native plugin` · ★ 569 · License: Apache-2.0 · Works with: DeepSeek Harness only
+[Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet) — `Native plugin` · ★ 570 · License: Apache-2.0 · Works with: DeepSeek Harness only
 
 Search and record failure-recovery lessons from real engineering sessions, with BM25 plus semantic RAG retrieval over a lessons knowledge base.
 
@@ -1052,7 +1052,7 @@ dsh plugin --profile web add github:Ikalus1988/MisakaNet
 
 ### Anytype encrypted wiki access
 
-[anyproto/anytype-mcp](https://github.com/anyproto/anytype-mcp) — `MCP server` · ★ 555 · License: MIT · Works with: All clients
+[anyproto/anytype-mcp](https://github.com/anyproto/anytype-mcp) — `MCP server` · ★ 561 · License: MIT · Works with: All clients
 
 Official server for the Anytype API, an encrypted, local, and collaborative wiki; needs OPENAPI_MCP_HEADERS.
 
@@ -1267,7 +1267,7 @@ extensions:
 
 ### Team chat to knowledge graph
 
-[Beever-AI/beever-atlas](https://github.com/Beever-AI/beever-atlas) — `MCP server` · ★ 454 · License: Apache-2.0 · Works with: All clients
+[Beever-AI/beever-atlas](https://github.com/Beever-AI/beever-atlas) — `MCP server` · ★ 455 · License: Apache-2.0 · Works with: All clients
 
 Open-source knowledge base that turns team chat into a typed knowledge graph and an auto-generated wiki.
 
@@ -1472,7 +1472,7 @@ extensions:
 
 ### Seven-layer SQLite project memory
 
-[Phant0Meow/dsh-meow-memory](https://github.com/Phant0Meow/dsh-meow-memory) — `Native plugin` · ★ 420 · License: MIT · Works with: DeepSeek Harness only
+[Phant0Meow/dsh-meow-memory](https://github.com/Phant0Meow/dsh-meow-memory) — `Native plugin` · ★ 422 · License: MIT · Works with: DeepSeek Harness only
 
 Project-scoped cross-session memory in a seven-layer SQLite store (soul/user/project/fact/lesson/rules/topic), with first-message injection, per-message keyword hits, and idle-window consolidation.
 
@@ -1490,7 +1490,7 @@ dsh plugin --profile web add github:Phant0Meow/dsh-meow-memory
 
 ### Air-gapped enterprise GraphRAG
 
-[bibinprathap/VeritasGraph](https://github.com/bibinprathap/VeritasGraph) — `MCP server` · ★ 328 · License: see repo · Works with: All clients
+[bibinprathap/VeritasGraph](https://github.com/bibinprathap/VeritasGraph) — `MCP server` · ★ 327 · License: see repo · Works with: All clients
 
 Zero-trust, air-gapped enterprise GraphRAG server with offline, citation-grounded answers.
 
@@ -1671,16 +1671,16 @@ extensions:
 
 ### Cross-session agent memory
 
-[OMEGA Memory](https://github.com/omega-memory/omega-memory) — `MCP server` · ★ 229 · License: Apache-2.0 · Works with: All clients
+[OMEGA Memory](https://github.com/omega-memory/omega-memory) — `MCP server` · ★ 233 · License: Apache-2.0 · Works with: All clients
 
 Persistent memory, coordination, and learning for AI agents, local-first, exposed as 25 MCP tools.
 
 **Alternatives:**
 
-- [Vestige](https://github.com/samvallad33/vestige) (★ 666) — Local-first agent memory that reaches backward to find a failure's root cause.
-- [Compartment](https://github.com/MaxFreedomPollard/Compartment) (★ 472) — Durable agentic memory encrypted at rest, fully offline with no network or API key.
+- [Vestige](https://github.com/samvallad33/vestige) (★ 667) — Local-first agent memory that reaches backward to find a failure's root cause.
+- [Compartment](https://github.com/MaxFreedomPollard/Compartment) (★ 471) — Durable agentic memory encrypted at rest, fully offline with no network or API key.
 - [TeleAI-UAGI/telemem](https://github.com/TeleAI-UAGI/telemem) (★ 498) — Long-term multimodal, character-aware memory, mem0-compatible, with a fully-local option; needs an OPENAI_API_KEY.
-- [Lyellr88/marm-memory](https://github.com/Lyellr88/marm-memory) (★ 440) — Universal server adding AI memory with semantic search.
+- [Lyellr88/marm-memory](https://github.com/Lyellr88/marm-memory) (★ 441) — Universal server adding AI memory with semantic search.
 
 <details><summary>Install</summary>
 
@@ -1859,7 +1859,7 @@ extensions:
 
 ### Zero-prompt proactive memory recall
 
-[Aik358/dsh-auto-memory](https://github.com/Aik358/dsh-auto-memory) — `Native plugin` · ★ 216 · License: BSD-3-Clause · Works with: DeepSeek Harness only
+[Aik358/dsh-auto-memory](https://github.com/Aik358/dsh-auto-memory) — `Native plugin` · ★ 217 · License: BSD-3-Clause · Works with: DeepSeek Harness only
 
 Proactive associative memory: zero-prompt recall injected at a fixed boundary, three-layer auto-consolidation, skill crystallization, and handoff ledgers that survive context-window switches. Local markdown storage, model-agnostic, zero dependencies.
 
@@ -1918,7 +1918,7 @@ dsh plugin --profile web add "https://github.com/diqierjia/StrataGate-AgentMemor
 
 ### Local/remote knowledge base search
 
-[lemoncat7/dsh-knowledge](https://github.com/lemoncat7/dsh-knowledge) — `Native plugin` · ★ 31 · License: MIT · Works with: DeepSeek Harness only
+[lemoncat7/dsh-knowledge](https://github.com/lemoncat7/dsh-knowledge) — `Native plugin` · ★ 32 · License: MIT · Works with: DeepSeek Harness only
 
 Local and remote knowledge bases with project- and session-scoped recall, controlled write-back, and an embedded web management console.
 
@@ -1984,9 +1984,9 @@ Persistent AI memory backed by a local Obsidian/Codex vault, with five read/writ
 
 **Alternatives:**
 
-- [mingzeng21/dsh-obsidian](https://github.com/mingzeng21/dsh-obsidian) (★ 62) — Simpler tool set covering search, read, write, move, and trash on the vault.
+- [mingzeng21/dsh-obsidian](https://github.com/mingzeng21/dsh-obsidian) (★ 64) — Simpler tool set covering search, read, write, move, and trash on the vault.
 - [Noelune/unified-agent-memory](https://github.com/Noelune/unified-agent-memory) (★ 9) — Shares one Obsidian vault across every agent, with a dependency-free promote/adjudicate/forget core.
-- [398894496-arch/runtime36](https://github.com/398894496-arch/runtime36) (★ 80) — Read-only tools that route status, preference, and correction queries to the matching vault page.
+- [398894496-arch/runtime36](https://github.com/398894496-arch/runtime36) (★ 81) — Read-only tools that route status, preference, and correction queries to the matching vault page.
 
 <details><summary>Install</summary>
 
@@ -2233,7 +2233,7 @@ Long-term memory stored as plain markdown, one fact per file. A size-capped MEMO
 
 **Alternatives:**
 
-- [gezi-wen/sage-mem](https://github.com/gezi-wen/sage-mem) (★ 36) — Uses a file format compatible with Claude Code's CLAUDE.md, so migrating is a manual file copy.
+- [gezi-wen/sage-mem](https://github.com/gezi-wen/sage-mem) (★ 37) — Uses a file format compatible with Claude Code's CLAUDE.md, so migrating is a manual file copy.
 - [Max-Null/dsh-memory](https://github.com/Max-Null/dsh-memory) (★ 6) — Adds a human-confirm gate before saving and global plus git-tracked project-scoped JSON stores.
 
 <details><summary>Install</summary>

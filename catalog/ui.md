@@ -29,7 +29,7 @@
 
 ### Full-screen terminal UI
 
-[ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) — `Native plugin` · ★ 8.8k · License: MIT · Works with: DeepSeek Harness only
+[ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) — `Native plugin` · ★ 9.0k · License: MIT · Works with: DeepSeek Harness only
 
 A Claude Code-style full-screen terminal UI for DeepSeek Harness, with a pixel-whale header, a live status line, and streaming thought expansion.
 
@@ -74,13 +74,13 @@ dsh plugin --profile web add github:MeteorNOX/DeepSeek-Balance-Whale-Widget
 
 ### Extensible sidebar workbench
 
-[omdsh-dev/DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) — `Native plugin` · ★ 5.4k · License: MIT · Works with: DeepSeek Harness only
+[omdsh-dev/DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) — `Native plugin` · ★ 5.5k · License: MIT · Works with: DeepSeek Harness only
 
 A full sidebar workbench for DeepSeek Harness with file rendering and editing, an embedded terminal, Git integration, and a subagents view; third-party plugins can register their own tabs into it.
 
 **Alternatives:**
 
-- [MichengAI/dsh-codex-ui](https://github.com/MichengAI/dsh-codex-ui) (★ 325) — Rebuilds the sidebar, workspace tree, search, and turn navigation in a Codex-style layout instead of a tabbed workbench.
+- [MichengAI/dsh-codex-ui](https://github.com/MichengAI/dsh-codex-ui) (★ 326) — Rebuilds the sidebar, workspace tree, search, and turn navigation in a Codex-style layout instead of a tabbed workbench.
 - [Jiyr0119/dsh-workspace-explorer](https://github.com/Jiyr0119/dsh-workspace-explorer) (★ 56) — Adds a single-purpose animated workspace file-tree popup you can search and drag files from directly into the composer.
 - [openAGFS/dsh-agfs](https://github.com/openAGFS/dsh-agfs) (★ 3) — Serves a standalone React file-browser web app plus a browse_files tool the model can call.
 - [2nd1st/dsh-plugin-open-app](https://github.com/2nd1st/dsh-plugin-open-app) (★ 9) — Gives each installed MCP app its own sidebar container with a separate workspace and session, plus inline rendering in chats.
@@ -99,7 +99,7 @@ dsh plugin --profile web add github:omdsh-dev/DSH-better-sidebar
 
 ### At-file composer mentions
 
-[omdsh-dev/dsh-at-file](https://github.com/omdsh-dev/dsh-at-file) — `Native plugin` · ★ 581 · License: MIT · Works with: DeepSeek Harness only
+[omdsh-dev/dsh-at-file](https://github.com/omdsh-dev/dsh-at-file) — `Native plugin` · ★ 578 · License: MIT · Works with: DeepSeek Harness only
 
 Codex-style @file mentions: search workspace files from the composer and attach their contents to prompts.
 
@@ -135,7 +135,7 @@ dsh plugin --profile web add github:ZSeven-W/dsh-openpencil
 
 ### Turn-status indicator widget
 
-[01Virex/dsh-status-rotator](https://github.com/01Virex/dsh-status-rotator) — `Native plugin` · ★ 243 · License: MIT · Works with: DeepSeek Harness only
+[01Virex/dsh-status-rotator](https://github.com/01Virex/dsh-status-rotator) — `Native plugin` · ★ 245 · License: MIT · Works with: DeepSeek Harness only
 
 Rotates the turn-status label through 1059 bilingual phrases with typewriter output, an animated rainbow gradient, danmaku, 12 toggleable theme packs, live placeholders, and tab-title rotation.
 
@@ -158,7 +158,7 @@ dsh plugin --profile web add github:01Virex/dsh-status-rotator
 
 ### Auto-resume interrupted requests
 
-[HsiangNianian/dsh-auto-continue](https://github.com/HsiangNianian/dsh-auto-continue) — `Native plugin` · ★ 215 · License: MIT · Works with: DeepSeek Harness only
+[HsiangNianian/dsh-auto-continue](https://github.com/HsiangNianian/dsh-auto-continue) — `Native plugin` · ★ 222 · License: MIT · Works with: DeepSeek Harness only
 
 Automatically resumes interrupted DSH Web requests by sending a queued continue message after network, timeout, or host-crash failures, with error classification, adaptive backoff, templated continue text, and browser notifications.
 
@@ -183,7 +183,7 @@ Renders code-first React and TypeScript task apps inline, in Canvas, full screen
 **Alternatives:**
 
 - [omdsh-dev/dsh-genui](https://github.com/omdsh-dev/dsh-genui) (★ 1.1k) — Renders built-in widget types — layout, charts, forms, quizzes, mermaid diagrams, 3D scenes — with an action event loop back to the model.
-- [Nagi-ovo/dsh-visualize](https://github.com/Nagi-ovo/dsh-visualize) (★ 356) — Streams sandboxed interactive HTML cards directly into the chat with a live streaming preview, instead of full React apps.
+- [Nagi-ovo/dsh-visualize](https://github.com/Nagi-ovo/dsh-visualize) (★ 358) — Streams sandboxed interactive HTML cards directly into the chat with a live streaming preview, instead of full React apps.
 - [jiuyuechuwuhao/dsh-canvas-preview](https://github.com/jiuyuechuwuhao/dsh-canvas-preview) (★ 5) — Adds a Canvas tab that live-previews workspace HTML artifacts and exports them locally as PNG, JPG, or SVG.
 
 <details><summary>Install</summary>
@@ -200,7 +200,7 @@ dsh plugin --profile web add github:pengyue-polaron/deepseek-harness-genui
 
 ### Smooth streaming text rendering
 
-[Laplace-bit/dsh-smooth-stream](https://github.com/Laplace-bit/dsh-smooth-stream) — `Native plugin` · ★ 106 · License: MIT · Works with: DeepSeek Harness only
+[Laplace-bit/dsh-smooth-stream](https://github.com/Laplace-bit/dsh-smooth-stream) — `Native plugin` · ★ 108 · License: MIT · Works with: DeepSeek Harness only
 
 Fluid streaming rendering and smooth scrolling for the DeepSeek Harness Web UI.
 
@@ -236,7 +236,7 @@ dsh plugin --profile web add github:a735624258/dsh-skill-picker
 
 ### Web UI localization and tweaks
 
-[magian1127/deepseek-harness-zh_pro](https://github.com/magian1127/deepseek-harness-zh_pro) — `Native plugin` · ★ 38 · License: MIT · Works with: DeepSeek Harness only
+[magian1127/deepseek-harness-zh_pro](https://github.com/magian1127/deepseek-harness-zh_pro) — `Native plugin` · ★ 39 · License: MIT · Works with: DeepSeek Harness only
 
 UI enhancement suite for the DSH web client: completed Chinese locale, one-row usage stats, auto-expanded thinking, adjustable chat width, session archiving and deletion, plus an optional prompt-injection switch that is off by default.
 
@@ -269,7 +269,7 @@ A 1:1 port of DeepSeek's official web right-side chat navigation rail: a hover-e
 - [Wine-Red/dsh-codex-timeline](https://github.com/Wine-Red/dsh-codex-timeline) (★ 8) — Adds hover previews of per-turn metrics and model-answer excerpts, plus local conversation search.
 - [liliuCourier/dsh-chat-outline](https://github.com/liliuCourier/dsh-chat-outline) (★ 7) — Adds a keyword filter across turns and can jump the same position into the Trajectory view.
 - [kelearns/dsh-navigation-bar](https://github.com/kelearns/dsh-navigation-bar) (★ 6) — Uses a piano-key layout with a hover ladder and message-preview tooltip instead of a plain rail.
-- [houyanchao/dsh-timeline](https://github.com/houyanchao/dsh-timeline) (★ 63) — Bundles the timeline rail together with a prompt library, conversation export, and quick notes.
+- [houyanchao/dsh-timeline](https://github.com/houyanchao/dsh-timeline) (★ 64) — Bundles the timeline rail together with a prompt library, conversation export, and quick notes.
 
 <details><summary>Install</summary>
 

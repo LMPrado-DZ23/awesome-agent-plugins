@@ -25,29 +25,29 @@
 - [Stripe payments for agents](#agent-toolkit-mcp) — Official Stripe server with tools for customers, products, payments, and more.
 - [Analytics context layer skills](#ktx) — Executable context skills that let data and analytics agents query dbt, Looker, LookML, Metabase and MetricFlo…
 - [Power BI semantic modeling](#powerbi-modeling-mcp) — Official server bringing Power BI semantic modeling capabilities to AI agents.
-- [Atlassian Jira and Confluence](#atlassian-mcp-server) — Official Atlassian server connecting to Jira, Confluence, and Loom to search, create, and manage work.
 - [Microsoft 365 and Graph API](#ms-365-mcp-server) — Interacts with Microsoft 365 and Office services through the Microsoft Graph API.
+- [Atlassian Jira and Confluence](#atlassian-mcp-server) — Official Atlassian server connecting to Jira, Confluence, and Loom to search, create, and manage work.
 - [Grow a YouTube channel](#yutu-mcp) — AI-powered toolkit to grow a YouTube channel; needs YUTU_CREDENTIAL and YUTU_CACHE_TOKEN.
 - [Anki flashcard management](#anki-mcp-server) — Manages Anki flashcards: adaptive review, notes, media, and decks via AnkiConnect.
 - [Query Apple Health exports](#apple-health-mcp) — Queries and analyzes Apple Health CSV exports using DuckDB; needs a HEALTH_DATA_DIR.
 - [Hevy workout tracking](#hevy-mcp) — Manages workouts, routines, and exercise data through the Hevy API; needs a HEVY_API_KEY.
-- [Strava activity access](#strava-mcp) — Accesses the Strava API for activities and stats; needs Strava client credentials.
 - [Google Maps tools](#mcp-google-map) — 18 Google Maps tools for agents: geocode, search, directions, and weather; needs a GOOGLE_MAPS_API_KEY.
+- [Strava activity access](#strava-mcp) — Accesses the Strava API for activities and stats; needs Strava client credentials.
 - [Zapier apps and actions](#zapier-mcp) — Hosted server connecting AI assistants to over 9,000 apps and 40,000 actions via Zapier.
 - [Brazilian tax data tools](#mcp-fiscal-brasil) — Brazilian tax tools: CNPJ, NF-e, IBS/CBS, ICMS, Simples Nacional, and NCM/CFOP lookups, with no API key requir…
 - [Airtable read/write access](#airtable-mcp-server) — Reads and writes Airtable database schemas, tables, and records; needs an AIRTABLE_API_KEY.
 - [Trello board management](#mcp-server-trello) — Trello server with rate limiting, type safety, and comprehensive API integration; needs a TRELLO_API_KEY and t…
-- [monday.com boards and items](#mondaycom-mcp) — Official server for monday.com integration; needs an Authorization token.
 - [Odoo ERP access](#mcp-odoo) — Odoo server with gated writes and multi-instance support; needs Odoo URL, database, and credentials.
+- [monday.com boards and items](#mondaycom-mcp) — Official server for monday.com integration; needs an Authorization token.
 - [Phone numbers for verification](#mcp-server) — Orders a private phone number for an agent and reads back the SMS verification code; needs an SVN_API_KEY.
-- [Mapbox geospatial APIs](#mapbox-mcp-server) — Geospatial intelligence with Mapbox APIs: geocoding, POI search, directions, and isochrones; needs a MAPBOX_AC…
 - [MikroTik router management](#mikrotik-mcp) — Manages MikroTik routers over SSH: firewall, NAT, routing, DHCP, DNS, and WireGuard; needs a MikroTik password…
+- [Mapbox geospatial APIs](#mapbox-mcp-server) — Geospatial intelligence with Mapbox APIs: geocoding, POI search, directions, and isochrones; needs a MAPBOX_AC…
 - [Canvas LMS access](#canvas-mcp) — Canvas LMS integration for students and educators, with optional privacy controls.
 - [Unified SEO intelligence](#search-console-mcp) — Google Search Console, Bing, GA4, and AdSense combined into unified SEO intelligence; needs Google credentials…
 - [Live Microsoft Word editing](#word-mcp-live) — Live Microsoft Word editing with tracked changes, undo, and comments, across 40+ tools.
 - [reMarkable document management](#remarkable-mcp) — Reads, renders, searches, and manages reMarkable tablet documents; needs a REMARKABLE_TOKEN.
-- [Lean Gmail access](#gmail-mcp-server) — Lean Gmail server with automatic authentication support.
 - [Programmable inbox for agents](#atomic-mail-agentic-mcp) — Programmable email inbox for AI agents over JMAP with proof-of-work authentication; needs an ATOMIC_MAIL_API_K…
+- [Lean Gmail access](#gmail-mcp-server) — Lean Gmail server with automatic authentication support.
 - [Self-hosted media suite control](#mcp-arr) — Server for the *arr media suite: Sonarr, Radarr, Lidarr, Readarr, and Prowlarr.
 - [Google Drive, Docs, and Sheets](#google-drive-mcp) — Secure access to Google Drive, Docs, Sheets, Slides, and Calendar; needs Google Drive OAuth credentials.
 - [ServiceNow platform access](#servicenow-mcp) — 450+ tools for ServiceNow, read-only by default.
@@ -489,7 +489,7 @@ extensions:
 
 **Alternatives:**
 
-- [AdLoop](https://github.com/kLOsk/adloop) (★ 307) — Manages Google Ads, GA4, and Tag Manager with a preview shown before every change.
+- [AdLoop](https://github.com/kLOsk/adloop) (★ 313) — Manages Google Ads, GA4, and Tag Manager with a preview shown before every change.
 - [surendranb/google-analytics-mcp](https://github.com/surendranb/google-analytics-mcp) (★ 242) — GA4-specific server with schema discovery and server-side aggregation; needs GOOGLE_APPLICATION_CREDENTIALS.
 
 <details><summary>Install</summary>
@@ -650,7 +650,7 @@ extensions:
 
 ### Home Assistant control
 
-[homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) — `MCP server` · ★ 8.3k · License: MIT · Works with: All clients
+[homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) — `MCP server` · ★ 8.4k · License: MIT · Works with: All clients
 
 Comprehensive server for managing Home Assistant through AI assistants.
 
@@ -2019,13 +2019,13 @@ extensions:
 
 ### Multi-channel IM bot bridge
 
-[xmanrui/dsh-im](https://github.com/xmanrui/dsh-im) — `Native plugin` · ★ 4.0k · License: MIT · Works with: DeepSeek Harness only
+[xmanrui/dsh-im](https://github.com/xmanrui/dsh-im) — `Native plugin` · ★ 4.1k · License: MIT · Works with: DeepSeek Harness only
 
 Connects IM bots to the harness via QR codes or bot credentials, across nine channels: Feishu, WeChat, DingTalk, WeCom, QQ, Slack, Telegram, Discord, and WhatsApp.
 
 **Alternatives:**
 
-- [MichengAI/dsh-im-connect](https://github.com/MichengAI/dsh-im-connect) (★ 156) — Gives each IM chat its own workspace as a separate channel.
+- [MichengAI/dsh-im-connect](https://github.com/MichengAI/dsh-im-connect) (★ 160) — Gives each IM chat its own workspace as a separate channel.
 - [AbcdefgXW/dsh-msg-hub](https://github.com/AbcdefgXW/dsh-msg-hub) (★ 6) — Wakes the channel bot from scheduled tasks to proactively push AI replies to your phone.
 - [ThreeBody6666/dsh-im-hub](https://github.com/ThreeBody6666/dsh-im-hub) (★ 3) — Uses WeCom AES-encrypted callbacks and Telegram long polling without needing a public URL.
 
@@ -2061,13 +2061,13 @@ dsh plugin --profile web add github:shaobeichen/dsh-pocket
 
 ### SEC EDGAR filings toolkit
 
-[EdgarTools](https://github.com/dgunning/edgartools) — `MCP server` · ★ 2.9k · License: MIT · Works with: All clients
+[EdgarTools](https://github.com/dgunning/edgartools) — `MCP server` · ★ 3.0k · License: MIT · Works with: All clients
 
 Open-source SEC EDGAR toolkit with 11 tools and 7 prompts covering every filing type; no API key required.
 
 **Alternatives:**
 
-- [stefanoamorelli/sec-edgar-mcp](https://github.com/stefanoamorelli/sec-edgar-mcp) (★ 393) — Accesses US public filings through the SEC EDGAR API; needs a SEC_EDGAR_USER_AGENT header.
+- [stefanoamorelli/sec-edgar-mcp](https://github.com/stefanoamorelli/sec-edgar-mcp) (★ 397) — Accesses US public filings through the SEC EDGAR API; needs a SEC_EDGAR_USER_AGENT header.
 
 <details><summary>Install</summary>
 
@@ -2965,168 +2965,6 @@ extensions:
 
 </details>
 
-<a id="atlassian-mcp-server"></a>
-
-### Atlassian Jira and Confluence
-
-[Atlassian Rovo MCP Server](https://github.com/atlassian/atlassian-mcp-server) — `MCP server` · ★ 1.2k · License: Apache-2.0 · Works with: All clients
-
-Official Atlassian server connecting to Jira, Confluence, and Loom to search, create, and manage work.
-
-<details><summary>Install</summary>
-
-**Claude Code**
-
-```bash
-claude mcp add --transport http atlassian-mcp-server https://mcp.atlassian.com/v2/mcp
-```
-
-**Codex CLI**
-
-```bash
-codex mcp add atlassian-mcp-server --url https://mcp.atlassian.com/v2/mcp
-```
-
-**Gemini CLI**
-
-```bash
-gemini mcp add --transport http atlassian-mcp-server https://mcp.atlassian.com/v2/mcp
-```
-
-**Cursor** — File: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
-
-```json
-{
-  "mcpServers": {
-    "atlassian-mcp-server": {
-      "url": "https://mcp.atlassian.com/v2/mcp"
-    }
-  }
-}
-```
-
-**VS Code (Copilot)** — File: `.vscode/mcp.json`
-
-```json
-{
-  "servers": {
-    "atlassian-mcp-server": {
-      "type": "http",
-      "url": "https://mcp.atlassian.com/v2/mcp"
-    }
-  }
-}
-```
-
-**OpenCode** — File: `opencode.json`
-
-```json
-{
-  "$schema": "https://opencode.ai/config.json",
-  "mcp": {
-    "atlassian-mcp-server": {
-      "type": "remote",
-      "url": "https://mcp.atlassian.com/v2/mcp",
-      "enabled": true
-    }
-  }
-}
-```
-
-**Cline** — File: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
-
-```json
-{
-  "mcpServers": {
-    "atlassian-mcp-server": {
-      "type": "streamableHttp",
-      "url": "https://mcp.atlassian.com/v2/mcp"
-    }
-  }
-}
-```
-
-**Windsurf** — File: `~/.codeium/windsurf/mcp_config.json`
-
-```json
-{
-  "mcpServers": {
-    "atlassian-mcp-server": {
-      "serverUrl": "https://mcp.atlassian.com/v2/mcp"
-    }
-  }
-}
-```
-
-**Zed** — File: `~/.config/zed/settings.json (or .zed/settings.json)`
-
-```json
-{
-  "context_servers": {
-    "atlassian-mcp-server": {
-      "source": "custom",
-      "command": "npx",
-      "args": [
-        "-y",
-        "mcp-remote",
-        "https://mcp.atlassian.com/v2/mcp"
-      ]
-    }
-  }
-}
-```
-_Remote server bridged through the mcp-remote stdio proxy._
-
-**Goose** — File: `~/.config/goose/config.yaml`
-
-```yaml
-extensions:
-  atlassian-mcp-server:
-    type: streamable_http
-    uri: https://mcp.atlassian.com/v2/mcp
-    enabled: true
-```
-
-**Kiro** — File: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
-
-```json
-{
-  "mcpServers": {
-    "atlassian-mcp-server": {
-      "type": "streamable-http",
-      "url": "https://mcp.atlassian.com/v2/mcp"
-    }
-  }
-}
-```
-
-**Roo Code** — File: `.roo/mcp.json`
-
-```json
-{
-  "mcpServers": {
-    "atlassian-mcp-server": {
-      "type": "streamable-http",
-      "url": "https://mcp.atlassian.com/v2/mcp"
-    }
-  }
-}
-```
-
-**DeepSeek Harness** — File: `atlassian-mcp-server.cordis.yml  →  dsh web --patch ./atlassian-mcp-server.cordis.yml`
-
-```yaml
-- insert:
-    - id: mcp-atlassian-mcp-server
-      name: '@deepseek-ai/dsh-mcp-client'
-      config:
-        serverName: atlassian-mcp-server
-        transport: streamable-http
-        url: https://mcp.atlassian.com/v2/mcp
-```
-
-</details>
-
 <a id="ms-365-mcp-server"></a>
 
 ### Microsoft 365 and Graph API
@@ -3316,11 +3154,173 @@ extensions:
 
 </details>
 
+<a id="atlassian-mcp-server"></a>
+
+### Atlassian Jira and Confluence
+
+[Atlassian Rovo MCP Server](https://github.com/atlassian/atlassian-mcp-server) — `MCP server` · ★ 1.2k · License: Apache-2.0 · Works with: All clients
+
+Official Atlassian server connecting to Jira, Confluence, and Loom to search, create, and manage work.
+
+<details><summary>Install</summary>
+
+**Claude Code**
+
+```bash
+claude mcp add --transport http atlassian-mcp-server https://mcp.atlassian.com/v2/mcp
+```
+
+**Codex CLI**
+
+```bash
+codex mcp add atlassian-mcp-server --url https://mcp.atlassian.com/v2/mcp
+```
+
+**Gemini CLI**
+
+```bash
+gemini mcp add --transport http atlassian-mcp-server https://mcp.atlassian.com/v2/mcp
+```
+
+**Cursor** — File: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "atlassian-mcp-server": {
+      "url": "https://mcp.atlassian.com/v2/mcp"
+    }
+  }
+}
+```
+
+**VS Code (Copilot)** — File: `.vscode/mcp.json`
+
+```json
+{
+  "servers": {
+    "atlassian-mcp-server": {
+      "type": "http",
+      "url": "https://mcp.atlassian.com/v2/mcp"
+    }
+  }
+}
+```
+
+**OpenCode** — File: `opencode.json`
+
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "atlassian-mcp-server": {
+      "type": "remote",
+      "url": "https://mcp.atlassian.com/v2/mcp",
+      "enabled": true
+    }
+  }
+}
+```
+
+**Cline** — File: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
+
+```json
+{
+  "mcpServers": {
+    "atlassian-mcp-server": {
+      "type": "streamableHttp",
+      "url": "https://mcp.atlassian.com/v2/mcp"
+    }
+  }
+}
+```
+
+**Windsurf** — File: `~/.codeium/windsurf/mcp_config.json`
+
+```json
+{
+  "mcpServers": {
+    "atlassian-mcp-server": {
+      "serverUrl": "https://mcp.atlassian.com/v2/mcp"
+    }
+  }
+}
+```
+
+**Zed** — File: `~/.config/zed/settings.json (or .zed/settings.json)`
+
+```json
+{
+  "context_servers": {
+    "atlassian-mcp-server": {
+      "source": "custom",
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.atlassian.com/v2/mcp"
+      ]
+    }
+  }
+}
+```
+_Remote server bridged through the mcp-remote stdio proxy._
+
+**Goose** — File: `~/.config/goose/config.yaml`
+
+```yaml
+extensions:
+  atlassian-mcp-server:
+    type: streamable_http
+    uri: https://mcp.atlassian.com/v2/mcp
+    enabled: true
+```
+
+**Kiro** — File: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "atlassian-mcp-server": {
+      "type": "streamable-http",
+      "url": "https://mcp.atlassian.com/v2/mcp"
+    }
+  }
+}
+```
+
+**Roo Code** — File: `.roo/mcp.json`
+
+```json
+{
+  "mcpServers": {
+    "atlassian-mcp-server": {
+      "type": "streamable-http",
+      "url": "https://mcp.atlassian.com/v2/mcp"
+    }
+  }
+}
+```
+
+**DeepSeek Harness** — File: `atlassian-mcp-server.cordis.yml  →  dsh web --patch ./atlassian-mcp-server.cordis.yml`
+
+```yaml
+- insert:
+    - id: mcp-atlassian-mcp-server
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: atlassian-mcp-server
+        transport: streamable-http
+        url: https://mcp.atlassian.com/v2/mcp
+```
+
+</details>
+
 <a id="yutu-mcp"></a>
 
 ### Grow a YouTube channel
 
-[yutu](https://github.com/eat-pray-ai/yutu) — `MCP server` · ★ 743 · License: Apache-2.0 · Works with: All clients
+[yutu](https://github.com/eat-pray-ai/yutu) — `MCP server` · ★ 748 · License: Apache-2.0 · Works with: All clients
 
 AI-powered toolkit to grow a YouTube channel; needs YUTU_CREDENTIAL and YUTU_CACHE_TOKEN.
 
@@ -3544,7 +3544,7 @@ extensions:
 
 ### Anki flashcard management
 
-[Anki MCP Server](https://github.com/ankimcp/anki-mcp-server) — `MCP server` · ★ 598 · License: MIT · Works with: All clients
+[Anki MCP Server](https://github.com/ankimcp/anki-mcp-server) — `MCP server` · ★ 608 · License: MIT · Works with: All clients
 
 Manages Anki flashcards: adaptive review, notes, media, and decks via AnkiConnect.
 
@@ -3733,7 +3733,7 @@ extensions:
 
 ### Query Apple Health exports
 
-[Apple Health](https://github.com/neiltron/apple-health-mcp) — `MCP server` · ★ 580 · License: MIT · Works with: All clients
+[Apple Health](https://github.com/neiltron/apple-health-mcp) — `MCP server` · ★ 581 · License: MIT · Works with: All clients
 
 Queries and analyzes Apple Health CSV exports using DuckDB; needs a HEALTH_DATA_DIR.
 
@@ -3948,7 +3948,7 @@ extensions:
 
 ### Hevy workout tracking
 
-[Hevy MCP Server](https://github.com/chrisdoc/hevy-mcp) — `MCP server` · ★ 556 · License: MIT · Works with: All clients
+[Hevy MCP Server](https://github.com/chrisdoc/hevy-mcp) — `MCP server` · ★ 563 · License: MIT · Works with: All clients
 
 Manages workouts, routines, and exercise data through the Hevy API; needs a HEVY_API_KEY.
 
@@ -4159,11 +4159,226 @@ extensions:
 
 </details>
 
+<a id="mcp-google-map"></a>
+
+### Google Maps tools
+
+[Google Maps MCP Server](https://github.com/cablate/mcp-google-map) — `MCP server` · ★ 512 · License: MIT · Works with: All clients
+
+18 Google Maps tools for agents: geocode, search, directions, and weather; needs a GOOGLE_MAPS_API_KEY.
+
+<details><summary>Install</summary>
+
+**Claude Code**
+
+```bash
+claude mcp add --transport stdio google-map --env GOOGLE_MAPS_API_KEY='<GOOGLE_MAPS_API_KEY>' -- npx -y @cablate/mcp-google-map
+```
+
+**Codex CLI**
+
+```bash
+codex mcp add google-map --env GOOGLE_MAPS_API_KEY='<GOOGLE_MAPS_API_KEY>' -- npx -y @cablate/mcp-google-map
+```
+
+**Gemini CLI**
+
+```bash
+gemini mcp add -e GOOGLE_MAPS_API_KEY='<GOOGLE_MAPS_API_KEY>' google-map npx -y @cablate/mcp-google-map
+```
+
+**Cursor** — File: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "google-map": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@cablate/mcp-google-map"
+      ],
+      "env": {
+        "GOOGLE_MAPS_API_KEY": "<GOOGLE_MAPS_API_KEY>"
+      }
+    }
+  }
+}
+```
+
+**VS Code (Copilot)** — File: `.vscode/mcp.json`
+
+```json
+{
+  "servers": {
+    "google-map": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@cablate/mcp-google-map"
+      ],
+      "env": {
+        "GOOGLE_MAPS_API_KEY": "<GOOGLE_MAPS_API_KEY>"
+      }
+    }
+  }
+}
+```
+
+**OpenCode** — File: `opencode.json`
+
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "google-map": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "@cablate/mcp-google-map"
+      ],
+      "enabled": true,
+      "environment": {
+        "GOOGLE_MAPS_API_KEY": "<GOOGLE_MAPS_API_KEY>"
+      }
+    }
+  }
+}
+```
+
+**Cline** — File: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
+
+```json
+{
+  "mcpServers": {
+    "google-map": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@cablate/mcp-google-map"
+      ],
+      "env": {
+        "GOOGLE_MAPS_API_KEY": "<GOOGLE_MAPS_API_KEY>"
+      }
+    }
+  }
+}
+```
+
+**Windsurf** — File: `~/.codeium/windsurf/mcp_config.json`
+
+```json
+{
+  "mcpServers": {
+    "google-map": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@cablate/mcp-google-map"
+      ],
+      "env": {
+        "GOOGLE_MAPS_API_KEY": "<GOOGLE_MAPS_API_KEY>"
+      }
+    }
+  }
+}
+```
+
+**Zed** — File: `~/.config/zed/settings.json (or .zed/settings.json)`
+
+```json
+{
+  "context_servers": {
+    "google-map": {
+      "source": "custom",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@cablate/mcp-google-map"
+      ],
+      "env": {
+        "GOOGLE_MAPS_API_KEY": "<GOOGLE_MAPS_API_KEY>"
+      }
+    }
+  }
+}
+```
+
+**Goose** — File: `~/.config/goose/config.yaml`
+
+```yaml
+extensions:
+  google-map:
+    type: stdio
+    cmd: npx
+    args: ["-y","@cablate/mcp-google-map"]
+    envs:
+      GOOGLE_MAPS_API_KEY: "<GOOGLE_MAPS_API_KEY>"
+    enabled: true
+```
+
+**Kiro** — File: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "google-map": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@cablate/mcp-google-map"
+      ],
+      "env": {
+        "GOOGLE_MAPS_API_KEY": "<GOOGLE_MAPS_API_KEY>"
+      }
+    }
+  }
+}
+```
+
+**Roo Code** — File: `.roo/mcp.json`
+
+```json
+{
+  "mcpServers": {
+    "google-map": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@cablate/mcp-google-map"
+      ],
+      "env": {
+        "GOOGLE_MAPS_API_KEY": "<GOOGLE_MAPS_API_KEY>"
+      }
+    }
+  }
+}
+```
+
+**DeepSeek Harness** — File: `google-map.cordis.yml  →  dsh web --patch ./google-map.cordis.yml`
+
+```yaml
+- insert:
+    - id: mcp-google-map
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: google-map
+        transport: stdio
+        command: npx
+        args: ["-y","@cablate/mcp-google-map"]
+        env: {"GOOGLE_MAPS_API_KEY":"<GOOGLE_MAPS_API_KEY>"}
+        cwd: !!js process.cwd()
+```
+
+</details>
+
 <a id="strava-mcp"></a>
 
 ### Strava activity access
 
-[r-huijts/strava-mcp](https://github.com/r-huijts/strava-mcp) — `MCP server` · ★ 511 · License: MIT · Works with: All clients
+[r-huijts/strava-mcp](https://github.com/r-huijts/strava-mcp) — `MCP server` · ★ 512 · License: MIT · Works with: All clients
 
 Accesses the Strava API for activities and stats; needs Strava client credentials.
 
@@ -4392,226 +4607,11 @@ extensions:
 
 </details>
 
-<a id="mcp-google-map"></a>
-
-### Google Maps tools
-
-[Google Maps MCP Server](https://github.com/cablate/mcp-google-map) — `MCP server` · ★ 508 · License: MIT · Works with: All clients
-
-18 Google Maps tools for agents: geocode, search, directions, and weather; needs a GOOGLE_MAPS_API_KEY.
-
-<details><summary>Install</summary>
-
-**Claude Code**
-
-```bash
-claude mcp add --transport stdio google-map --env GOOGLE_MAPS_API_KEY='<GOOGLE_MAPS_API_KEY>' -- npx -y @cablate/mcp-google-map
-```
-
-**Codex CLI**
-
-```bash
-codex mcp add google-map --env GOOGLE_MAPS_API_KEY='<GOOGLE_MAPS_API_KEY>' -- npx -y @cablate/mcp-google-map
-```
-
-**Gemini CLI**
-
-```bash
-gemini mcp add -e GOOGLE_MAPS_API_KEY='<GOOGLE_MAPS_API_KEY>' google-map npx -y @cablate/mcp-google-map
-```
-
-**Cursor** — File: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
-
-```json
-{
-  "mcpServers": {
-    "google-map": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@cablate/mcp-google-map"
-      ],
-      "env": {
-        "GOOGLE_MAPS_API_KEY": "<GOOGLE_MAPS_API_KEY>"
-      }
-    }
-  }
-}
-```
-
-**VS Code (Copilot)** — File: `.vscode/mcp.json`
-
-```json
-{
-  "servers": {
-    "google-map": {
-      "type": "stdio",
-      "command": "npx",
-      "args": [
-        "-y",
-        "@cablate/mcp-google-map"
-      ],
-      "env": {
-        "GOOGLE_MAPS_API_KEY": "<GOOGLE_MAPS_API_KEY>"
-      }
-    }
-  }
-}
-```
-
-**OpenCode** — File: `opencode.json`
-
-```json
-{
-  "$schema": "https://opencode.ai/config.json",
-  "mcp": {
-    "google-map": {
-      "type": "local",
-      "command": [
-        "npx",
-        "-y",
-        "@cablate/mcp-google-map"
-      ],
-      "enabled": true,
-      "environment": {
-        "GOOGLE_MAPS_API_KEY": "<GOOGLE_MAPS_API_KEY>"
-      }
-    }
-  }
-}
-```
-
-**Cline** — File: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
-
-```json
-{
-  "mcpServers": {
-    "google-map": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@cablate/mcp-google-map"
-      ],
-      "env": {
-        "GOOGLE_MAPS_API_KEY": "<GOOGLE_MAPS_API_KEY>"
-      }
-    }
-  }
-}
-```
-
-**Windsurf** — File: `~/.codeium/windsurf/mcp_config.json`
-
-```json
-{
-  "mcpServers": {
-    "google-map": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@cablate/mcp-google-map"
-      ],
-      "env": {
-        "GOOGLE_MAPS_API_KEY": "<GOOGLE_MAPS_API_KEY>"
-      }
-    }
-  }
-}
-```
-
-**Zed** — File: `~/.config/zed/settings.json (or .zed/settings.json)`
-
-```json
-{
-  "context_servers": {
-    "google-map": {
-      "source": "custom",
-      "command": "npx",
-      "args": [
-        "-y",
-        "@cablate/mcp-google-map"
-      ],
-      "env": {
-        "GOOGLE_MAPS_API_KEY": "<GOOGLE_MAPS_API_KEY>"
-      }
-    }
-  }
-}
-```
-
-**Goose** — File: `~/.config/goose/config.yaml`
-
-```yaml
-extensions:
-  google-map:
-    type: stdio
-    cmd: npx
-    args: ["-y","@cablate/mcp-google-map"]
-    envs:
-      GOOGLE_MAPS_API_KEY: "<GOOGLE_MAPS_API_KEY>"
-    enabled: true
-```
-
-**Kiro** — File: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
-
-```json
-{
-  "mcpServers": {
-    "google-map": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@cablate/mcp-google-map"
-      ],
-      "env": {
-        "GOOGLE_MAPS_API_KEY": "<GOOGLE_MAPS_API_KEY>"
-      }
-    }
-  }
-}
-```
-
-**Roo Code** — File: `.roo/mcp.json`
-
-```json
-{
-  "mcpServers": {
-    "google-map": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@cablate/mcp-google-map"
-      ],
-      "env": {
-        "GOOGLE_MAPS_API_KEY": "<GOOGLE_MAPS_API_KEY>"
-      }
-    }
-  }
-}
-```
-
-**DeepSeek Harness** — File: `google-map.cordis.yml  →  dsh web --patch ./google-map.cordis.yml`
-
-```yaml
-- insert:
-    - id: mcp-google-map
-      name: '@deepseek-ai/dsh-mcp-client'
-      config:
-        serverName: google-map
-        transport: stdio
-        command: npx
-        args: ["-y","@cablate/mcp-google-map"]
-        env: {"GOOGLE_MAPS_API_KEY":"<GOOGLE_MAPS_API_KEY>"}
-        cwd: !!js process.cwd()
-```
-
-</details>
-
 <a id="zapier-mcp"></a>
 
 ### Zapier apps and actions
 
-[Zapier](https://github.com/zapier/zapier-mcp) — `MCP server` · ★ 468 · License: MIT · Works with: All clients
+[Zapier](https://github.com/zapier/zapier-mcp) — `MCP server` · ★ 470 · License: MIT · Works with: All clients
 
 Hosted server connecting AI assistants to over 9,000 apps and 40,000 actions via Zapier.
 
@@ -4773,7 +4773,7 @@ extensions:
 
 ### Brazilian tax data tools
 
-[MCP Fiscal Brasil](https://github.com/DeHor-Labs/mcp-fiscal-brasil) — `MCP server` · ★ 457 · License: MIT · Works with: All clients
+[MCP Fiscal Brasil](https://github.com/DeHor-Labs/mcp-fiscal-brasil) — `MCP server` · ★ 462 · License: MIT · Works with: All clients
 
 Brazilian tax tools: CNPJ, NF-e, IBS/CBS, ICMS, Simples Nacional, and NCM/CFOP lookups, with no API key required.
 
@@ -5389,199 +5389,11 @@ extensions:
 
 </details>
 
-<a id="mondaycom-mcp"></a>
-
-### monday.com boards and items
-
-[mondaycom/mcp](https://github.com/mondaycom/mcp) — `MCP server` · ★ 442 · License: MIT · Works with: All clients
-
-Official server for monday.com integration; needs an Authorization token.
-
-<details><summary>Install</summary>
-
-**Claude Code**
-
-```bash
-claude mcp add --transport http monday-com https://mcp.monday.com/mcp --header 'Authorization: Bearer <API_TOKEN>'
-```
-
-**Codex CLI** — File: `~/.codex/config.toml`
-
-```toml
-[mcp_servers.monday_com]
-url = "https://mcp.monday.com/mcp"
-bearer_token_env_var = "API_TOKEN"
-```
-
-**Gemini CLI**
-
-```bash
-gemini mcp add --transport http monday-com https://mcp.monday.com/mcp --header 'Authorization: Bearer <API_TOKEN>'
-```
-
-**Cursor** — File: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
-
-```json
-{
-  "mcpServers": {
-    "monday-com": {
-      "url": "https://mcp.monday.com/mcp",
-      "headers": {
-        "Authorization": "Bearer <API_TOKEN>"
-      }
-    }
-  }
-}
-```
-
-**VS Code (Copilot)** — File: `.vscode/mcp.json`
-
-```json
-{
-  "servers": {
-    "monday-com": {
-      "type": "http",
-      "url": "https://mcp.monday.com/mcp",
-      "headers": {
-        "Authorization": "Bearer <API_TOKEN>"
-      }
-    }
-  }
-}
-```
-
-**OpenCode** — File: `opencode.json`
-
-```json
-{
-  "$schema": "https://opencode.ai/config.json",
-  "mcp": {
-    "monday-com": {
-      "type": "remote",
-      "url": "https://mcp.monday.com/mcp",
-      "enabled": true,
-      "headers": {
-        "Authorization": "Bearer <API_TOKEN>"
-      }
-    }
-  }
-}
-```
-
-**Cline** — File: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
-
-```json
-{
-  "mcpServers": {
-    "monday-com": {
-      "type": "streamableHttp",
-      "url": "https://mcp.monday.com/mcp",
-      "headers": {
-        "Authorization": "Bearer <API_TOKEN>"
-      }
-    }
-  }
-}
-```
-
-**Windsurf** — File: `~/.codeium/windsurf/mcp_config.json`
-
-```json
-{
-  "mcpServers": {
-    "monday-com": {
-      "serverUrl": "https://mcp.monday.com/mcp",
-      "headers": {
-        "Authorization": "Bearer <API_TOKEN>"
-      }
-    }
-  }
-}
-```
-
-**Zed** — File: `~/.config/zed/settings.json (or .zed/settings.json)`
-
-```json
-{
-  "context_servers": {
-    "monday-com": {
-      "source": "custom",
-      "command": "npx",
-      "args": [
-        "-y",
-        "mcp-remote",
-        "https://mcp.monday.com/mcp",
-        "--header",
-        "Authorization:Bearer <API_TOKEN>"
-      ]
-    }
-  }
-}
-```
-_Remote server bridged through the mcp-remote stdio proxy._
-
-**Goose** — File: `~/.config/goose/config.yaml`
-
-```yaml
-extensions:
-  monday-com:
-    type: streamable_http
-    uri: https://mcp.monday.com/mcp
-    enabled: true
-```
-
-**Kiro** — File: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
-
-```json
-{
-  "mcpServers": {
-    "monday-com": {
-      "type": "streamable-http",
-      "url": "https://mcp.monday.com/mcp",
-      "headers": {
-        "Authorization": "Bearer <API_TOKEN>"
-      }
-    }
-  }
-}
-```
-
-**Roo Code** — File: `.roo/mcp.json`
-
-```json
-{
-  "mcpServers": {
-    "monday-com": {
-      "type": "streamable-http",
-      "url": "https://mcp.monday.com/mcp",
-      "headers": {
-        "Authorization": "Bearer <API_TOKEN>"
-      }
-    }
-  }
-}
-```
-
-**DeepSeek Harness** — File: `monday-com.cordis.yml  →  dsh web --patch ./monday-com.cordis.yml`
-
-```yaml
-- insert:
-    - id: mcp-monday-com
-      name: '@deepseek-ai/dsh-mcp-client'
-      config:
-        serverName: monday-com
-        transport: streamable-http
-        url: https://mcp.monday.com/mcp
-        headers: {"Authorization":"Bearer <API_TOKEN>"}
-```
-
-</details>
-
 <a id="mcp-odoo"></a>
 
 ### Odoo ERP access
 
-[erpipe-org/mcp-odoo](https://github.com/erpipe-org/mcp-odoo) — `MCP server` · ★ 440 · License: MIT · Works with: All clients
+[erpipe-org/mcp-odoo](https://github.com/erpipe-org/mcp-odoo) — `MCP server` · ★ 442 · License: MIT · Works with: All clients
 
 Odoo server with gated writes and multi-instance support; needs Odoo URL, database, and credentials.
 
@@ -5811,11 +5623,199 @@ extensions:
 
 </details>
 
+<a id="mondaycom-mcp"></a>
+
+### monday.com boards and items
+
+[mondaycom/mcp](https://github.com/mondaycom/mcp) — `MCP server` · ★ 440 · License: MIT · Works with: All clients
+
+Official server for monday.com integration; needs an Authorization token.
+
+<details><summary>Install</summary>
+
+**Claude Code**
+
+```bash
+claude mcp add --transport http monday-com https://mcp.monday.com/mcp --header 'Authorization: Bearer <API_TOKEN>'
+```
+
+**Codex CLI** — File: `~/.codex/config.toml`
+
+```toml
+[mcp_servers.monday_com]
+url = "https://mcp.monday.com/mcp"
+bearer_token_env_var = "API_TOKEN"
+```
+
+**Gemini CLI**
+
+```bash
+gemini mcp add --transport http monday-com https://mcp.monday.com/mcp --header 'Authorization: Bearer <API_TOKEN>'
+```
+
+**Cursor** — File: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "monday-com": {
+      "url": "https://mcp.monday.com/mcp",
+      "headers": {
+        "Authorization": "Bearer <API_TOKEN>"
+      }
+    }
+  }
+}
+```
+
+**VS Code (Copilot)** — File: `.vscode/mcp.json`
+
+```json
+{
+  "servers": {
+    "monday-com": {
+      "type": "http",
+      "url": "https://mcp.monday.com/mcp",
+      "headers": {
+        "Authorization": "Bearer <API_TOKEN>"
+      }
+    }
+  }
+}
+```
+
+**OpenCode** — File: `opencode.json`
+
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "monday-com": {
+      "type": "remote",
+      "url": "https://mcp.monday.com/mcp",
+      "enabled": true,
+      "headers": {
+        "Authorization": "Bearer <API_TOKEN>"
+      }
+    }
+  }
+}
+```
+
+**Cline** — File: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
+
+```json
+{
+  "mcpServers": {
+    "monday-com": {
+      "type": "streamableHttp",
+      "url": "https://mcp.monday.com/mcp",
+      "headers": {
+        "Authorization": "Bearer <API_TOKEN>"
+      }
+    }
+  }
+}
+```
+
+**Windsurf** — File: `~/.codeium/windsurf/mcp_config.json`
+
+```json
+{
+  "mcpServers": {
+    "monday-com": {
+      "serverUrl": "https://mcp.monday.com/mcp",
+      "headers": {
+        "Authorization": "Bearer <API_TOKEN>"
+      }
+    }
+  }
+}
+```
+
+**Zed** — File: `~/.config/zed/settings.json (or .zed/settings.json)`
+
+```json
+{
+  "context_servers": {
+    "monday-com": {
+      "source": "custom",
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.monday.com/mcp",
+        "--header",
+        "Authorization:Bearer <API_TOKEN>"
+      ]
+    }
+  }
+}
+```
+_Remote server bridged through the mcp-remote stdio proxy._
+
+**Goose** — File: `~/.config/goose/config.yaml`
+
+```yaml
+extensions:
+  monday-com:
+    type: streamable_http
+    uri: https://mcp.monday.com/mcp
+    enabled: true
+```
+
+**Kiro** — File: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "monday-com": {
+      "type": "streamable-http",
+      "url": "https://mcp.monday.com/mcp",
+      "headers": {
+        "Authorization": "Bearer <API_TOKEN>"
+      }
+    }
+  }
+}
+```
+
+**Roo Code** — File: `.roo/mcp.json`
+
+```json
+{
+  "mcpServers": {
+    "monday-com": {
+      "type": "streamable-http",
+      "url": "https://mcp.monday.com/mcp",
+      "headers": {
+        "Authorization": "Bearer <API_TOKEN>"
+      }
+    }
+  }
+}
+```
+
+**DeepSeek Harness** — File: `monday-com.cordis.yml  →  dsh web --patch ./monday-com.cordis.yml`
+
+```yaml
+- insert:
+    - id: mcp-monday-com
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: monday-com
+        transport: streamable-http
+        url: https://mcp.monday.com/mcp
+        headers: {"Authorization":"Bearer <API_TOKEN>"}
+```
+
+</details>
+
 <a id="mcp-server"></a>
 
 ### Phone numbers for verification
 
-[sv-number/mcp-server](https://github.com/sv-number/mcp-server) — `MCP server` · ★ 429 · License: MIT · Works with: All clients
+[sv-number/mcp-server](https://github.com/sv-number/mcp-server) — `MCP server` · ★ 428 · License: MIT · Works with: All clients
 
 Orders a private phone number for an agent and reads back the SMS verification code; needs an SVN_API_KEY.
 
@@ -6026,226 +6026,11 @@ extensions:
 
 </details>
 
-<a id="mapbox-mcp-server"></a>
-
-### Mapbox geospatial APIs
-
-[mapbox/mcp-server](https://github.com/mapbox/mcp-server) — `MCP server` · ★ 377 · License: MIT · Works with: All clients
-
-Geospatial intelligence with Mapbox APIs: geocoding, POI search, directions, and isochrones; needs a MAPBOX_ACCESS_TOKEN.
-
-<details><summary>Install</summary>
-
-**Claude Code**
-
-```bash
-claude mcp add --transport stdio mcp-server --env MAPBOX_ACCESS_TOKEN='<MAPBOX_ACCESS_TOKEN>' -- npx -y @mapbox/mcp-server
-```
-
-**Codex CLI**
-
-```bash
-codex mcp add mcp-server --env MAPBOX_ACCESS_TOKEN='<MAPBOX_ACCESS_TOKEN>' -- npx -y @mapbox/mcp-server
-```
-
-**Gemini CLI**
-
-```bash
-gemini mcp add -e MAPBOX_ACCESS_TOKEN='<MAPBOX_ACCESS_TOKEN>' mcp-server npx -y @mapbox/mcp-server
-```
-
-**Cursor** — File: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
-
-```json
-{
-  "mcpServers": {
-    "mcp-server": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@mapbox/mcp-server"
-      ],
-      "env": {
-        "MAPBOX_ACCESS_TOKEN": "<MAPBOX_ACCESS_TOKEN>"
-      }
-    }
-  }
-}
-```
-
-**VS Code (Copilot)** — File: `.vscode/mcp.json`
-
-```json
-{
-  "servers": {
-    "mcp-server": {
-      "type": "stdio",
-      "command": "npx",
-      "args": [
-        "-y",
-        "@mapbox/mcp-server"
-      ],
-      "env": {
-        "MAPBOX_ACCESS_TOKEN": "<MAPBOX_ACCESS_TOKEN>"
-      }
-    }
-  }
-}
-```
-
-**OpenCode** — File: `opencode.json`
-
-```json
-{
-  "$schema": "https://opencode.ai/config.json",
-  "mcp": {
-    "mcp-server": {
-      "type": "local",
-      "command": [
-        "npx",
-        "-y",
-        "@mapbox/mcp-server"
-      ],
-      "enabled": true,
-      "environment": {
-        "MAPBOX_ACCESS_TOKEN": "<MAPBOX_ACCESS_TOKEN>"
-      }
-    }
-  }
-}
-```
-
-**Cline** — File: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
-
-```json
-{
-  "mcpServers": {
-    "mcp-server": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@mapbox/mcp-server"
-      ],
-      "env": {
-        "MAPBOX_ACCESS_TOKEN": "<MAPBOX_ACCESS_TOKEN>"
-      }
-    }
-  }
-}
-```
-
-**Windsurf** — File: `~/.codeium/windsurf/mcp_config.json`
-
-```json
-{
-  "mcpServers": {
-    "mcp-server": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@mapbox/mcp-server"
-      ],
-      "env": {
-        "MAPBOX_ACCESS_TOKEN": "<MAPBOX_ACCESS_TOKEN>"
-      }
-    }
-  }
-}
-```
-
-**Zed** — File: `~/.config/zed/settings.json (or .zed/settings.json)`
-
-```json
-{
-  "context_servers": {
-    "mcp-server": {
-      "source": "custom",
-      "command": "npx",
-      "args": [
-        "-y",
-        "@mapbox/mcp-server"
-      ],
-      "env": {
-        "MAPBOX_ACCESS_TOKEN": "<MAPBOX_ACCESS_TOKEN>"
-      }
-    }
-  }
-}
-```
-
-**Goose** — File: `~/.config/goose/config.yaml`
-
-```yaml
-extensions:
-  mcp-server:
-    type: stdio
-    cmd: npx
-    args: ["-y","@mapbox/mcp-server"]
-    envs:
-      MAPBOX_ACCESS_TOKEN: "<MAPBOX_ACCESS_TOKEN>"
-    enabled: true
-```
-
-**Kiro** — File: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
-
-```json
-{
-  "mcpServers": {
-    "mcp-server": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@mapbox/mcp-server"
-      ],
-      "env": {
-        "MAPBOX_ACCESS_TOKEN": "<MAPBOX_ACCESS_TOKEN>"
-      }
-    }
-  }
-}
-```
-
-**Roo Code** — File: `.roo/mcp.json`
-
-```json
-{
-  "mcpServers": {
-    "mcp-server": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@mapbox/mcp-server"
-      ],
-      "env": {
-        "MAPBOX_ACCESS_TOKEN": "<MAPBOX_ACCESS_TOKEN>"
-      }
-    }
-  }
-}
-```
-
-**DeepSeek Harness** — File: `mcp-server.cordis.yml  →  dsh web --patch ./mcp-server.cordis.yml`
-
-```yaml
-- insert:
-    - id: mcp-mcp-server
-      name: '@deepseek-ai/dsh-mcp-client'
-      config:
-        serverName: mcp-server
-        transport: stdio
-        command: npx
-        args: ["-y","@mapbox/mcp-server"]
-        env: {"MAPBOX_ACCESS_TOKEN":"<MAPBOX_ACCESS_TOKEN>"}
-        cwd: !!js process.cwd()
-```
-
-</details>
-
 <a id="mikrotik-mcp"></a>
 
 ### MikroTik router management
 
-[jeff-nasseri/mikrotik-mcp](https://github.com/jeff-nasseri/mikrotik-mcp) — `MCP server` · ★ 371 · License: MIT · Works with: All clients
+[jeff-nasseri/mikrotik-mcp](https://github.com/jeff-nasseri/mikrotik-mcp) — `MCP server` · ★ 379 · License: MIT · Works with: All clients
 
 Manages MikroTik routers over SSH: firewall, NAT, routing, DHCP, DNS, and WireGuard; needs a MikroTik password.
 
@@ -6457,11 +6242,226 @@ extensions:
 
 </details>
 
+<a id="mapbox-mcp-server"></a>
+
+### Mapbox geospatial APIs
+
+[mapbox/mcp-server](https://github.com/mapbox/mcp-server) — `MCP server` · ★ 378 · License: MIT · Works with: All clients
+
+Geospatial intelligence with Mapbox APIs: geocoding, POI search, directions, and isochrones; needs a MAPBOX_ACCESS_TOKEN.
+
+<details><summary>Install</summary>
+
+**Claude Code**
+
+```bash
+claude mcp add --transport stdio mcp-server --env MAPBOX_ACCESS_TOKEN='<MAPBOX_ACCESS_TOKEN>' -- npx -y @mapbox/mcp-server
+```
+
+**Codex CLI**
+
+```bash
+codex mcp add mcp-server --env MAPBOX_ACCESS_TOKEN='<MAPBOX_ACCESS_TOKEN>' -- npx -y @mapbox/mcp-server
+```
+
+**Gemini CLI**
+
+```bash
+gemini mcp add -e MAPBOX_ACCESS_TOKEN='<MAPBOX_ACCESS_TOKEN>' mcp-server npx -y @mapbox/mcp-server
+```
+
+**Cursor** — File: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "mcp-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mapbox/mcp-server"
+      ],
+      "env": {
+        "MAPBOX_ACCESS_TOKEN": "<MAPBOX_ACCESS_TOKEN>"
+      }
+    }
+  }
+}
+```
+
+**VS Code (Copilot)** — File: `.vscode/mcp.json`
+
+```json
+{
+  "servers": {
+    "mcp-server": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mapbox/mcp-server"
+      ],
+      "env": {
+        "MAPBOX_ACCESS_TOKEN": "<MAPBOX_ACCESS_TOKEN>"
+      }
+    }
+  }
+}
+```
+
+**OpenCode** — File: `opencode.json`
+
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "mcp-server": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "@mapbox/mcp-server"
+      ],
+      "enabled": true,
+      "environment": {
+        "MAPBOX_ACCESS_TOKEN": "<MAPBOX_ACCESS_TOKEN>"
+      }
+    }
+  }
+}
+```
+
+**Cline** — File: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
+
+```json
+{
+  "mcpServers": {
+    "mcp-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mapbox/mcp-server"
+      ],
+      "env": {
+        "MAPBOX_ACCESS_TOKEN": "<MAPBOX_ACCESS_TOKEN>"
+      }
+    }
+  }
+}
+```
+
+**Windsurf** — File: `~/.codeium/windsurf/mcp_config.json`
+
+```json
+{
+  "mcpServers": {
+    "mcp-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mapbox/mcp-server"
+      ],
+      "env": {
+        "MAPBOX_ACCESS_TOKEN": "<MAPBOX_ACCESS_TOKEN>"
+      }
+    }
+  }
+}
+```
+
+**Zed** — File: `~/.config/zed/settings.json (or .zed/settings.json)`
+
+```json
+{
+  "context_servers": {
+    "mcp-server": {
+      "source": "custom",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mapbox/mcp-server"
+      ],
+      "env": {
+        "MAPBOX_ACCESS_TOKEN": "<MAPBOX_ACCESS_TOKEN>"
+      }
+    }
+  }
+}
+```
+
+**Goose** — File: `~/.config/goose/config.yaml`
+
+```yaml
+extensions:
+  mcp-server:
+    type: stdio
+    cmd: npx
+    args: ["-y","@mapbox/mcp-server"]
+    envs:
+      MAPBOX_ACCESS_TOKEN: "<MAPBOX_ACCESS_TOKEN>"
+    enabled: true
+```
+
+**Kiro** — File: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "mcp-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mapbox/mcp-server"
+      ],
+      "env": {
+        "MAPBOX_ACCESS_TOKEN": "<MAPBOX_ACCESS_TOKEN>"
+      }
+    }
+  }
+}
+```
+
+**Roo Code** — File: `.roo/mcp.json`
+
+```json
+{
+  "mcpServers": {
+    "mcp-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mapbox/mcp-server"
+      ],
+      "env": {
+        "MAPBOX_ACCESS_TOKEN": "<MAPBOX_ACCESS_TOKEN>"
+      }
+    }
+  }
+}
+```
+
+**DeepSeek Harness** — File: `mcp-server.cordis.yml  →  dsh web --patch ./mcp-server.cordis.yml`
+
+```yaml
+- insert:
+    - id: mcp-mcp-server
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: mcp-server
+        transport: stdio
+        command: npx
+        args: ["-y","@mapbox/mcp-server"]
+        env: {"MAPBOX_ACCESS_TOKEN":"<MAPBOX_ACCESS_TOKEN>"}
+        cwd: !!js process.cwd()
+```
+
+</details>
+
 <a id="canvas-mcp"></a>
 
 ### Canvas LMS access
 
-[vishalsachdev/canvas-mcp](https://github.com/vishalsachdev/canvas-mcp) — `MCP server` · ★ 346 · License: MIT · Works with: All clients
+[vishalsachdev/canvas-mcp](https://github.com/vishalsachdev/canvas-mcp) — `MCP server` · ★ 349 · License: MIT · Works with: All clients
 
 Canvas LMS integration for students and educators, with optional privacy controls.
 
@@ -6642,7 +6642,7 @@ extensions:
 
 ### Unified SEO intelligence
 
-[Search Console MCP](https://github.com/saurabhsharma2u/search-console-mcp) — `MCP server` · ★ 339 · License: MIT · Works with: All clients
+[Search Console MCP](https://github.com/saurabhsharma2u/search-console-mcp) — `MCP server` · ★ 342 · License: MIT · Works with: All clients
 
 Google Search Console, Bing, GA4, and AdSense combined into unified SEO intelligence; needs Google credentials and optional Bing/PageSpeed keys.
 
@@ -6875,7 +6875,7 @@ extensions:
 
 ### Live Microsoft Word editing
 
-[Word MCP Live](https://github.com/ykarapazar/word-mcp-live) — `MCP server` · ★ 297 · License: MIT · Works with: All clients
+[Word MCP Live](https://github.com/ykarapazar/word-mcp-live) — `MCP server` · ★ 305 · License: MIT · Works with: All clients
 
 Live Microsoft Word editing with tracked changes, undo, and comments, across 40+ tools.
 
@@ -7056,7 +7056,7 @@ extensions:
 
 ### reMarkable document management
 
-[reMarkable MCP Server](https://github.com/SamMorrowDrums/remarkable-mcp) — `MCP server` · ★ 275 · License: MIT · Works with: All clients
+[reMarkable MCP Server](https://github.com/SamMorrowDrums/remarkable-mcp) — `MCP server` · ★ 278 · License: MIT · Works with: All clients
 
 Reads, renders, searches, and manages reMarkable tablet documents; needs a REMARKABLE_TOKEN.
 
@@ -7259,200 +7259,11 @@ extensions:
 
 </details>
 
-<a id="gmail-mcp-server"></a>
-
-### Lean Gmail access
-
-[ArtyMcLabin/Gmail-MCP-Server](https://github.com/ArtyMcLabin/Gmail-MCP-Server) — `MCP server` · ★ 258 · License: MIT · Works with: All clients
-
-Lean Gmail server with automatic authentication support.
-
-<details><summary>Install</summary>
-
-**Claude Code**
-
-```bash
-claude mcp add --transport stdio gmail-mcp-server -- npx -y @artymclabin/gmail-mcp
-```
-
-**Codex CLI**
-
-```bash
-codex mcp add gmail-mcp-server -- npx -y @artymclabin/gmail-mcp
-```
-
-**Gemini CLI**
-
-```bash
-gemini mcp add gmail-mcp-server npx -y @artymclabin/gmail-mcp
-```
-
-**Cursor** — File: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
-
-```json
-{
-  "mcpServers": {
-    "gmail-mcp-server": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@artymclabin/gmail-mcp"
-      ]
-    }
-  }
-}
-```
-
-**VS Code (Copilot)** — File: `.vscode/mcp.json`
-
-```json
-{
-  "servers": {
-    "gmail-mcp-server": {
-      "type": "stdio",
-      "command": "npx",
-      "args": [
-        "-y",
-        "@artymclabin/gmail-mcp"
-      ]
-    }
-  }
-}
-```
-
-**OpenCode** — File: `opencode.json`
-
-```json
-{
-  "$schema": "https://opencode.ai/config.json",
-  "mcp": {
-    "gmail-mcp-server": {
-      "type": "local",
-      "command": [
-        "npx",
-        "-y",
-        "@artymclabin/gmail-mcp"
-      ],
-      "enabled": true
-    }
-  }
-}
-```
-
-**Cline** — File: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
-
-```json
-{
-  "mcpServers": {
-    "gmail-mcp-server": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@artymclabin/gmail-mcp"
-      ]
-    }
-  }
-}
-```
-
-**Windsurf** — File: `~/.codeium/windsurf/mcp_config.json`
-
-```json
-{
-  "mcpServers": {
-    "gmail-mcp-server": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@artymclabin/gmail-mcp"
-      ]
-    }
-  }
-}
-```
-
-**Zed** — File: `~/.config/zed/settings.json (or .zed/settings.json)`
-
-```json
-{
-  "context_servers": {
-    "gmail-mcp-server": {
-      "source": "custom",
-      "command": "npx",
-      "args": [
-        "-y",
-        "@artymclabin/gmail-mcp"
-      ]
-    }
-  }
-}
-```
-
-**Goose** — File: `~/.config/goose/config.yaml`
-
-```yaml
-extensions:
-  gmail-mcp-server:
-    type: stdio
-    cmd: npx
-    args: ["-y","@artymclabin/gmail-mcp"]
-    enabled: true
-```
-
-**Kiro** — File: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
-
-```json
-{
-  "mcpServers": {
-    "gmail-mcp-server": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@artymclabin/gmail-mcp"
-      ]
-    }
-  }
-}
-```
-
-**Roo Code** — File: `.roo/mcp.json`
-
-```json
-{
-  "mcpServers": {
-    "gmail-mcp-server": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@artymclabin/gmail-mcp"
-      ]
-    }
-  }
-}
-```
-
-**DeepSeek Harness** — File: `gmail-mcp-server.cordis.yml  →  dsh web --patch ./gmail-mcp-server.cordis.yml`
-
-```yaml
-- insert:
-    - id: mcp-gmail-mcp-server
-      name: '@deepseek-ai/dsh-mcp-client'
-      config:
-        serverName: gmail-mcp-server
-        transport: stdio
-        command: npx
-        args: ["-y","@artymclabin/gmail-mcp"]
-        env: {}
-        cwd: !!js process.cwd()
-```
-
-</details>
-
 <a id="atomic-mail-agentic-mcp"></a>
 
 ### Programmable inbox for agents
 
-[Atomic Mail](https://github.com/Atomic-Mail/atomic-mail-agentic) — `MCP server` · ★ 258 · License: MIT · Works with: All clients
+[Atomic Mail](https://github.com/Atomic-Mail/atomic-mail-agentic) — `MCP server` · ★ 261 · License: MIT · Works with: All clients
 
 Programmable email inbox for AI agents over JMAP with proof-of-work authentication; needs an ATOMIC_MAIL_API_KEY.
 
@@ -7667,11 +7478,200 @@ extensions:
 
 </details>
 
+<a id="gmail-mcp-server"></a>
+
+### Lean Gmail access
+
+[ArtyMcLabin/Gmail-MCP-Server](https://github.com/ArtyMcLabin/Gmail-MCP-Server) — `MCP server` · ★ 260 · License: MIT · Works with: All clients
+
+Lean Gmail server with automatic authentication support.
+
+<details><summary>Install</summary>
+
+**Claude Code**
+
+```bash
+claude mcp add --transport stdio gmail-mcp-server -- npx -y @artymclabin/gmail-mcp
+```
+
+**Codex CLI**
+
+```bash
+codex mcp add gmail-mcp-server -- npx -y @artymclabin/gmail-mcp
+```
+
+**Gemini CLI**
+
+```bash
+gemini mcp add gmail-mcp-server npx -y @artymclabin/gmail-mcp
+```
+
+**Cursor** — File: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "gmail-mcp-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@artymclabin/gmail-mcp"
+      ]
+    }
+  }
+}
+```
+
+**VS Code (Copilot)** — File: `.vscode/mcp.json`
+
+```json
+{
+  "servers": {
+    "gmail-mcp-server": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@artymclabin/gmail-mcp"
+      ]
+    }
+  }
+}
+```
+
+**OpenCode** — File: `opencode.json`
+
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "gmail-mcp-server": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "@artymclabin/gmail-mcp"
+      ],
+      "enabled": true
+    }
+  }
+}
+```
+
+**Cline** — File: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
+
+```json
+{
+  "mcpServers": {
+    "gmail-mcp-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@artymclabin/gmail-mcp"
+      ]
+    }
+  }
+}
+```
+
+**Windsurf** — File: `~/.codeium/windsurf/mcp_config.json`
+
+```json
+{
+  "mcpServers": {
+    "gmail-mcp-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@artymclabin/gmail-mcp"
+      ]
+    }
+  }
+}
+```
+
+**Zed** — File: `~/.config/zed/settings.json (or .zed/settings.json)`
+
+```json
+{
+  "context_servers": {
+    "gmail-mcp-server": {
+      "source": "custom",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@artymclabin/gmail-mcp"
+      ]
+    }
+  }
+}
+```
+
+**Goose** — File: `~/.config/goose/config.yaml`
+
+```yaml
+extensions:
+  gmail-mcp-server:
+    type: stdio
+    cmd: npx
+    args: ["-y","@artymclabin/gmail-mcp"]
+    enabled: true
+```
+
+**Kiro** — File: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "gmail-mcp-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@artymclabin/gmail-mcp"
+      ]
+    }
+  }
+}
+```
+
+**Roo Code** — File: `.roo/mcp.json`
+
+```json
+{
+  "mcpServers": {
+    "gmail-mcp-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@artymclabin/gmail-mcp"
+      ]
+    }
+  }
+}
+```
+
+**DeepSeek Harness** — File: `gmail-mcp-server.cordis.yml  →  dsh web --patch ./gmail-mcp-server.cordis.yml`
+
+```yaml
+- insert:
+    - id: mcp-gmail-mcp-server
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: gmail-mcp-server
+        transport: stdio
+        command: npx
+        args: ["-y","@artymclabin/gmail-mcp"]
+        env: {}
+        cwd: !!js process.cwd()
+```
+
+</details>
+
 <a id="mcp-arr"></a>
 
 ### Self-hosted media suite control
 
-[aplaceforallmystuff/mcp-arr](https://github.com/aplaceforallmystuff/mcp-arr) — `MCP server` · ★ 258 · License: MIT · Works with: All clients
+[aplaceforallmystuff/mcp-arr](https://github.com/aplaceforallmystuff/mcp-arr) — `MCP server` · ★ 260 · License: MIT · Works with: All clients
 
 Server for the *arr media suite: Sonarr, Radarr, Lidarr, Readarr, and Prowlarr.
 
@@ -7922,7 +7922,7 @@ extensions:
 
 ### Google Drive, Docs, and Sheets
 
-[Google Drive MCP](https://github.com/piotr-agier/google-drive-mcp) — `MCP server` · ★ 247 · License: MIT · Works with: All clients
+[Google Drive MCP](https://github.com/piotr-agier/google-drive-mcp) — `MCP server` · ★ 250 · License: MIT · Works with: All clients
 
 Secure access to Google Drive, Docs, Sheets, Slides, and Calendar; needs Google Drive OAuth credentials.
 
@@ -8137,7 +8137,7 @@ extensions:
 
 ### ServiceNow platform access
 
-[ServiceNow MCP Server (NowAIKit)](https://github.com/aartiq/servicenow-mcp) — `MCP server` · ★ 232 · License: see repo · Works with: All clients
+[ServiceNow MCP Server (NowAIKit)](https://github.com/aartiq/servicenow-mcp) — `MCP server` · ★ 234 · License: see repo · Works with: All clients
 
 450+ tools for ServiceNow, read-only by default.
 
@@ -8326,7 +8326,7 @@ extensions:
 
 ### ACP bridge for editor clients
 
-[openma-ai/deepseek-harness-acp](https://github.com/openma-ai/deepseek-harness-acp) — `Native plugin` · ★ 72 · License: see repo · Works with: DeepSeek Harness only
+[openma-ai/deepseek-harness-acp](https://github.com/openma-ai/deepseek-harness-acp) — `Native plugin` · ★ 77 · License: see repo · Works with: DeepSeek Harness only
 
 ACP profile plugin and standalone stdio server for using the full harness agent from Zed and other ACP clients, sharing the harness's credentials and sessions.
 
@@ -8348,7 +8348,7 @@ dsh plugin --profile web add github:openma-ai/deepseek-harness-acp
 
 ### Multi-channel notify API and phone control
 
-[THEWOLFWALKER/dsh-notifier](https://github.com/THEWOLFWALKER/dsh-notifier) — `Native plugin` · ★ 64 · License: MIT · Works with: DeepSeek Harness only
+[THEWOLFWALKER/dsh-notifier](https://github.com/THEWOLFWALKER/dsh-notifier) — `Native plugin` · ★ 63 · License: MIT · Works with: DeepSeek Harness only
 
 One notify() API across 27 channels with event-driven pushes, phone approvals and questions, phone task takeover, images sent into the session, six inbound control channels, a loopback web console, and bilingual messages, with zero runtime dependencies.
 
@@ -8370,7 +8370,7 @@ dsh plugin --profile web add github:THEWOLFWALKER/dsh-notifier
 
 ### Email inbox tools and alerts
 
-[STARDUSTLC666/dsh-email](https://github.com/STARDUSTLC666/dsh-email) — `Native plugin` · ★ 59 · License: MIT · Works with: DeepSeek Harness only
+[STARDUSTLC666/dsh-email](https://github.com/STARDUSTLC666/dsh-email) — `Native plugin` · ★ 62 · License: MIT · Works with: DeepSeek Harness only
 
 IMAP/SMTP email tools to list, read, search, send, and reply with threading, date-range filters, multi-account and common provider presets, a send-approval gate, a settings page, and a popup on new mail.
 
@@ -9672,7 +9672,7 @@ Manages UniFi Access doors, credentials, policies, visitors, and events; needs U
 
 **Alternatives:**
 
-- [enuno/unifi-mcp-server](https://github.com/enuno/unifi-mcp-server) (★ 413) — General UniFi network management via the official UniFi API.
+- [enuno/unifi-mcp-server](https://github.com/enuno/unifi-mcp-server) (★ 434) — General UniFi network management via the official UniFi API.
 
 <details><summary>Install</summary>
 
