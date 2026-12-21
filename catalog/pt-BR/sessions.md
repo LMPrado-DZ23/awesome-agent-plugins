@@ -37,7 +37,7 @@ dsh plugin --profile web add github:liangmianya/dsh-synapse
 
 ### Archived-session management panel
 
-[MichengAI/dsh-archive-manager](https://github.com/MichengAI/dsh-archive-manager) — `Plugin nativo` · ★ 445 · Licença: Apache-2.0 · Funciona com: DeepSeek Harness apenas
+[MichengAI/dsh-archive-manager](https://github.com/MichengAI/dsh-archive-manager) — `Plugin nativo` · ★ 462 · Licença: Apache-2.0 · Funciona com: DeepSeek Harness apenas
 
 Adiciona uma página de sessões arquivadas em Settings para buscar, restaurar e excluir sessões arquivadas do DeepSeek Harness por workspace.
 
@@ -60,7 +60,7 @@ dsh plugin --profile web add github:MichengAI/dsh-archive-manager
 
 ### Cross-tool session import and export
 
-[Nwflower/dsh-chat-import](https://github.com/Nwflower/dsh-chat-import) — `Plugin nativo` · ★ 341 · Licença: MIT · Funciona com: DeepSeek Harness apenas
+[Nwflower/dsh-chat-import](https://github.com/Nwflower/dsh-chat-import) — `Plugin nativo` · ★ 348 · Licença: MIT · Funciona com: DeepSeek Harness apenas
 
 Importa históricos de chat com fidelidade total de 13 agentes de codificação (Claude Code, Codex, ChatGPT, Cursor, Gemini, opencode e outros) como sessões retomáveis do DeepSeek Harness, com exportação reversa de volta ao Claude Code.
 
@@ -68,7 +68,7 @@ Importa históricos de chat com fidelidade total de 13 agentes de codificação 
 
 - [PerryLink/dsh-claude-move](https://github.com/PerryLink/dsh-claude-move) (★ 37) — Também migra memórias, habilidades, instruções e comandos de barra de quatro fontes, com um portão de aprovação.
 - [huguangyu666/dsh-plugin-session-import](https://github.com/huguangyu666/dsh-plugin-session-import) (★ 9) — Preserva chamadas de ferramentas e adiciona proteção contra sessões grandes demais e restauração de compactação do zcode.
-- [kirkchinese/claude2dsh](https://github.com/kirkchinese/claude2dsh) (★ 19) — Também importa habilidades e ativos de plugin, com sincronização bidirecional de volta para o JSONL do Claude Code.
+- [kirkchinese/claude2dsh](https://github.com/kirkchinese/claude2dsh) (★ 22) — Também importa habilidades e ativos de plugin, com sincronização bidirecional de volta para o JSONL do Claude Code.
 
 <details><summary>Instalar</summary>
 
@@ -84,7 +84,7 @@ dsh plugin --profile web add github:Nwflower/dsh-chat-import
 
 ### Cross-workspace session manager
 
-[hkkz9522/dsh-session-manager](https://github.com/hkkz9522/dsh-session-manager) — `Plugin nativo` · ★ 171 · Licença: MIT · Funciona com: DeepSeek Harness apenas
+[hkkz9522/dsh-session-manager](https://github.com/hkkz9522/dsh-session-manager) — `Plugin nativo` · ★ 199 · Licença: MIT · Funciona com: DeepSeek Harness apenas
 
 Gerenciador de sessões para a Web UI do DeepSeek Harness: exclui sessões, arquiva sessões, move sessões entre workspaces e migra o preset de agente de uma sessão.
 
@@ -102,13 +102,13 @@ dsh plugin --profile web add github:hkkz9522/dsh-session-manager
 
 ### Conversation rewind via change ledger
 
-[Anionex/dsh-turn-rewind](https://github.com/Anionex/dsh-turn-rewind) — `Plugin nativo` · ★ 162 · Licença: BSD-3-Clause · Funciona com: DeepSeek Harness apenas
+[Anionex/dsh-turn-rewind](https://github.com/Anionex/dsh-turn-rewind) — `Plugin nativo` · ★ 161 · Licença: BSD-3-Clause · Funciona com: DeepSeek Harness apenas
 
 Retrocede o estado da conversa e do workspace, com base em um Change Ledger persistente.
 
 **Alternativas:**
 
-- [SiriLee/dsh-rewind](https://github.com/SiriLee/dsh-rewind) (★ 337) — Retrocede no próprio lugar sem bifurcar a sessão, com restauração opcional de arquivos a partir do disco.
+- [SiriLee/dsh-rewind](https://github.com/SiriLee/dsh-rewind) (★ 359) — Retrocede no próprio lugar sem bifurcar a sessão, com restauração opcional de arquivos a partir do disco.
 - [limbo947/dsh-recall-plugin](https://github.com/limbo947/dsh-recall-plugin) (★ 57) — Adiciona um painel de confirmação com prévia de diff antes de reverter a conversa e os arquivos do workspace.
 
 <details><summary>Instalar</summary>
@@ -125,7 +125,7 @@ dsh plugin --profile web add github:Anionex/dsh-turn-rewind
 
 ### Branch-based message editing and reroll
 
-[Moeblack/dsh-message-edit](https://github.com/Moeblack/dsh-message-edit) — `Plugin nativo` · ★ 57 · Licença: ver repo · Funciona com: DeepSeek Harness apenas
+[Moeblack/dsh-message-edit](https://github.com/Moeblack/dsh-message-edit) — `Plugin nativo` · ★ 58 · Licença: ver repo · Funciona com: DeepSeek Harness apenas
 
 Edição de mensagens baseada em ramificações, reroll, retry e uma linha do tempo de versões.
 
@@ -143,7 +143,7 @@ dsh plugin --profile web add github:Moeblack/dsh-message-edit
 
 ### One-click conversation sharing
 
-[hellodigua/dsh-share](https://github.com/hellodigua/dsh-share) — `Plugin nativo` · ★ 45 · Licença: MIT · Funciona com: DeepSeek Harness apenas
+[hellodigua/dsh-share](https://github.com/hellodigua/dsh-share) — `Plugin nativo` · ★ 47 · Licença: MIT · Funciona com: DeepSeek Harness apenas
 
 Compartilha suas conversas com um clique.
 

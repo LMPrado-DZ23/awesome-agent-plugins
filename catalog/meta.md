@@ -86,15 +86,15 @@ Official community-driven registry service for MCP servers, with a public API fo
 
 ### ECC agent harness optimizer
 
-[affaan-m/ECC](https://github.com/affaan-m/ECC) — `Agent Skills` · ★ 323k · License: MIT · Works with: All clients
+[affaan-m/ECC](https://github.com/affaan-m/ECC) — `Agent Skills` · ★ 326k · License: MIT · Works with: All clients
 
 Performance-optimization system for coding-agent harnesses bundling skills, instincts, memory, security and research-first development across Claude Code, Codex, OpenCode and Cursor.
 
 **Alternatives:**
 
-- [ruvnet/ruflo](https://github.com/ruvnet/ruflo) (★ 84k) — Long-running multi-agent harness that deploys swarms, coordinates autonomous workflows and adds adaptive memory and vector RAG.
+- [ruvnet/ruflo](https://github.com/ruvnet/ruflo) (★ 85k) — Long-running multi-agent harness that deploys swarms, coordinates autonomous workflows and adds adaptive memory and vector RAG.
 - [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) (★ 31k) — Very large bundle of 846 skills, 198 agents and 282 commands spanning engineering, marketing, product, compliance and research.
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (★ 51k) — Local, agent-first control plane over a catalog of 2,000+ skills, with its own CLI, MCP server and validation workbench.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) (★ 53k) — Local, agent-first control plane over a catalog of 2,000+ skills, with its own CLI, MCP server and validation workbench.
 - [wshobson/agents](https://github.com/wshobson/agents) (★ 44k) — Multi-harness plugin marketplace bundling 183 skills, 202 agents and 105 commands for Claude Code, Codex, Cursor and more.
 
 <details><summary>Install</summary>
@@ -301,7 +301,7 @@ npx skills add yusufkaraaslan/Skill_Seekers -a universal
 
 ### Everything Claude Code toolkit
 
-[WorldFlowAI/everything-claude-code](https://github.com/WorldFlowAI/everything-claude-code) — `Agent Skills` · ★ 7.5k · License: see repo · Works with: All clients
+[WorldFlowAI/everything-claude-code](https://github.com/WorldFlowAI/everything-claude-code) — `Agent Skills` · ★ 7.7k · License: see repo · Works with: All clients
 
 Single-repo Claude Code toolkit bundling agents, commands, skills, rules and hooks for productive AI-assisted development.
 
@@ -678,8 +678,8 @@ Tool and skill set that installs, translates and shares agent skills across Clau
 
 **Alternatives:**
 
-- [runkids/skillshare](https://github.com/runkids/skillshare) (★ 3.7k) — Focuses on one-command syncing and team sharing of skills across CLI tools.
-- [xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager) (★ 8.1k) — Desktop GUI app for browsing and organizing skills across 50+ coding tools.
+- [runkids/skillshare](https://github.com/runkids/skillshare) (★ 3.8k) — Focuses on one-command syncing and team sharing of skills across CLI tools.
+- [xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager) (★ 8.2k) — Desktop GUI app for browsing and organizing skills across 50+ coding tools.
 - [numman-ali/openskills](https://github.com/numman-ali/openskills) (★ 11k) — Lightweight universal skills loader distributed as an npm package.
 
 <details><summary>Install</summary>
@@ -768,7 +768,7 @@ npx skills add rohitg00/skillkit -a universal
 
 ### Native skin marketplace
 
-[kingOfSoySauce/dsh-skin-market](https://github.com/kingOfSoySauce/dsh-skin-market) — `Native plugin` · ★ 359 · License: MIT · Works with: DeepSeek Harness only
+[kingOfSoySauce/dsh-skin-market](https://github.com/kingOfSoySauce/dsh-skin-market) — `Native plugin` · ★ 360 · License: MIT · Works with: DeepSeek Harness only
 
 Discovers community skins, shows previews and compatibility status, and provides verified one-click or manual installation paths.
 
@@ -786,7 +786,7 @@ dsh plugin --profile web add github:kingOfSoySauce/dsh-skin-market
 
 ### Chat-based plugin discovery
 
-[awesome-dsh-plugin/dsh-find-plugin](https://github.com/awesome-dsh-plugin/dsh-find-plugin) — `Native plugin` · ★ 246 · License: MIT · Works with: DeepSeek Harness only
+[awesome-dsh-plugin/dsh-find-plugin](https://github.com/awesome-dsh-plugin/dsh-find-plugin) — `Native plugin` · ★ 247 · License: MIT · Works with: DeepSeek Harness only
 
 Searches a curated plugin registry by keyword or category from inside the agent conversation and returns ready-to-run install commands, without opening the Settings UI.
 

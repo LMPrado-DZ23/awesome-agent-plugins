@@ -6,8 +6,8 @@
 
 - [Claude Mem persistent context](#claude-mem) — Captura o que um agente faz durante a sessão, comprime com IA e reinjeta as memórias relevantes em sessões fut…
 - [Codebase knowledge graphs](#understand-anything) — Transforma qualquer codebase em um grafo de conhecimento interativo que agentes (e humanos) podem explorar, bu…
-- [AI PowerPoint generation skill](#ppt-master) — Transforma documentos ou temas em apresentações PowerPoint nativas e editáveis, com formas reais, transições, …
 - [Last-30-days research skill](#last30days-skill) — Agent skill que pesquisa um tema no Reddit, X, YouTube, Hacker News, Polymarket e na web em geral, sintetizand…
+- [AI PowerPoint generation skill](#ppt-master) — Transforma documentos ou temas em apresentações PowerPoint nativas e editáveis, com formas reais, transições, …
 - [Editorial diagram design skill](#diagram-design) — Skill para gerar diagramas limpos em estilo editorial, como HTML e SVG autocontidos, sem sombras nem a aparênc…
 - [CLI-Anything agent-native CLIs](#cli-anything) — Torna qualquer software de linha de comando nativo para agentes, por meio de um hub de CLIs e uma grande bibli…
 - [Obsidian agent skills](#obsidian-skills) — Agent skills que ensinam um agente a usar o CLI do Obsidian e formatos abertos como Markdown, Bases e JSON Can…
@@ -32,8 +32,8 @@
 - [Real website design references](#inspo-mcp) — Sites reais em produção para agentes de código: paletas de cores, fontes, layouts de dobra e JSX de referência…
 - [Verify agent work from video evidence](#watch-skill-mcp) — Assiste a vídeos e sessões ao vivo, guarda evidências com timestamp e verifica o próprio trabalho de um agente…
 - [Context-window token optimization](#token-optimizer-mcp) — Otimização da janela de contexto com cache, compressão e ferramentas inteligentes de arquivos, reduzindo token…
-- [Backup and migrate DSH config](#dsh-dsh-config-manager) — Faz backup, exporta, importa e migra toda a config do DSH: definições, plugins, MCP, skills, workspaces. Segre…
 - [Manage multiple SSH workspaces](#dsh-dsh-remote-flymysql) — Gerencia vários hosts SSH como workspaces: escolha um workspace local ou remoto no fluxo Add-workspace, espelh…
+- [Backup and migrate DSH config](#dsh-dsh-config-manager) — Faz backup, exporta, importa e migra toda a config do DSH: definições, plugins, MCP, skills, workspaces. Segre…
 - [Interactive equation graphing](#equation-io-mcp) — Cria gráficos 2D e 3D interativos a partir de equações validadas, com links compartilháveis e prévias em PNG.
 - [Organize Claude Code configuration](#claude-code-organizer-mcp) — Organiza memórias, skills, servidores MCP, comandos e agentes do Claude Code por arrastar e soltar.
 - [PyTorch architecture diagrams](#visualtorch-mcp) — Renderiza diagramas de arquitetura de modelos PyTorch e revelações em GIF animado a partir de uma fonte de mod…
@@ -50,8 +50,8 @@
 - [Academic writing polish guard](#dsh-dsh-plugin-writing-guard) — Guarda de escrita acadêmica bilíngue (EN/ZH): remove escrita defensiva de estilo IA, protege evidências cientí…
 - [Language server actions](#dsh-dsh-lsp-actions) — Superfície de ações LSP para o DSH: diagnósticos, formatação, autocompletar, ações de código, símbolos, ajuda …
 - [Git-based session rewind](#dsh-dsh-checkpoint-rewind) — Um /rewind ao estilo Claude Code para o DeepSeek Harness: tira snapshots do workspace via git antes de cada fe…
-- [Two-way Codex-DSH skill sync](#dsh-dsh-codex-sync) — Ponte bidirecional entre Codex e DSH: importa skills de ~/.codex/skills, importa sessões com anexo de workspac…
 - [One-click prompt optimizer](#dsh-oss-prompt-optimizer) — Otimiza uma instrução bruta em um prompt profissional com um clique: três estilos de saída, perfil de papel/ta…
+- [Two-way Codex-DSH skill sync](#dsh-dsh-codex-sync) — Ponte bidirecional entre Codex e DSH: importa skills de ~/.codex/skills, importa sessões com anexo de workspac…
 - [Cross-shell terminal tool](#dsh-dsh-bash-terminal) — Uma única ferramenta de shell cobrindo PowerShell, Git Bash e WSL no Windows, além de um terminal PTY interati…
 - [HarmonyOS device automation](#dsh-dsh-hdc-bridge) — Ponte para dispositivos HarmonyOS: um loop de automação hdc para captura de tela/instalação/log/crash/UI com u…
 - [Auxiliary model routing tools](#dsh-dsh-auxiliary) — Fornece rotas de modelo dedicadas, ferramentas e orientações de sistema para visão, compactação, revisões, sub…
@@ -70,7 +70,7 @@
 
 ### Claude Mem persistent context
 
-[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) — `Agent Skills` · ★ 123k · Licença: Apache-2.0 · Funciona com: Todos os clientes
+[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) — `Agent Skills` · ★ 124k · Licença: Apache-2.0 · Funciona com: Todos os clientes
 
 Captura o que um agente faz durante a sessão, comprime com IA e reinjeta as memórias relevantes em sessões futuras, funcionando com Claude Code, Codex, Gemini e outros.
 
@@ -167,7 +167,7 @@ npx skills add thedotmack/claude-mem -a universal
 
 ### Codebase knowledge graphs
 
-[Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) — `Agent Skills` · ★ 96k · Licença: MIT · Funciona com: Todos os clientes
+[Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) — `Agent Skills` · ★ 97k · Licença: MIT · Funciona com: Todos os clientes
 
 Transforma qualquer codebase em um grafo de conhecimento interativo que agentes (e humanos) podem explorar, buscar e consultar, funcionando com Claude Code, Codex, Cursor e outros.
 
@@ -258,106 +258,11 @@ npx skills add Egonex-AI/Understand-Anything -a universal
 
 </details>
 
-<a id="ppt-master"></a>
-
-### AI PowerPoint generation skill
-
-[hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) — `Agent Skills` · ★ 84k · Licença: MIT · Funciona com: Todos os clientes
-
-Transforma documentos ou temas em apresentações PowerPoint nativas e editáveis, com formas reais, transições, gráficos e tabelas com dados e narração opcional.
-
-**Alternativas:**
-
-- [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) (★ 34k) — Cria apresentações baseadas na web usando as próprias skills de frontend do agente de código, em vez de arquivos PowerPoint nativos.
-- [chuspeeism/dashi-ppt-skill](https://github.com/chuspeeism/dashi-ppt-skill) (★ 12k) — Gera apresentações editáveis no navegador a partir de vários temas visuais, exportáveis para HTML, PDF e PPTX.
-
-<details><summary>Instalar</summary>
-
-**Claude Code**
-
-```bash
-npx skills add hugohe3/ppt-master -a claude-code -g
-```
-
-**Codex CLI**
-
-```bash
-npx skills add hugohe3/ppt-master -a codex -g
-```
-
-**Gemini CLI**
-
-```bash
-npx skills add hugohe3/ppt-master -a gemini-cli -g
-```
-
-**Cursor**
-
-```bash
-npx skills add hugohe3/ppt-master -a cursor -g
-```
-
-**VS Code (Copilot)**
-
-```bash
-npx skills add hugohe3/ppt-master -a github-copilot -g
-```
-
-**OpenCode**
-
-```bash
-npx skills add hugohe3/ppt-master -a opencode -g
-```
-
-**Cline**
-
-```bash
-npx skills add hugohe3/ppt-master -a cline -g
-```
-
-**Windsurf**
-
-```bash
-npx skills add hugohe3/ppt-master -a windsurf -g
-```
-
-**Zed**
-
-```bash
-npx skills add hugohe3/ppt-master -a zed -g
-```
-
-**Goose**
-
-```bash
-npx skills add hugohe3/ppt-master -a goose -g
-```
-
-**Kiro**
-
-```bash
-npx skills add hugohe3/ppt-master -a kiro-cli -g
-```
-
-**Roo Code**
-
-```bash
-npx skills add hugohe3/ppt-master -a roo -g
-```
-
-**DeepSeek Harness**
-
-```bash
-npx skills add hugohe3/ppt-master -a universal
-```
-
-</details>
-
 <a id="last30days-skill"></a>
 
 ### Last-30-days research skill
 
-[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) — `Agent Skills` · ★ 84k · Licença: MIT · Funciona com: Todos os clientes
+[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) — `Agent Skills` · ★ 86k · Licença: MIT · Funciona com: Todos os clientes
 
 Agent skill que pesquisa um tema no Reddit, X, YouTube, Hacker News, Polymarket e na web em geral, sintetizando um resumo com fontes.
 
@@ -447,18 +352,113 @@ npx skills add mvanhorn/last30days-skill -a universal
 
 </details>
 
+<a id="ppt-master"></a>
+
+### AI PowerPoint generation skill
+
+[hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) — `Agent Skills` · ★ 86k · Licença: MIT · Funciona com: Todos os clientes
+
+Transforma documentos ou temas em apresentações PowerPoint nativas e editáveis, com formas reais, transições, gráficos e tabelas com dados e narração opcional.
+
+**Alternativas:**
+
+- [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) (★ 35k) — Cria apresentações baseadas na web usando as próprias skills de frontend do agente de código, em vez de arquivos PowerPoint nativos.
+- [chuspeeism/dashi-ppt-skill](https://github.com/chuspeeism/dashi-ppt-skill) (★ 12k) — Gera apresentações editáveis no navegador a partir de vários temas visuais, exportáveis para HTML, PDF e PPTX.
+
+<details><summary>Instalar</summary>
+
+**Claude Code**
+
+```bash
+npx skills add hugohe3/ppt-master -a claude-code -g
+```
+
+**Codex CLI**
+
+```bash
+npx skills add hugohe3/ppt-master -a codex -g
+```
+
+**Gemini CLI**
+
+```bash
+npx skills add hugohe3/ppt-master -a gemini-cli -g
+```
+
+**Cursor**
+
+```bash
+npx skills add hugohe3/ppt-master -a cursor -g
+```
+
+**VS Code (Copilot)**
+
+```bash
+npx skills add hugohe3/ppt-master -a github-copilot -g
+```
+
+**OpenCode**
+
+```bash
+npx skills add hugohe3/ppt-master -a opencode -g
+```
+
+**Cline**
+
+```bash
+npx skills add hugohe3/ppt-master -a cline -g
+```
+
+**Windsurf**
+
+```bash
+npx skills add hugohe3/ppt-master -a windsurf -g
+```
+
+**Zed**
+
+```bash
+npx skills add hugohe3/ppt-master -a zed -g
+```
+
+**Goose**
+
+```bash
+npx skills add hugohe3/ppt-master -a goose -g
+```
+
+**Kiro**
+
+```bash
+npx skills add hugohe3/ppt-master -a kiro-cli -g
+```
+
+**Roo Code**
+
+```bash
+npx skills add hugohe3/ppt-master -a roo -g
+```
+
+**DeepSeek Harness**
+
+```bash
+npx skills add hugohe3/ppt-master -a universal
+```
+
+</details>
+
 <a id="diagram-design"></a>
 
 ### Editorial diagram design skill
 
-[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) — `Agent Skills` · ★ 82k · Licença: MIT · Funciona com: Todos os clientes
+[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) — `Agent Skills` · ★ 83k · Licença: MIT · Funciona com: Todos os clientes
 
 Skill para gerar diagramas limpos em estilo editorial, como HTML e SVG autocontidos, sem sombras nem a aparência genérica do Mermaid.
 
 **Alternativas:**
 
 - [nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer) (★ 12k) — Gera páginas HTML ricas ou apresentações para diagramas, revisões de diff, auditorias de plano, tabelas de dados e resumos de projeto.
-- [plannotator/effective-html](https://github.com/plannotator/effective-html) (★ 4.4k) — Conjunto mais amplo de skills para artefatos HTML: wireframes, protótipos interativos, planos e diagramas.
+- [plannotator/effective-html](https://github.com/plannotator/effective-html) (★ 4.5k) — Conjunto mais amplo de skills para artefatos HTML: wireframes, protótipos interativos, planos e diagramas.
 
 <details><summary>Instalar</summary>
 
@@ -546,7 +546,7 @@ npx skills add cathrynlavery/diagram-design -a universal
 
 ### CLI-Anything agent-native CLIs
 
-[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) — `Agent Skills` · ★ 73k · Licença: Apache-2.0 · Funciona com: Todos os clientes
+[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) — `Agent Skills` · ★ 75k · Licença: Apache-2.0 · Funciona com: Todos os clientes
 
 Torna qualquer software de linha de comando nativo para agentes, por meio de um hub de CLIs e uma grande biblioteca de skills que descrevem como operar cada ferramenta.
 
@@ -1321,7 +1321,7 @@ extensions:
 
 ### Study top app screens and paywalls
 
-[Appllama](https://github.com/Appllama/appllama-skills) — `Servidor MCP` · ★ 6.1k · Licença: MIT · Funciona com: Todos os clientes
+[Appllama](https://github.com/Appllama/appllama-skills) — `Servidor MCP` · ★ 6.3k · Licença: MIT · Funciona com: Todos os clientes
 
 Estuda telas, fluxos e paywalls de apps de iOS com maior faturamento para embasar o design de novos apps.
 
@@ -1812,7 +1812,7 @@ extensions:
 
 ### Website design-system extractor
 
-[Manavarya09/design-extract](https://github.com/Manavarya09/design-extract) — `Agent Skills` · ★ 5.3k · Licença: MIT · Funciona com: Todos os clientes
+[Manavarya09/design-extract](https://github.com/Manavarya09/design-extract) — `Agent Skills` · ★ 5.4k · Licença: MIT · Funciona com: Todos os clientes
 
 Extrai o sistema de design completo de um site em tokens DTCG, com geradores para iOS SwiftUI, Android Compose, Flutter, Tailwind v4 e variáveis do Figma, além de auditoria de CSS e acessibilidade.
 
@@ -2219,7 +2219,7 @@ extensions:
 
 ### Obsidian agent memory framework
 
-[Ar9av/obsidian-wiki](https://github.com/Ar9av/obsidian-wiki) — `Agent Skills` · ★ 4.0k · Licença: MIT · Funciona com: Todos os clientes
+[Ar9av/obsidian-wiki](https://github.com/Ar9av/obsidian-wiki) — `Agent Skills` · ★ 4.1k · Licença: MIT · Funciona com: Todos os clientes
 
 Framework de skills que permite a agentes de IA construir e manter uma base de conhecimento pessoal ('cérebro digital') dentro do Obsidian, com cross-linking, coloração de grafo e ingestão de histórico.
 
@@ -2316,7 +2316,7 @@ Servidor oficial do Figma que traz o contexto de design do Figma diretamente par
 **Alternativas:**
 
 - [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) (★ 16k) — Dá a um agente de código acesso aos dados do Figma para implementar designs em qualquer framework de uma vez; exige FIGMA_API_KEY.
-- [TranHoaiHung/figma-ui-mcp](https://github.com/TranHoaiHung/figma-ui-mcp) (★ 274) — Servidor Figma bidirecional: um agente desenha UI na tela do Figma e também lê os designs de volta.
+- [TranHoaiHung/figma-ui-mcp](https://github.com/TranHoaiHung/figma-ui-mcp) (★ 275) — Servidor Figma bidirecional: um agente desenha UI na tela do Figma e também lê os designs de volta.
 
 <details><summary>Instalar</summary>
 
@@ -3039,7 +3039,7 @@ extensions:
 
 ### Verify agent work from video evidence
 
-[oxbshw/watch-skill](https://github.com/oxbshw/watch-skill) — `Servidor MCP` · ★ 671 · Licença: MIT · Funciona com: Todos os clientes
+[oxbshw/watch-skill](https://github.com/oxbshw/watch-skill) — `Servidor MCP` · ★ 690 · Licença: MIT · Funciona com: Todos os clientes
 
 Assiste a vídeos e sessões ao vivo, guarda evidências com timestamp e verifica o próprio trabalho de um agente.
 
@@ -3220,13 +3220,13 @@ extensions:
 
 ### Context-window token optimization
 
-[ooples/token-optimizer-mcp](https://github.com/ooples/token-optimizer-mcp) — `Servidor MCP` · ★ 609 · Licença: MIT · Funciona com: Todos os clientes
+[ooples/token-optimizer-mcp](https://github.com/ooples/token-optimizer-mcp) — `Servidor MCP` · ★ 610 · Licença: MIT · Funciona com: Todos os clientes
 
 Otimização da janela de contexto com cache, compressão e ferramentas inteligentes de arquivos, reduzindo tokens em 60-90%.
 
 **Alternativas:**
 
-- [llmtrim](https://github.com/fkiene/llmtrim) (★ 280) — Servidor proxy que comprime prompts, saídas de ferramentas e respostas de LLM para reduzir o custo em tokens.
+- [llmtrim](https://github.com/fkiene/llmtrim) (★ 282) — Servidor proxy que comprime prompts, saídas de ferramentas e respostas de LLM para reduzir o custo em tokens.
 
 <details><summary>Instalar</summary>
 
@@ -3409,11 +3409,33 @@ extensions:
 
 </details>
 
+<a id="dsh-dsh-remote-flymysql"></a>
+
+### Manage multiple SSH workspaces
+
+[flymysql/dsh-remote](https://github.com/flymysql/dsh-remote) — `Plugin nativo` · ★ 469 · Licença: MIT · Funciona com: DeepSeek Harness apenas
+
+Gerencia vários hosts SSH como workspaces: escolha um workspace local ou remoto no fluxo Add-workspace, espelhe um workspace remoto numa pasta local real e opere-o com ferramentas rw_*; um modal centralizado preenche / para caminhos remotos com autocompletar de diretórios.
+
+**Alternativas:**
+
+- [caoyiwei850/dsh-ssh-ops](https://github.com/caoyiwei850/dsh-ssh-ops) (★ 71) — Adiciona um terminal de operações SSH que controla um servidor a partir da conversa, com um terminal xterm.js interativo ao lado
+
+<details><summary>Instalar</summary>
+
+**DeepSeek Harness**
+
+```bash
+dsh plugin --profile web add github:flymysql/dsh-remote
+```
+
+</details>
+
 <a id="dsh-dsh-config-manager"></a>
 
 ### Backup and migrate DSH config
 
-[xiajiajun516/dsh-config-manager](https://github.com/xiajiajun516/dsh-config-manager) — `Plugin nativo` · ★ 442 · Licença: MIT · Funciona com: DeepSeek Harness apenas
+[xiajiajun516/dsh-config-manager](https://github.com/xiajiajun516/dsh-config-manager) — `Plugin nativo` · ★ 454 · Licença: MIT · Funciona com: DeepSeek Harness apenas
 
 Faz backup, exporta, importa e migra toda a config do DSH: definições, plugins, MCP, skills, workspaces. Segredos ficam excluídos por padrão ou cifrados em AES-256-GCM se ativado. Importações mostram prévia com rollback; perfis guardam várias config; sync remota via repo Git.
 
@@ -3427,33 +3449,11 @@ dsh plugin --profile web add github:xiajiajun516/dsh-config-manager
 
 </details>
 
-<a id="dsh-dsh-remote-flymysql"></a>
-
-### Manage multiple SSH workspaces
-
-[flymysql/dsh-remote](https://github.com/flymysql/dsh-remote) — `Plugin nativo` · ★ 434 · Licença: MIT · Funciona com: DeepSeek Harness apenas
-
-Gerencia vários hosts SSH como workspaces: escolha um workspace local ou remoto no fluxo Add-workspace, espelhe um workspace remoto numa pasta local real e opere-o com ferramentas rw_*; um modal centralizado preenche / para caminhos remotos com autocompletar de diretórios.
-
-**Alternativas:**
-
-- [caoyiwei850/dsh-ssh-ops](https://github.com/caoyiwei850/dsh-ssh-ops) (★ 66) — Adiciona um terminal de operações SSH que controla um servidor a partir da conversa, com um terminal xterm.js interativo ao lado
-
-<details><summary>Instalar</summary>
-
-**DeepSeek Harness**
-
-```bash
-dsh plugin --profile web add github:flymysql/dsh-remote
-```
-
-</details>
-
 <a id="equation-io-mcp"></a>
 
 ### Interactive equation graphing
 
-[Equation.io](https://github.com/aantthony/equation.io) — `Servidor MCP` · ★ 409 · Licença: MIT · Funciona com: Todos os clientes
+[Equation.io](https://github.com/aantthony/equation.io) — `Servidor MCP` · ★ 410 · Licença: MIT · Funciona com: Todos os clientes
 
 Cria gráficos 2D e 3D interativos a partir de equações validadas, com links compartilháveis e prévias em PNG.
 
@@ -3615,13 +3615,13 @@ extensions:
 
 ### Organize Claude Code configuration
 
-[mcpware/claude-code-organizer](https://github.com/mcpware/claude-code-organizer) — `Servidor MCP` · ★ 396 · Licença: MIT · Funciona com: Todos os clientes
+[mcpware/claude-code-organizer](https://github.com/mcpware/claude-code-organizer) — `Servidor MCP` · ★ 398 · Licença: MIT · Funciona com: Todos os clientes
 
 Organiza memórias, skills, servidores MCP, comandos e agentes do Claude Code por arrastar e soltar.
 
 **Alternativas:**
 
-- [mcptoon](https://github.com/activeing123/mcptoon) (★ 451) — Cliente MCP sem dependências que mantém uma config sincronizada entre agentes, com listas de ferramentas compactas.
+- [mcptoon](https://github.com/activeing123/mcptoon) (★ 453) — Cliente MCP sem dependências que mantém uma config sincronizada entre agentes, com listas de ferramentas compactas.
 
 <details><summary>Instalar</summary>
 
@@ -3808,7 +3808,7 @@ extensions:
 
 ### PyTorch architecture diagrams
 
-[VisualTorch](https://github.com/willyfh/visualtorch) — `Servidor MCP` · ★ 356 · Licença: MIT · Funciona com: Todos os clientes
+[VisualTorch](https://github.com/willyfh/visualtorch) — `Servidor MCP` · ★ 357 · Licença: MIT · Funciona com: Todos os clientes
 
 Renderiza diagramas de arquitetura de modelos PyTorch e revelações em GIF animado a partir de uma fonte de modelo confiável.
 
@@ -3989,7 +3989,7 @@ extensions:
 
 ### Stata regression analysis
 
-[SepineTam/stata-mcp](https://github.com/SepineTam/stata-mcp) — `Servidor MCP` · ★ 288 · Licença: AGPL-3.0 · Funciona com: Todos os clientes
+[SepineTam/stata-mcp](https://github.com/SepineTam/stata-mcp) — `Servidor MCP` · ★ 290 · Licença: AGPL-3.0 · Funciona com: Todos os clientes
 
 Permite que um LLM ajude a rodar análises de regressão no Stata.
 
@@ -4170,7 +4170,7 @@ extensions:
 
 ### shadcn/ui components for Laravel Blade
 
-[anousss007/blatui](https://github.com/anousss007/blatui) — `Servidor MCP` · ★ 272 · Licença: ver repo · Funciona com: Todos os clientes
+[anousss007/blatui](https://github.com/anousss007/blatui) — `Servidor MCP` · ★ 274 · Licença: ver repo · Funciona com: Todos os clientes
 
 shadcn/ui para Laravel Blade: descubra, leia e instale componentes, blocos e gráficos do BlatUI.
 
@@ -4521,13 +4521,13 @@ extensions:
 
 ### AI database connection and SQL
 
-[omdsh-dev/dsh-data-agent](https://github.com/omdsh-dev/dsh-data-agent) — `Plugin nativo` · ★ 161 · Licença: MIT · Funciona com: DeepSeek Harness apenas
+[omdsh-dev/dsh-data-agent](https://github.com/omdsh-dev/dsh-data-agent) — `Plugin nativo` · ★ 147 · Licença: MIT · Funciona com: DeepSeek Harness apenas
 
 Permite que o agente se conecte a bancos de dados e escreva consultas SQL em seu nome.
 
 **Alternativas:**
 
-- [STARDUSTLC666/dsh-sql](https://github.com/STARDUSTLC666/dsh-sql) (★ 10) — Adiciona proteção somente leitura, limites de linhas, saída CSV/JSON e escrita com aprovação para SQLite, MySQL e PostgreSQL
+- [STARDUSTLC666/dsh-sql](https://github.com/STARDUSTLC666/dsh-sql) (★ 11) — Adiciona proteção somente leitura, limites de linhas, saída CSV/JSON e escrita com aprovação para SQLite, MySQL e PostgreSQL
 
 <details><summary>Instalar</summary>
 
@@ -4543,7 +4543,7 @@ dsh plugin --profile web add github:omdsh-dev/dsh-data-agent
 
 ### Accessibility-first computer use
 
-[Anionex/dsh-computer-use](https://github.com/Anionex/dsh-computer-use) — `Plugin nativo` · ★ 118 · Licença: MIT · Funciona com: DeepSeek Harness apenas
+[Anionex/dsh-computer-use](https://github.com/Anionex/dsh-computer-use) — `Plugin nativo` · ★ 122 · Licença: MIT · Funciona com: DeepSeek Harness apenas
 
 Uso de computador para macOS baseado em acessibilidade: faz observações atualizadas antes de agir, rejeita estados desatualizados, restringe permissões e garante entradas seguras.
 
@@ -4565,13 +4565,13 @@ dsh plugin --profile web add github:Anionex/dsh-computer-use
 
 ### Zotero evidence store for agents
 
-[Vncntvx/dsh-zotero](https://github.com/Vncntvx/dsh-zotero) — `Plugin nativo` · ★ 98 · Licença: MIT · Funciona com: DeepSeek Harness apenas
+[Vncntvx/dsh-zotero](https://github.com/Vncntvx/dsh-zotero) — `Plugin nativo` · ★ 102 · Licença: MIT · Funciona com: DeepSeek Harness apenas
 
 Usa o Zotero como repositório de evidências para agentes: pesquisa sua biblioteca, inspeciona metadados e notas, recupera trechos de evidência, abre os PDFs de origem e gera citações e bibliografias.
 
 **Alternativas:**
 
-- [STARDUSTLC666/dsh-cite](https://github.com/STARDUSTLC666/dsh-cite) (★ 6) — Funciona sem biblioteca Zotero: busca exata por DOI, pesquisa no Crossref, citações em vários estilos, BibTeX e validação de DOI
+- [STARDUSTLC666/dsh-cite](https://github.com/STARDUSTLC666/dsh-cite) (★ 8) — Funciona sem biblioteca Zotero: busca exata por DOI, pesquisa no Crossref, citações em vários estilos, BibTeX e validação de DOI
 
 <details><summary>Instalar</summary>
 
@@ -4587,7 +4587,7 @@ dsh plugin --profile web add github:Vncntvx/dsh-zotero
 
 ### Blender 3D production plugin
 
-[CheshireJCat/blender](https://github.com/CheshireJCat/blender) — `Plugin nativo` · ★ 86 · Licença: MIT · Funciona com: DeepSeek Harness apenas
+[CheshireJCat/blender](https://github.com/CheshireJCat/blender) — `Plugin nativo` · ★ 88 · Licença: MIT · Funciona com: DeepSeek Harness apenas
 
 Plugin de produção 3D para Blender com 30 skills de modelagem/reconstrução, 13 ferramentas em tempo de execução e 26 auxiliares determinísticos para ajuste de referência, renderização, validação, animação e exportação portável; instalável como dsh-blender.
 
@@ -4623,7 +4623,7 @@ dsh plugin --profile web add github:xiehuan123/dsh-deepread
 
 ### Cross-platform academic search
 
-[literaf/dsh-ai4scholar](https://github.com/literaf/dsh-ai4scholar) — `Plugin nativo` · ★ 54 · Licença: MIT · Funciona com: DeepSeek Harness apenas
+[literaf/dsh-ai4scholar](https://github.com/literaf/dsh-ai4scholar) — `Plugin nativo` · ★ 55 · Licença: MIT · Funciona com: DeepSeek Harness apenas
 
 Busca acadêmica AI4Scholar: 38 ferramentas sobre Semantic Scholar, PubMed, Google Scholar, arXiv, bioRxiv/medRxiv e DOI, cobrindo busca, grafos de citação, autores, recomendações, PDF em fatias, auto-citação e figuras, com busca sem duplicatas e créditos por chamada.
 
@@ -4659,7 +4659,7 @@ dsh plugin --profile web add github:Rianico/dsh-better-edit
 
 ### Academic writing polish guard
 
-[xmutfyh/dsh-plugin-writing-guard](https://github.com/xmutfyh/dsh-plugin-writing-guard) — `Plugin nativo` · ★ 50 · Licença: MIT · Funciona com: DeepSeek Harness apenas
+[xmutfyh/dsh-plugin-writing-guard](https://github.com/xmutfyh/dsh-plugin-writing-guard) — `Plugin nativo` · ★ 51 · Licença: MIT · Funciona com: DeepSeek Harness apenas
 
 Guarda de escrita acadêmica bilíngue (EN/ZH): remove escrita defensiva de estilo IA, protege evidências científicas (números, citações, força das afirmações, escopo) ao polir, e calibra para uma revista alvo. Regex local determinístico, sem rede ou LLM, com auditoria automática.
 
@@ -4681,7 +4681,7 @@ dsh plugin --profile web add github:xmutfyh/dsh-plugin-writing-guard
 
 ### Language server actions
 
-[PerryLink/dsh-lsp-actions](https://github.com/PerryLink/dsh-lsp-actions) — `Plugin nativo` · ★ 43 · Licença: Apache-2.0 · Funciona com: DeepSeek Harness apenas
+[PerryLink/dsh-lsp-actions](https://github.com/PerryLink/dsh-lsp-actions) — `Plugin nativo` · ★ 44 · Licença: Apache-2.0 · Funciona com: DeepSeek Harness apenas
 
 Superfície de ações LSP para o DSH: diagnósticos, formatação, autocompletar, ações de código, símbolos, ajuda de assinatura, inlay hints e renomeação, todos apoiados por language servers reais.
 
@@ -4699,7 +4699,7 @@ dsh plugin --profile web add github:PerryLink/dsh-lsp-actions
 
 ### Git-based session rewind
 
-[PerryLink/dsh-checkpoint-rewind](https://github.com/PerryLink/dsh-checkpoint-rewind) — `Plugin nativo` · ★ 34 · Licença: Apache-2.0 · Funciona com: DeepSeek Harness apenas
+[PerryLink/dsh-checkpoint-rewind](https://github.com/PerryLink/dsh-checkpoint-rewind) — `Plugin nativo` · ★ 35 · Licença: Apache-2.0 · Funciona com: DeepSeek Harness apenas
 
 Um /rewind ao estilo Claude Code para o DeepSeek Harness: tira snapshots do workspace via git antes de cada ferramenta que altera arquivos, bifurca a sessão a cada turno e restaura arquivos ao bifurcar de volta a um checkpoint com um comando.
 
@@ -4713,11 +4713,29 @@ dsh plugin --profile web add github:PerryLink/dsh-checkpoint-rewind
 
 </details>
 
+<a id="dsh-oss-prompt-optimizer"></a>
+
+### One-click prompt optimizer
+
+[seven282/oss-prompt-optimizer](https://github.com/seven282/oss-prompt-optimizer) — `Plugin nativo` · ★ 29 · Licença: MIT · Funciona com: DeepSeek Harness apenas
+
+Otimiza uma instrução bruta em um prompt profissional com um clique: três estilos de saída, perfil de papel/tarefa/objetivo, aprendizado auto-iterativo via memória de sessão, um comando /template para 21 subcenários sem modelo, e um controle de otimizar/desfazer.
+
+<details><summary>Instalar</summary>
+
+**DeepSeek Harness**
+
+```bash
+dsh plugin --profile web add github:seven282/oss-prompt-optimizer
+```
+
+</details>
+
 <a id="dsh-dsh-codex-sync"></a>
 
 ### Two-way Codex-DSH skill sync
 
-[Walvez/dsh-codex-sync](https://github.com/Walvez/dsh-codex-sync) — `Plugin nativo` · ★ 31 · Licença: MIT · Funciona com: DeepSeek Harness apenas
+[Walvez/dsh-codex-sync](https://github.com/Walvez/dsh-codex-sync) — `Plugin nativo` · ★ 29 · Licença: MIT · Funciona com: DeepSeek Harness apenas
 
 Ponte bidirecional entre Codex e DSH: importa skills de ~/.codex/skills, importa sessões com anexo de workspace, espelha em tempo real os servidores MCP (mcp_servers) e instala um instalador MCP reverso do lado do Codex para a outra direção.
 
@@ -4731,24 +4749,6 @@ Ponte bidirecional entre Codex e DSH: importa skills de ~/.codex/skills, importa
 
 ```bash
 dsh plugin --profile web add github:Walvez/dsh-codex-sync
-```
-
-</details>
-
-<a id="dsh-oss-prompt-optimizer"></a>
-
-### One-click prompt optimizer
-
-[seven282/oss-prompt-optimizer](https://github.com/seven282/oss-prompt-optimizer) — `Plugin nativo` · ★ 30 · Licença: MIT · Funciona com: DeepSeek Harness apenas
-
-Otimiza uma instrução bruta em um prompt profissional com um clique: três estilos de saída, perfil de papel/tarefa/objetivo, aprendizado auto-iterativo via memória de sessão, um comando /template para 21 subcenários sem modelo, e um controle de otimizar/desfazer.
-
-<details><summary>Instalar</summary>
-
-**DeepSeek Harness**
-
-```bash
-dsh plugin --profile web add github:seven282/oss-prompt-optimizer
 ```
 
 </details>

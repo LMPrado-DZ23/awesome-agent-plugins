@@ -38,7 +38,7 @@
 
 ### Context7
 
-[Context7](https://github.com/upstash/context7) — `MCP server` · ★ 66k · License: MIT · Works with: All clients
+[Context7](https://github.com/upstash/context7) — `MCP server` · ★ 67k · License: MIT · Works with: All clients
 
 Up-to-date, version-specific library documentation and code examples pulled into the agent context on demand. Local alternative: `npx -y @upstash/context7-mcp`.
 
@@ -200,13 +200,13 @@ extensions:
 
 ### Nature-style academic writing skills
 
-[Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) — `Agent Skills` · ★ 57k · License: Apache-2.0 · Works with: All clients
+[Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) — `Agent Skills` · ★ 58k · License: Apache-2.0 · Works with: All clients
 
 20 skills tailored to Nature-journal academic writing conventions and scientific figure design, including literature pipelines, citations and paper-to-slide conversion.
 
 **Alternatives:**
 
-- [zLanqing/codex-claude-academic-skills](https://github.com/zLanqing/codex-claude-academic-skills) (★ 6.7k) — Broader academic workflow covering literature review, writing polish and scientific computing tools.
+- [zLanqing/codex-claude-academic-skills](https://github.com/zLanqing/codex-claude-academic-skills) (★ 6.8k) — Broader academic workflow covering literature review, writing polish and scientific computing tools.
 
 <details><summary>Install</summary>
 
@@ -300,8 +300,8 @@ Office suite purpose-built for AI agents to read, edit and automate Word, Excel 
 
 **Alternatives:**
 
-- [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) (★ 15k) — Free open-source alternative office suite (docs, sheets, slides, PDF) with its own CLI and skill.
-- [OpenSenseNova/SenseNova-Skills](https://github.com/OpenSenseNova/SenseNova-Skills) (★ 6.2k) — Modular office-automation skills for Excel workflows: formatting, coloring and KPI reporting.
+- [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) (★ 16k) — Free open-source alternative office suite (docs, sheets, slides, PDF) with its own CLI and skill.
+- [OpenSenseNova/SenseNova-Skills](https://github.com/OpenSenseNova/SenseNova-Skills) (★ 6.1k) — Modular office-automation skills for Excel workflows: formatting, coloring and KPI reporting.
 
 <details><summary>Install</summary>
 
@@ -924,7 +924,7 @@ extensions:
 
 ### Zotero research library access
 
-[Zotero MCP](https://github.com/54yyyu/zotero-mcp) — `MCP server` · ★ 6.4k · License: MIT · Works with: All clients
+[Zotero MCP](https://github.com/54yyyu/zotero-mcp) — `MCP server` · ★ 6.5k · License: MIT · Works with: All clients
 
 Search, read, annotate, and add to a Zotero research library, local or web; needs a ZOTERO_API_KEY.
 
@@ -1221,7 +1221,7 @@ npx skills add AminBlg/SimpleEnglish -a universal
 
 ### arXiv paper search and analysis
 
-[blazickjp/arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) — `MCP server` · ★ 3.3k · License: Apache-2.0 · Works with: All clients
+[blazickjp/arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) — `MCP server` · ★ 3.4k · License: Apache-2.0 · Works with: All clients
 
 Searches arXiv papers, downloads full text, and provides semantic search, citation graphs, and alerts.
 
@@ -1402,7 +1402,7 @@ extensions:
 
 ### Microsoft Learn documentation
 
-[Microsoft Learn MCP](https://github.com/MicrosoftDocs/mcp) — `MCP server` · ★ 2.0k · License: CC-BY-4.0 · Works with: All clients
+[Microsoft Learn MCP](https://github.com/MicrosoftDocs/mcp) — `MCP server` · ★ 2.1k · License: CC-BY-4.0 · Works with: All clients
 
 Official Microsoft Learn server providing real-time, trusted docs and code samples for AI agents.
 
@@ -2337,9 +2337,9 @@ Evidence-first PDF server that returns citeable page and bounding-box evidence f
 
 **Alternatives:**
 
-- [Docling MCP](https://github.com/docling-project/docling-mcp) (★ 814) — Converts PDFs and other document formats to structured output via Docling; needs a Docling API key.
+- [Docling MCP](https://github.com/docling-project/docling-mcp) (★ 823) — Converts PDFs and other document formats to structured output via Docling; needs a Docling API key.
 - [PageIndex MCP](https://github.com/VectifyAI/pageindex-mcp) (★ 417) — Reasoning-based RAG for chatting with long PDFs, local or online.
-- [MinerU Open MCP](https://github.com/opendatalab/MinerU-Ecosystem) (★ 238) — Parses PDF, image, doc, ppt, and xls files into Markdown via the MinerU API; needs a MINERU_API_TOKEN.
+- [MinerU Open MCP](https://github.com/opendatalab/MinerU-Ecosystem) (★ 239) — Parses PDF, image, doc, ppt, and xls files into Markdown via the MinerU API; needs a MINERU_API_TOKEN.
 
 <details><summary>Install</summary>
 
@@ -2526,13 +2526,13 @@ extensions:
 
 ### Full office suite inside DSH
 
-[dream-num/dsh-univer-office](https://github.com/dream-num/dsh-univer-office) — `Native plugin` · ★ 800 · License: Apache-2.0 · Works with: DeepSeek Harness only
+[dream-num/dsh-univer-office](https://github.com/dream-num/dsh-univer-office) — `Native plugin` · ★ 812 · License: Apache-2.0 · Works with: DeepSeek Harness only
 
 Brings spreadsheets, docs, slides, canvases and relational tables into one runtime inside DeepSeek Harness, with connected data, validation, versioned changes and isolated worktrees for multi-agent collaboration.
 
 **Alternatives:**
 
-- [kw78/dsh-office-tools](https://github.com/kw78/dsh-office-tools) (★ 51) — Offers simpler standalone tools to create/read Word, create/read/update Excel, and create/read PowerPoint with image placement
+- [kw78/dsh-office-tools](https://github.com/kw78/dsh-office-tools) (★ 54) — Offers simpler standalone tools to create/read Word, create/read/update Excel, and create/read PowerPoint with image placement
 - [didclawapp-ai/DSH-Office](https://github.com/didclawapp-ai/DSH-Office) (★ 7) — Also handles PDF, exposed as office_schema/office_write/office_edit/office_read tools through a local CLI
 
 <details><summary>Install</summary>
@@ -2549,7 +2549,7 @@ dsh plugin --profile web add github:dream-num/dsh-univer-office
 
 ### Yuque knowledge base access
 
-[yuque/yuque-mcp-server](https://github.com/yuque/yuque-mcp-server) — `MCP server` · ★ 279 · License: MIT · Works with: All clients
+[yuque/yuque-mcp-server](https://github.com/yuque/yuque-mcp-server) — `MCP server` · ★ 281 · License: MIT · Works with: All clients
 
 Exposes a Yuque knowledge base to AI assistants; needs a Yuque personal, group, or general token.
 
@@ -2782,7 +2782,7 @@ extensions:
 
 ### Unified SAP documentation search
 
-[marianfoo/mcp-sap-docs](https://github.com/marianfoo/mcp-sap-docs) — `MCP server` · ★ 259 · License: Apache-2.0 · Works with: All clients
+[marianfoo/mcp-sap-docs](https://github.com/marianfoo/mcp-sap-docs) — `MCP server` · ★ 263 · License: Apache-2.0 · Works with: All clients
 
 Fast unified search across SAP docs (SAPUI5, CAP, OpenUI5, wdi5) using BM25 full-text search.
 
@@ -2971,7 +2971,7 @@ extensions:
 
 ### Text-to-slideshow presentation skill
 
-[STARDUSTLC666/dsh-ppt](https://github.com/STARDUSTLC666/dsh-ppt) — `Native plugin` · ★ 88 · License: MIT · Works with: DeepSeek Harness only
+[STARDUSTLC666/dsh-ppt](https://github.com/STARDUSTLC666/dsh-ppt) — `Native plugin` · ★ 95 · License: MIT · Works with: DeepSeek Harness only
 
 Turns one sentence or a document into an HTML slideshow plus an editable PPTX, with seven layouts (including quotes and native PPTX tables), speaker notes, five built-in themes and bilingual support.
 
@@ -2995,7 +2995,7 @@ Editable Excalidraw diagrams rendered directly inside DeepSeek Harness conversat
 
 **Alternatives:**
 
-- [MrmoLabs/dsh-mermaid](https://github.com/MrmoLabs/dsh-mermaid) (★ 23) — Renders Mermaid code fences as SVG instead, with streaming, fullscreen zoom/pan and SVG export
+- [MrmoLabs/dsh-mermaid](https://github.com/MrmoLabs/dsh-mermaid) (★ 26) — Renders Mermaid code fences as SVG instead, with streaming, fullscreen zoom/pan and SVG export
 
 <details><summary>Install</summary>
 

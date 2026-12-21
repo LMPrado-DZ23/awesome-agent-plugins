@@ -396,7 +396,7 @@ extensions:
 
 ### Firecrawl web data skills
 
-[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — `Agent Skills` · ★ 220k · Licença: AGPL-3.0 · Funciona com: Todos os clientes
+[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — `Agent Skills` · ★ 222k · Licença: AGPL-3.0 · Funciona com: Todos os clientes
 
 Skills oficiais do Firecrawl para sua API de scraping e busca na web: onboarding, scraping de página única, busca multi-página e interação no navegador, para integrar dados da web ao vivo em agentes.
 
@@ -486,7 +486,7 @@ npx skills add firecrawl/firecrawl -a universal
 
 ### AI browser agent for web tasks
 
-[browser-use/browser-use](https://github.com/browser-use/browser-use) — `Servidor MCP` · ★ 123k · Licença: MIT · Funciona com: Todos os clientes
+[browser-use/browser-use](https://github.com/browser-use/browser-use) — `Servidor MCP` · ★ 124k · Licença: MIT · Funciona com: Todos os clientes
 
 Controla um navegador Chrome real para completar tarefas como preencher formulários, extrair dados e fazer reservas.
 
@@ -674,14 +674,14 @@ extensions:
 
 ### Agent browser automation CLI
 
-[vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) — `Agent Skills` · ★ 56k · Licença: Apache-2.0 · Funciona com: Todos os clientes
+[vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) — `Agent Skills` · ★ 57k · Licença: Apache-2.0 · Funciona com: Todos os clientes
 
 CLI de automação de navegador feita para agentes de IA controlarem um navegador real: navegar, clicar, preencher formulários e ler páginas.
 
 **Alternativas:**
 
-- [browser-use/browser-harness](https://github.com/browser-use/browser-harness) (★ 19k) — Harness de navegador autorreparável que permite a um LLM completar tarefas abertas de navegação mesmo quando o layout da página muda.
-- [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) (★ 28k) — Permite que um agente compartilhe sua sessão de navegador já autenticada, em vez de automatizar um navegador novo e sem login.
+- [browser-use/browser-harness](https://github.com/browser-use/browser-harness) (★ 20k) — Harness de navegador autorreparável que permite a um LLM completar tarefas abertas de navegação mesmo quando o layout da página muda.
+- [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) (★ 29k) — Permite que um agente compartilhe sua sessão de navegador já autenticada, em vez de automatizar um navegador novo e sem login.
 - [SawyerHood/dev-browser](https://github.com/SawyerHood/dev-browser) (★ 6.8k) — Claude Skill minimalista que apenas dá a um agente a capacidade de abrir e usar um navegador web.
 - [lackeyjb/playwright-skill](https://github.com/lackeyjb/playwright-skill) (★ 3.4k) — Skill de automação de navegador de propósito geral construída especificamente sobre o Playwright.
 
@@ -992,7 +992,7 @@ Biblioteca de skills para um CLI de automação de navegador voltado a agentes d
 
 **Alternativas:**
 
-- [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) (★ 109k) — Adiciona skill de framework Python de scraping adaptativo para extração em código, de requisições simples a crawls completos.
+- [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) (★ 110k) — Adiciona skill de framework Python de scraping adaptativo para extração em código, de requisições simples a crawls completos.
 
 <details><summary>Instalar</summary>
 
@@ -1080,7 +1080,7 @@ npx skills add browser-act/skills -a universal
 
 ### Exa MCP
 
-[Exa MCP](https://github.com/exa-labs/exa-mcp-server) — `Servidor MCP` · ★ 5.3k · Licença: MIT · Funciona com: Todos os clientes
+[Exa MCP](https://github.com/exa-labs/exa-mcp-server) — `Servidor MCP` · ★ 5.4k · Licença: MIT · Funciona com: Todos os clientes
 
 Busca e crawling na web pelo mecanismo Exa, incluindo busca de contexto de código.
 
@@ -1332,7 +1332,7 @@ npx skills add browserbase/skills -a universal
 
 ### Web search for AI agents
 
-[brave/brave-search-mcp-server](https://github.com/brave/brave-search-mcp-server) — `Servidor MCP` · ★ 1.6k · Licença: MIT · Funciona com: Todos os clientes
+[brave/brave-search-mcp-server](https://github.com/brave/brave-search-mcp-server) — `Servidor MCP` · ★ 1.7k · Licença: MIT · Funciona com: Todos os clientes
 
 Servidor oficial do Brave Search: resultados web, imagens, vídeos, rich results e resumos de IA; exige BRAVE_API_KEY.
 
@@ -1560,9 +1560,9 @@ Conecta buscas ao vivo na web e no X (Twitter) a agentes somente texto, retornan
 
 **Alternativas:**
 
-- [DDDMUC/dsh-free-search](https://github.com/DDDMUC/dsh-free-search) (★ 2.1k) — Adiciona 7 motores gratuitos/pagos (DuckDuckGo, Bing, SearXNG, Exa, Perplexity, DeepSeek) com failover automático e UI para chaves de API.
-- [anweat/dsh-web-search-pro](https://github.com/anweat/dsh-web-search-pro) (★ 95) — Adiciona cache de resultados SQLite+LRU e roteia buscas para mecanismos específicos de sites como GitHub, Bilibili, YouTube e Reddit.
-- [A3Boy/dsh-web-tools](https://github.com/A3Boy/dsh-web-tools) (★ 49) — Adiciona pools de chaves próprias (BYOK) entre múltiplos provedores de busca, com monitoramento de saúde e fallback determinístico.
+- [DDDMUC/dsh-free-search](https://github.com/DDDMUC/dsh-free-search) (★ 2.3k) — Adiciona 7 motores gratuitos/pagos (DuckDuckGo, Bing, SearXNG, Exa, Perplexity, DeepSeek) com failover automático e UI para chaves de API.
+- [anweat/dsh-web-search-pro](https://github.com/anweat/dsh-web-search-pro) (★ 96) — Adiciona cache de resultados SQLite+LRU e roteia buscas para mecanismos específicos de sites como GitHub, Bilibili, YouTube e Reddit.
+- [A3Boy/dsh-web-tools](https://github.com/A3Boy/dsh-web-tools) (★ 51) — Adiciona pools de chaves próprias (BYOK) entre múltiplos provedores de busca, com monitoramento de saúde e fallback determinístico.
 - [yinnho/aginxbrowser#dsh-aginxbrowser](https://github.com/yinnho/aginxbrowser/tree/main/dsh-aginxbrowser) — Adiciona busca agregada em 14 motores e uma URL de visualização ao vivo para que um humano acompanhe e assuma a navegação.
 
 <details><summary>Instalar</summary>
@@ -1579,13 +1579,13 @@ dsh plugin --profile web add github:liustack/modsearch
 
 ### Real browser automation and control
 
-[wqty123/dsh-browser](https://github.com/wqty123/dsh-browser) — `Plugin nativo` · ★ 224 · Licença: MIT · Funciona com: DeepSeek Harness apenas
+[wqty123/dsh-browser](https://github.com/wqty123/dsh-browser) — `Plugin nativo` · ★ 231 · Licença: MIT · Funciona com: DeepSeek Harness apenas
 
 Dá ao agente uma janela Electron nativa e compartilhada, controlada via CDP com 20 ferramentas (abrir páginas, snapshots, formulários, screenshots, downloads, detecção de CAPTCHA), enquanto um humano pode acompanhar e assumir o controle.
 
 **Alternativas:**
 
-- [anweat/dsh-browser](https://github.com/anweat/dsh-browser) (★ 34) — Empacota Playwright e Chromium como dependências locais do plugin, com fallback de reuso global e 9 ferramentas de navegador.
+- [anweat/dsh-browser](https://github.com/anweat/dsh-browser) (★ 35) — Empacota Playwright e Chromium como dependências locais do plugin, com fallback de reuso global e 9 ferramentas de navegador.
 - [stuarthu/dsh-chrome](https://github.com/stuarthu/dsh-chrome) (★ 13) — Adiciona um painel lateral no Chrome que permite ao agente ler a página atual e capturar tráfego HTTP.
 - [Tencent/BrowserSkill#dsh-plugin-browserskill](https://github.com/Tencent/BrowserSkill/tree/main/packages/dsh-plugin-browserskill) — Controla janelas do Chrome/Edge com observações de acessibilidade e VOM, e sobreposição ao vivo na Web UI para controlar várias sessões.
 - [Viger1/dsh-pilot](https://github.com/Viger1/dsh-pilot) (★ 1) — Navega e age sobre elementos usando referências de acessibilidade, aplicando a política de origem conforme a postura de aprovação da sessão.
@@ -1658,7 +1658,7 @@ dsh plugin --profile web add github:jiewaigongxing/dsh-jiey-browser
 
 ### Headless browser acceptance testing
 
-[263311487-ux/dsh-verify](https://github.com/263311487-ux/dsh-verify) — `Plugin nativo` · ★ 2 · Licença: MIT · Funciona com: DeepSeek Harness apenas
+[263311487-ux/dsh-verify](https://github.com/263311487-ux/dsh-verify) — `Plugin nativo` · ★ 3 · Licença: MIT · Funciona com: DeepSeek Harness apenas
 
 Executa testes de aceitação independentes sobre entregas feitas pelo agente: recebe uma especificação em JSON e retorna um veredito de aprovação/reprovação a partir de uma instância real do Chromium.
 
