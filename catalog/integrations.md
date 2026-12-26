@@ -60,6 +60,7 @@
 - [Build walkerOS event pipelines](#walkeros-mcp) — Builds, validates, simulates, and deploys walkerOS event pipelines; needs a WALKEROS_TOKEN.
 - [Commerce preflight checks](#agent-safe-pipeline-commerce-mcp) — Commerce preflights, D365 authorization, and signed evidence and reports, with no marketplace or ERP writes; n…
 - [Desktop pet status bridge](#dsh-openpets-dsh) — Bridges harness lifecycle status, errors, and approval requests to a locally running OpenPets desktop companio…
+- [Leadsets MCP](#leadsets-mcp) — B2B people and company data for agents via the hosted Leadsets MCP server, with search, enrichment and work em…
 - [Market data across 100+ exchanges](#ccxt-mcp) — Official CCXT server for market data and trading across 100+ crypto exchanges and prediction markets.
 - [Mindwtr task automation](#mindwtr-mcp-server) — Task and project automation for local and self-hosted Mindwtr Cloud data, read-only by default.
 - [PostHog product analytics](#posthog-mcp) — Official PostHog server for product analytics, feature flags, and experiments; needs an Authorization token.
@@ -9092,6 +9093,194 @@ Bridges harness lifecycle status, errors, and approval requests to a locally run
 
 ```bash
 dsh plugin --profile web add github:alvinunreal/openpets#path:/packages/dsh
+```
+
+</details>
+
+<a id="leadsets-mcp"></a>
+
+### Leadsets MCP
+
+[Leadsets MCP](https://github.com/leadsets/leadsets-mcp) — `MCP server` · License: MIT · Works with: All clients
+
+B2B people and company data for agents via the hosted Leadsets MCP server, with search, enrichment and work email verification (API key required).
+
+<details><summary>Install</summary>
+
+**Claude Code**
+
+```bash
+claude mcp add --transport http leadsets https://mcp.leadsets.ai --header 'Authorization: Bearer <LEADSETS_API_KEY>'
+```
+
+**Codex CLI** — File: `~/.codex/config.toml`
+
+```toml
+[mcp_servers.leadsets]
+url = "https://mcp.leadsets.ai"
+bearer_token_env_var = "LEADSETS_API_KEY"
+```
+
+**Gemini CLI**
+
+```bash
+gemini mcp add --transport http leadsets https://mcp.leadsets.ai --header 'Authorization: Bearer <LEADSETS_API_KEY>'
+```
+
+**Cursor** — File: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "leadsets": {
+      "url": "https://mcp.leadsets.ai",
+      "headers": {
+        "Authorization": "Bearer <LEADSETS_API_KEY>"
+      }
+    }
+  }
+}
+```
+
+**VS Code (Copilot)** — File: `.vscode/mcp.json`
+
+```json
+{
+  "servers": {
+    "leadsets": {
+      "type": "http",
+      "url": "https://mcp.leadsets.ai",
+      "headers": {
+        "Authorization": "Bearer <LEADSETS_API_KEY>"
+      }
+    }
+  }
+}
+```
+
+**OpenCode** — File: `opencode.json`
+
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "leadsets": {
+      "type": "remote",
+      "url": "https://mcp.leadsets.ai",
+      "enabled": true,
+      "headers": {
+        "Authorization": "Bearer <LEADSETS_API_KEY>"
+      }
+    }
+  }
+}
+```
+
+**Cline** — File: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
+
+```json
+{
+  "mcpServers": {
+    "leadsets": {
+      "type": "streamableHttp",
+      "url": "https://mcp.leadsets.ai",
+      "headers": {
+        "Authorization": "Bearer <LEADSETS_API_KEY>"
+      }
+    }
+  }
+}
+```
+
+**Windsurf** — File: `~/.codeium/windsurf/mcp_config.json`
+
+```json
+{
+  "mcpServers": {
+    "leadsets": {
+      "serverUrl": "https://mcp.leadsets.ai",
+      "headers": {
+        "Authorization": "Bearer <LEADSETS_API_KEY>"
+      }
+    }
+  }
+}
+```
+
+**Zed** — File: `~/.config/zed/settings.json (or .zed/settings.json)`
+
+```json
+{
+  "context_servers": {
+    "leadsets": {
+      "source": "custom",
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.leadsets.ai",
+        "--header",
+        "Authorization:Bearer <LEADSETS_API_KEY>"
+      ]
+    }
+  }
+}
+```
+_Remote server bridged through the mcp-remote stdio proxy._
+
+**Goose** — File: `~/.config/goose/config.yaml`
+
+```yaml
+extensions:
+  leadsets:
+    type: streamable_http
+    uri: https://mcp.leadsets.ai
+    enabled: true
+```
+
+**Kiro** — File: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "leadsets": {
+      "type": "streamable-http",
+      "url": "https://mcp.leadsets.ai",
+      "headers": {
+        "Authorization": "Bearer <LEADSETS_API_KEY>"
+      }
+    }
+  }
+}
+```
+
+**Roo Code** — File: `.roo/mcp.json`
+
+```json
+{
+  "mcpServers": {
+    "leadsets": {
+      "type": "streamable-http",
+      "url": "https://mcp.leadsets.ai",
+      "headers": {
+        "Authorization": "Bearer <LEADSETS_API_KEY>"
+      }
+    }
+  }
+}
+```
+
+**DeepSeek Harness** — File: `leadsets.cordis.yml  →  dsh web --patch ./leadsets.cordis.yml`
+
+```yaml
+- insert:
+    - id: mcp-leadsets
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: leadsets
+        transport: streamable-http
+        url: https://mcp.leadsets.ai
+        headers: {"Authorization":"Bearer <LEADSETS_API_KEY>"}
 ```
 
 </details>

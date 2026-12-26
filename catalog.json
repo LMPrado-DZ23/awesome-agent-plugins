@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 589,
+ "count": 590,
  "clients": {
   "claude-code": {
    "name": "Claude Code",
@@ -13098,6 +13098,33 @@
    "origin": {
     "list": "github-discovery",
     "ref": "claude-marketplace"
+   }
+  },
+  {
+   "id": "leadsets-mcp",
+   "name": "Leadsets MCP",
+   "url": "https://github.com/leadsets/leadsets-mcp",
+   "type": "mcp-server",
+   "category": "integrations",
+   "license": "MIT",
+   "tags": [
+    "b2b-data",
+    "enrichment",
+    "sales",
+    "prospecting"
+   ],
+   "description": {
+    "en": "B2B people and company data for agents via the hosted Leadsets MCP server, with search, enrichment and work email verification (API key required).",
+    "pt": "Dados B2B de pessoas e empresas para agentes via servidor MCP hospedado do Leadsets, com busca, enriquecimento e verificação de e-mail profissional (requer chave de API)."
+   },
+   "mcp": {
+    "name": "leadsets",
+    "http": {
+     "url": "https://mcp.leadsets.ai",
+     "headers": {
+      "Authorization": "Bearer <LEADSETS_API_KEY>"
+     }
+    }
    }
   },
   {
