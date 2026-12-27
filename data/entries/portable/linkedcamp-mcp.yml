@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../../../schema/entry.schema.json
+id: linkedcamp-mcp
+name: LinkedCamp MCP
+url: https://github.com/LinkedCamp/linkedcamp-mcp
+type: mcp-server
+category: integrations
+license: MIT
+tags:
+  - linkedin
+  - email
+  - outreach
+  - sales
+description:
+  en: LinkedIn and email outreach for B2B lead generation agencies through the hosted LinkedCamp MCP server, with campaigns, sequences, unified inbox, leads and reports (OAuth or API key; requires a Pro or Agency plan).
+  pt: Prospecção no LinkedIn e por e-mail para agências de geração de leads B2B pelo servidor MCP hospedado do LinkedCamp, com campanhas, sequências, caixa de entrada unificada, leads e relatórios (OAuth ou chave de API; requer plano Pro ou Agency).
+mcp:
+  name: linkedcamp
+  http:
+    url: https://mcp.linkedcamp.com/mcp
+    headers:
+      X-Api-Key: "<LINKEDCAMP_API_KEY>"
