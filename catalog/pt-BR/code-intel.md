@@ -19,7 +19,7 @@
 
 ### Serena
 
-[Serena](https://github.com/oraios/serena) — `Servidor MCP` · ★ 32k · Licença: ver repo · Funciona com: Todos os clientes
+[Serena](https://github.com/oraios/serena) — `Servidor MCP` · ★ 33k · Licença: ver repo · Funciona com: Todos os clientes
 
 Busca e edição semântica de código via language servers: encontra símbolos e referências e edita no nível de símbolo em vez de texto.
 
@@ -612,7 +612,7 @@ extensions:
 
 ### Entity-level semantic code diff
 
-[Ataraxy-Labs/sem](https://github.com/Ataraxy-Labs/sem) — `Servidor MCP` · ★ 3.7k · Licença: Apache-2.0 · Funciona com: Todos os clientes
+[Ataraxy-Labs/sem](https://github.com/Ataraxy-Labs/sem) — `Servidor MCP` · ★ 3.8k · Licença: Apache-2.0 · Funciona com: Todos os clientes
 
 Inteligência de código no nível de entidade: diff semântico, análise de impacto, blame e contexto para agentes de IA.
 
@@ -1163,7 +1163,7 @@ extensions:
 
 ### GitHub code research platform
 
-[Octocode MCP - AI Context Platform](https://github.com/bgauryy/octocode-mcp) — `Servidor MCP` · ★ 987 · Licença: MIT · Funciona com: Todos os clientes
+[Octocode MCP - AI Context Platform](https://github.com/bgauryy/octocode-mcp) — `Servidor MCP` · ★ 989 · Licença: MIT · Funciona com: Todos os clientes
 
 Plataforma de pesquisa de código com IA para buscar, analisar e extrair informações de qualquer repositório do GitHub; exige GITHUB_TOKEN.
 
@@ -1567,7 +1567,7 @@ extensions:
 
 ### Local semantic code indexer
 
-[Octocode](https://github.com/muvon/octocode) — `Servidor MCP` · ★ 534 · Licença: Apache-2.0 · Funciona com: Todos os clientes
+[Octocode](https://github.com/muvon/octocode) — `Servidor MCP` · ★ 537 · Licença: Apache-2.0 · Funciona com: Todos os clientes
 
 Indexador de código com IA para um repositório local, com busca semântica e grafos de conhecimento.
 

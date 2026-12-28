@@ -10,17 +10,17 @@
 - [HeroUI React component skills](#heroui) — Official skills from the HeroUI (formerly NextUI) React component library covering migration, React Native usa…
 - [FastMCP](#fastmcp) — Pythonic framework for building MCP servers and clients with decorators, auth, proxying and testing utilities.
 - [Google product skills](#google-skills) — Marketplace of Agent Skills covering Google products and technologies, for grounding coding agents in Google-s…
-- [Generate API tests from traffic](#keploy-mcp) — End-to-end API testing: generates and runs tests from OpenAPI, curl, Postman, or real user traffic; needs an A…
 - [GSAP animation skills](#gsap-skills) — Official AI skills for GSAP (GreenSock Animation Platform) teaching coding agents correct animation patterns, …
+- [Generate API tests from traffic](#keploy-mcp) — End-to-end API testing: generates and runs tests from OpenAPI, curl, Postman, or real user traffic; needs an A…
 - [Compile code and inspect assembly](#compiler-explorer-mcp) — Compiles code with thousands of compilers, inspects the generated assembly, and shares godbolt.org links.
 - [Google Stitch design skills](#stitch-skills) — Official Agent Skills library for Google's Stitch MCP server, covering code-to-design, design generation, desi…
 - [Lightweight Charts skills](#lightweight-charts) — Official skills for TradingView's HTML5-canvas financial charting library, covering core chart usage and autho…
-- [Hugging Face ecosystem skills](#huggingface-skills) — Agent Skills that give coding agents access to the Hugging Face ecosystem: models, datasets and Hub workflows.
 - [MCP Inspector](#mcp-inspector) — Visual testing tool for MCP servers: connect over stdio or HTTP, list and call tools, resources and prompts. R…
+- [Hugging Face ecosystem skills](#huggingface-skills) — Agent Skills that give coding agents access to the Hugging Face ecosystem: models, datasets and Hub workflows.
 - [Gemini API & SDK skills](#gemini-skills) — Official skills for the Gemini API, SDK and model/agent interactions, maintained under the Google Gemini organ…
-- [Hot-reload plugins without restart](#dsh-dsh-routing-suite) — Runtime injector for DSH plugin packages: inject, hot-reload, unload, promote and self-heal routes, plus a set…
-- [SwiftUI agent skill](#swiftui-agent-skill) — Agent skill that teaches Claude Code, Codex and other AI tools SwiftUI best practices for building iOS/macOS i…
 - [Anti-Slop TypeScript lint rules](#anti-slop) — Single skill installing opinionated Oxlint rules that reject low-evidence, low-quality TypeScript and JavaScri…
+- [SwiftUI agent skill](#swiftui-agent-skill) — Agent skill that teaches Claude Code, Codex and other AI tools SwiftUI best practices for building iOS/macOS i…
+- [Hot-reload plugins without restart](#dsh-dsh-routing-suite) — Runtime injector for DSH plugin packages: inject, hot-reload, unload, promote and self-heal routes, plus a set…
 - [Xcode project and simulator control](#xcodebuildmcp) — Provides tools for Xcode project management, simulator management, and app utilities.
 - [.NET / C# agent skills](#dotnet-skills) — Official skills repository to assist AI coding agents with .NET and C# development conventions and tooling.
 - [Anthony Fu's JS ecosystem skills](#antfu-skills) — Curated skill collection from a well-known open-source maintainer covering Vite, Vue, Nuxt, Pinia, Vitest, Vue…
@@ -45,8 +45,8 @@
 - [Connect AI models to ROS robots](#ros-mcp-server) — Connects AI models to ROS robots for robotics development.
 - [Paper-to-code skill](#paper2code) — Focused agent skill that turns any arXiv paper into a working code implementation.
 - [Nx monorepo tooling](#nx-console-mcp) — Official server implementation for Nx, bringing monorepo tooling context to AI agents.
-- [Sandboxed LLM code execution](#llm-sandbox-mcp) — Securely runs LLM-generated code in isolated containers, across 7 languages and 3 container backends.
 - [Unreal Engine 5 automation](#unreal-mcp) — 23 tools for Unreal Engine 5 game development automation.
+- [Sandboxed LLM code execution](#llm-sandbox-mcp) — Securely runs LLM-generated code in isolated containers, across 7 languages and 3 container backends.
 - [Sentry MCP](#sentry-mcp) — Query Sentry issues, events, traces and releases from the agent; OAuth sign-in on the remote endpoint.
 - [Next.js development tools](#next-devtools-mcp) — Next.js development tools server with stdio transport.
 - [Public tunnels for localhost services](#rustunnel-mcp) — Gives agents public HTTPS/TCP/UDP URLs for any localhost service; open source and self-hostable.
@@ -58,8 +58,8 @@
 - [RStudio AI assistant connection](#clauder-mcp) — Connects RStudio to AI assistants for interactive R coding and data analysis.
 - [Website QA audits](#squirrelscan-mcp) — Website QA for coding agents: audits SEO, performance, security, and accessibility.
 - [Full Postman platform access](#postman-mcp-server) — Official server giving AI agents trusted access to the full Postman platform; needs a POSTMAN_API_KEY.
-- [All-in-one DSH distribution bundle](#dsh-oh-dsh) — Community distribution that bundles the TUI, desktop app and Web UI together as one package with layered insta…
 - [Expose GraphQL operations as tools](#apollo-mcp-server) — Official Apollo server that exposes GraphQL operations as tools for AI models.
+- [All-in-one DSH distribution bundle](#dsh-oh-dsh) — Community distribution that bundles the TUI, desktop app and Web UI together as one package with layered insta…
 - [LLM app tracing and evaluation](#opik-mcp) — Interacts with Opik prompts, traces, datasets, and metrics for LLM application debugging; needs an OPIK_API_KE…
 - [Diagnose and repair DSH installs](#dsh-dsh-win32) — Diagnoses and repairs DeepSeek Harness on native Windows around the official PowerShell and Workspace Write st…
 - [Add WSL workspace from web GUI](#dsh-dsh-wsl-workspace) — Adds a WSL workspace from the web GUI without needing to install DSH or related tools again inside WSL. Bash c…
@@ -455,7 +455,7 @@ Pythonic framework for building MCP servers and clients with decorators, auth, p
 
 ### Google product skills
 
-[google/skills](https://github.com/google/skills) — `Agent Skills` · ★ 26k · License: Apache-2.0 · Works with: All clients
+[google/skills](https://github.com/google/skills) — `Agent Skills` · ★ 28k · License: Apache-2.0 · Works with: All clients
 
 Marketplace of Agent Skills covering Google products and technologies, for grounding coding agents in Google-specific APIs and workflows.
 
@@ -537,6 +537,96 @@ npx skills add google/skills -a roo -g
 
 ```bash
 npx skills add google/skills -a universal
+```
+
+</details>
+
+<a id="gsap-skills"></a>
+
+### GSAP animation skills
+
+[greensock/gsap-skills](https://github.com/greensock/gsap-skills) — `Agent Skills` · ★ 21k · License: MIT · Works with: All clients
+
+Official AI skills for GSAP (GreenSock Animation Platform) teaching coding agents correct animation patterns, plugin usage and best practices.
+
+<details><summary>Install</summary>
+
+**Claude Code**
+
+```bash
+npx skills add greensock/gsap-skills -a claude-code -g
+```
+
+**Codex CLI**
+
+```bash
+npx skills add greensock/gsap-skills -a codex -g
+```
+
+**Gemini CLI**
+
+```bash
+npx skills add greensock/gsap-skills -a gemini-cli -g
+```
+
+**Cursor**
+
+```bash
+npx skills add greensock/gsap-skills -a cursor -g
+```
+
+**VS Code (Copilot)**
+
+```bash
+npx skills add greensock/gsap-skills -a github-copilot -g
+```
+
+**OpenCode**
+
+```bash
+npx skills add greensock/gsap-skills -a opencode -g
+```
+
+**Cline**
+
+```bash
+npx skills add greensock/gsap-skills -a cline -g
+```
+
+**Windsurf**
+
+```bash
+npx skills add greensock/gsap-skills -a windsurf -g
+```
+
+**Zed**
+
+```bash
+npx skills add greensock/gsap-skills -a zed -g
+```
+
+**Goose**
+
+```bash
+npx skills add greensock/gsap-skills -a goose -g
+```
+
+**Kiro**
+
+```bash
+npx skills add greensock/gsap-skills -a kiro-cli -g
+```
+
+**Roo Code**
+
+```bash
+npx skills add greensock/gsap-skills -a roo -g
+```
+
+**DeepSeek Harness**
+
+```bash
+npx skills add greensock/gsap-skills -a universal
 ```
 
 </details>
@@ -725,96 +815,6 @@ extensions:
         transport: streamable-http
         url: https://api.keploy.io/client/v1/mcp
         headers: {"Authorization":"Bearer <API_TOKEN>"}
-```
-
-</details>
-
-<a id="gsap-skills"></a>
-
-### GSAP animation skills
-
-[greensock/gsap-skills](https://github.com/greensock/gsap-skills) — `Agent Skills` · ★ 20k · License: MIT · Works with: All clients
-
-Official AI skills for GSAP (GreenSock Animation Platform) teaching coding agents correct animation patterns, plugin usage and best practices.
-
-<details><summary>Install</summary>
-
-**Claude Code**
-
-```bash
-npx skills add greensock/gsap-skills -a claude-code -g
-```
-
-**Codex CLI**
-
-```bash
-npx skills add greensock/gsap-skills -a codex -g
-```
-
-**Gemini CLI**
-
-```bash
-npx skills add greensock/gsap-skills -a gemini-cli -g
-```
-
-**Cursor**
-
-```bash
-npx skills add greensock/gsap-skills -a cursor -g
-```
-
-**VS Code (Copilot)**
-
-```bash
-npx skills add greensock/gsap-skills -a github-copilot -g
-```
-
-**OpenCode**
-
-```bash
-npx skills add greensock/gsap-skills -a opencode -g
-```
-
-**Cline**
-
-```bash
-npx skills add greensock/gsap-skills -a cline -g
-```
-
-**Windsurf**
-
-```bash
-npx skills add greensock/gsap-skills -a windsurf -g
-```
-
-**Zed**
-
-```bash
-npx skills add greensock/gsap-skills -a zed -g
-```
-
-**Goose**
-
-```bash
-npx skills add greensock/gsap-skills -a goose -g
-```
-
-**Kiro**
-
-```bash
-npx skills add greensock/gsap-skills -a kiro-cli -g
-```
-
-**Roo Code**
-
-```bash
-npx skills add greensock/gsap-skills -a roo -g
-```
-
-**DeepSeek Harness**
-
-```bash
-npx skills add greensock/gsap-skills -a universal
 ```
 
 </details>
@@ -1075,7 +1075,7 @@ npx skills add google-labs-code/stitch-skills -a universal
 
 ### Lightweight Charts skills
 
-[tradingview/lightweight-charts](https://github.com/tradingview/lightweight-charts) — `Agent Skills` · ★ 18k · License: Apache-2.0 · Works with: All clients
+[tradingview/lightweight-charts](https://github.com/tradingview/lightweight-charts) — `Agent Skills` · ★ 19k · License: Apache-2.0 · Works with: All clients
 
 Official skills for TradingView's HTML5-canvas financial charting library, covering core chart usage and authoring custom chart plugins.
 
@@ -1160,6 +1160,14 @@ npx skills add tradingview/lightweight-charts -a universal
 ```
 
 </details>
+
+<a id="mcp-inspector"></a>
+
+### MCP Inspector
+
+[MCP Inspector](https://github.com/modelcontextprotocol/inspector) — `Developer tool` · ★ 12k · License: see repo · Works with: —
+
+Visual testing tool for MCP servers: connect over stdio or HTTP, list and call tools, resources and prompts. Run with `npx @modelcontextprotocol/inspector`.
 
 <a id="huggingface-skills"></a>
 
@@ -1251,19 +1259,11 @@ npx skills add huggingface/skills -a universal
 
 </details>
 
-<a id="mcp-inspector"></a>
-
-### MCP Inspector
-
-[MCP Inspector](https://github.com/modelcontextprotocol/inspector) — `Developer tool` · ★ 12k · License: see repo · Works with: —
-
-Visual testing tool for MCP servers: connect over stdio or HTTP, list and call tools, resources and prompts. Run with `npx @modelcontextprotocol/inspector`.
-
 <a id="gemini-skills"></a>
 
 ### Gemini API & SDK skills
 
-[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) — `Agent Skills` · ★ 7.5k · License: Apache-2.0 · Works with: All clients
+[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) — `Agent Skills` · ★ 8.5k · License: Apache-2.0 · Works with: All clients
 
 Official skills for the Gemini API, SDK and model/agent interactions, maintained under the Google Gemini organization.
 
@@ -1349,24 +1349,92 @@ npx skills add google-gemini/gemini-skills -a universal
 
 </details>
 
-<a id="dsh-dsh-routing-suite"></a>
+<a id="anti-slop"></a>
 
-### Hot-reload plugins without restart
+### Anti-Slop TypeScript lint rules
 
-[yjh051108/dsh-routing-suite](https://github.com/yjh051108/dsh-routing-suite) — `Native plugin` · ★ 7.0k · License: MIT · Works with: DeepSeek Harness only
+[dmmulroy/anti-slop](https://github.com/dmmulroy/anti-slop) — `Agent Skills` · ★ 6.8k · License: MIT · Works with: All clients
 
-Runtime injector for DSH plugin packages: inject, hot-reload, unload, promote and self-heal routes, plus a settings-page plugin manager, a reasoning-mode router preset, and a six-tool graded task-state protocol.
-
-**Alternatives:**
-
-- [stuarthu/dsh-hot-reload](https://github.com/stuarthu/dsh-hot-reload) (★ 1) — Reloads an upgraded plugin inside the running process and rolls back automatically if the reload fails
+Single skill installing opinionated Oxlint rules that reject low-evidence, low-quality TypeScript and JavaScript patterns commonly produced by AI code generation.
 
 <details><summary>Install</summary>
+
+**Claude Code**
+
+```bash
+npx skills add dmmulroy/anti-slop -a claude-code -g
+```
+
+**Codex CLI**
+
+```bash
+npx skills add dmmulroy/anti-slop -a codex -g
+```
+
+**Gemini CLI**
+
+```bash
+npx skills add dmmulroy/anti-slop -a gemini-cli -g
+```
+
+**Cursor**
+
+```bash
+npx skills add dmmulroy/anti-slop -a cursor -g
+```
+
+**VS Code (Copilot)**
+
+```bash
+npx skills add dmmulroy/anti-slop -a github-copilot -g
+```
+
+**OpenCode**
+
+```bash
+npx skills add dmmulroy/anti-slop -a opencode -g
+```
+
+**Cline**
+
+```bash
+npx skills add dmmulroy/anti-slop -a cline -g
+```
+
+**Windsurf**
+
+```bash
+npx skills add dmmulroy/anti-slop -a windsurf -g
+```
+
+**Zed**
+
+```bash
+npx skills add dmmulroy/anti-slop -a zed -g
+```
+
+**Goose**
+
+```bash
+npx skills add dmmulroy/anti-slop -a goose -g
+```
+
+**Kiro**
+
+```bash
+npx skills add dmmulroy/anti-slop -a kiro-cli -g
+```
+
+**Roo Code**
+
+```bash
+npx skills add dmmulroy/anti-slop -a roo -g
+```
 
 **DeepSeek Harness**
 
 ```bash
-dsh plugin --profile web add github:yjh051108/dsh-routing-suite
+npx skills add dmmulroy/anti-slop -a universal
 ```
 
 </details>
@@ -1466,92 +1534,24 @@ npx skills add twostraws/SwiftUI-Agent-Skill -a universal
 
 </details>
 
-<a id="anti-slop"></a>
+<a id="dsh-dsh-routing-suite"></a>
 
-### Anti-Slop TypeScript lint rules
+### Hot-reload plugins without restart
 
-[dmmulroy/anti-slop](https://github.com/dmmulroy/anti-slop) — `Agent Skills` · ★ 6.8k · License: MIT · Works with: All clients
+[yjh051108/dsh-routing-suite](https://github.com/yjh051108/dsh-routing-suite) — `Native plugin` · ★ 6.7k · License: MIT · Works with: DeepSeek Harness only
 
-Single skill installing opinionated Oxlint rules that reject low-evidence, low-quality TypeScript and JavaScript patterns commonly produced by AI code generation.
+Runtime injector for DSH plugin packages: inject, hot-reload, unload, promote and self-heal routes, plus a settings-page plugin manager, a reasoning-mode router preset, and a six-tool graded task-state protocol.
+
+**Alternatives:**
+
+- [stuarthu/dsh-hot-reload](https://github.com/stuarthu/dsh-hot-reload) (★ 1) — Reloads an upgraded plugin inside the running process and rolls back automatically if the reload fails
 
 <details><summary>Install</summary>
-
-**Claude Code**
-
-```bash
-npx skills add dmmulroy/anti-slop -a claude-code -g
-```
-
-**Codex CLI**
-
-```bash
-npx skills add dmmulroy/anti-slop -a codex -g
-```
-
-**Gemini CLI**
-
-```bash
-npx skills add dmmulroy/anti-slop -a gemini-cli -g
-```
-
-**Cursor**
-
-```bash
-npx skills add dmmulroy/anti-slop -a cursor -g
-```
-
-**VS Code (Copilot)**
-
-```bash
-npx skills add dmmulroy/anti-slop -a github-copilot -g
-```
-
-**OpenCode**
-
-```bash
-npx skills add dmmulroy/anti-slop -a opencode -g
-```
-
-**Cline**
-
-```bash
-npx skills add dmmulroy/anti-slop -a cline -g
-```
-
-**Windsurf**
-
-```bash
-npx skills add dmmulroy/anti-slop -a windsurf -g
-```
-
-**Zed**
-
-```bash
-npx skills add dmmulroy/anti-slop -a zed -g
-```
-
-**Goose**
-
-```bash
-npx skills add dmmulroy/anti-slop -a goose -g
-```
-
-**Kiro**
-
-```bash
-npx skills add dmmulroy/anti-slop -a kiro-cli -g
-```
-
-**Roo Code**
-
-```bash
-npx skills add dmmulroy/anti-slop -a roo -g
-```
 
 **DeepSeek Harness**
 
 ```bash
-npx skills add dmmulroy/anti-slop -a universal
+dsh plugin --profile web add github:yjh051108/dsh-routing-suite
 ```
 
 </details>
@@ -1749,7 +1749,7 @@ extensions:
 
 ### .NET / C# agent skills
 
-[dotnet/skills](https://github.com/dotnet/skills) — `Agent Skills` · ★ 6.6k · License: MIT · Works with: All clients
+[dotnet/skills](https://github.com/dotnet/skills) — `Agent Skills` · ★ 6.7k · License: MIT · Works with: All clients
 
 Official skills repository to assist AI coding agents with .NET and C# development conventions and tooling.
 
@@ -1929,13 +1929,13 @@ npx skills add antfu/skills -a universal
 
 ### Universal motion design skill
 
-[LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) — `Agent Skills` · ★ 4.8k · License: MIT · Works with: All clients
+[LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) — `Agent Skills` · ★ 5.2k · License: MIT · Works with: All clients
 
 Official LottieFiles skill encoding universal motion design principles - timing, easing and choreography adapted from Disney animation principles - for UI animation work.
 
 **Alternatives:**
 
-- [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) (★ 7.1k) — Focused collection of ready-made page and component transitions for web apps.
+- [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) (★ 8.4k) — Focused collection of ready-made page and component transitions for web apps.
 
 <details><summary>Install</summary>
 
@@ -2203,7 +2203,7 @@ npx skills add NVIDIA/skills -a universal
 
 ### Expo agent skills
 
-[expo/skills](https://github.com/expo/skills) — `Agent Skills` · ★ 4.4k · License: MIT · Works with: All clients
+[expo/skills](https://github.com/expo/skills) — `Agent Skills` · ★ 4.5k · License: MIT · Works with: All clients
 
 Official collection of AI agent skills for working with Expo projects and Expo Application Services (EAS).
 
@@ -2311,15 +2311,15 @@ gemini extensions install https://github.com/samber/cc-skills-golang
 
 ### Awesome design style skills
 
-[bergside/awesome-design-skills](https://github.com/bergside/awesome-design-skills) — `Agent Skills` · ★ 4.1k · License: MIT · Works with: All clients
+[bergside/awesome-design-skills](https://github.com/bergside/awesome-design-skills) — `Agent Skills` · ★ 4.2k · License: MIT · Works with: All clients
 
 67 DESIGN.md/SKILL.md files, each encoding a distinct visual design style (brutalism, claymorphism, cyberpunk, corporate, and more), for agentic UI generation tools.
 
 **Alternatives:**
 
-- [MengTo/Skills](https://github.com/MengTo/Skills) (★ 12k) — Broader designer/builder skill set adding 3D asset and procedural-graphics skills.
-- [Nutlope/hallmark](https://github.com/Nutlope/hallmark) (★ 72k) — Single opinionated skill specifically aimed at rejecting generic 'AI slop' visual design.
-- [JimLiu/baoyu-design](https://github.com/JimLiu/baoyu-design) (★ 1.8k) — Runs a Claude-Design-like flow locally to produce polished mockups, decks and wireframes.
+- [MengTo/Skills](https://github.com/MengTo/Skills) (★ 14k) — Broader designer/builder skill set adding 3D asset and procedural-graphics skills.
+- [Nutlope/hallmark](https://github.com/Nutlope/hallmark) (★ 73k) — Single opinionated skill specifically aimed at rejecting generic 'AI slop' visual design.
+- [JimLiu/baoyu-design](https://github.com/JimLiu/baoyu-design) (★ 2.1k) — Runs a Claude-Design-like flow locally to produce polished mockups, decks and wireframes.
 
 <details><summary>Install</summary>
 
@@ -2407,7 +2407,7 @@ npx skills add bergside/awesome-design-skills -a universal
 
 ### Software design classics skills
 
-[ciembor/agent-rules-books](https://github.com/ciembor/agent-rules-books) — `Agent Skills` · ★ 3.5k · License: MIT · Works with: All clients
+[ciembor/agent-rules-books](https://github.com/ciembor/agent-rules-books) — `Agent Skills` · ★ 3.6k · License: MIT · Works with: All clients
 
 Skills distilling classic software engineering books into agent guidance: Clean Code, Clean Architecture, Refactoring, Domain-Driven Design and Designing Data-Intensive Applications.
 
@@ -2843,7 +2843,7 @@ extensions:
 
 ### Apify agent skills
 
-[apify/agent-skills](https://github.com/apify/agent-skills) — `Agent Skills` · ★ 2.5k · License: see repo · Works with: All clients
+[apify/agent-skills](https://github.com/apify/agent-skills) — `Agent Skills` · ★ 2.6k · License: see repo · Works with: All clients
 
 Official collection of Apify agent skills for building and running web scraping and automation actors.
 
@@ -3302,7 +3302,7 @@ extensions:
 
 ### React Native agent skills
 
-[callstackincubator/agent-skills](https://github.com/callstackincubator/agent-skills) — `Agent Skills` · ★ 1.7k · License: MIT · Works with: All clients
+[callstackincubator/agent-skills](https://github.com/callstackincubator/agent-skills) — `Agent Skills` · ★ 1.8k · License: MIT · Works with: All clients
 
 Collection of agent-optimized React Native skills for AI coding assistants, maintained by Callstack.
 
@@ -4416,197 +4416,11 @@ extensions:
 
 </details>
 
-<a id="llm-sandbox-mcp"></a>
-
-### Sandboxed LLM code execution
-
-[LLM Sandbox](https://github.com/vndee/llm-sandbox) — `MCP server` · ★ 1.2k · License: MIT · Works with: All clients
-
-Securely runs LLM-generated code in isolated containers, across 7 languages and 3 container backends.
-
-**Alternatives:**
-
-- [taybenlor/runno](https://github.com/taybenlor/runno) (★ 774) — Runs code in the browser-based Runno WebAssembly sandbox.
-- [formulahendry/mcp-server-code-runner](https://github.com/formulahendry/mcp-server-code-runner) (★ 240) — Runs code in various programming languages via the Code Runner extension.
-
-<details><summary>Install</summary>
-
-**Claude Code**
-
-```bash
-claude mcp add --transport stdio llm-sandbox -- uvx llm-sandbox
-```
-
-**Codex CLI**
-
-```bash
-codex mcp add llm-sandbox -- uvx llm-sandbox
-```
-
-**Gemini CLI**
-
-```bash
-gemini mcp add llm-sandbox uvx llm-sandbox
-```
-
-**Cursor** — File: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
-
-```json
-{
-  "mcpServers": {
-    "llm-sandbox": {
-      "command": "uvx",
-      "args": [
-        "llm-sandbox"
-      ]
-    }
-  }
-}
-```
-
-**VS Code (Copilot)** — File: `.vscode/mcp.json`
-
-```json
-{
-  "servers": {
-    "llm-sandbox": {
-      "type": "stdio",
-      "command": "uvx",
-      "args": [
-        "llm-sandbox"
-      ]
-    }
-  }
-}
-```
-
-**OpenCode** — File: `opencode.json`
-
-```json
-{
-  "$schema": "https://opencode.ai/config.json",
-  "mcp": {
-    "llm-sandbox": {
-      "type": "local",
-      "command": [
-        "uvx",
-        "llm-sandbox"
-      ],
-      "enabled": true
-    }
-  }
-}
-```
-
-**Cline** — File: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
-
-```json
-{
-  "mcpServers": {
-    "llm-sandbox": {
-      "command": "uvx",
-      "args": [
-        "llm-sandbox"
-      ]
-    }
-  }
-}
-```
-
-**Windsurf** — File: `~/.codeium/windsurf/mcp_config.json`
-
-```json
-{
-  "mcpServers": {
-    "llm-sandbox": {
-      "command": "uvx",
-      "args": [
-        "llm-sandbox"
-      ]
-    }
-  }
-}
-```
-
-**Zed** — File: `~/.config/zed/settings.json (or .zed/settings.json)`
-
-```json
-{
-  "context_servers": {
-    "llm-sandbox": {
-      "source": "custom",
-      "command": "uvx",
-      "args": [
-        "llm-sandbox"
-      ]
-    }
-  }
-}
-```
-
-**Goose** — File: `~/.config/goose/config.yaml`
-
-```yaml
-extensions:
-  llm-sandbox:
-    type: stdio
-    cmd: uvx
-    args: ["llm-sandbox"]
-    enabled: true
-```
-
-**Kiro** — File: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
-
-```json
-{
-  "mcpServers": {
-    "llm-sandbox": {
-      "command": "uvx",
-      "args": [
-        "llm-sandbox"
-      ]
-    }
-  }
-}
-```
-
-**Roo Code** — File: `.roo/mcp.json`
-
-```json
-{
-  "mcpServers": {
-    "llm-sandbox": {
-      "command": "uvx",
-      "args": [
-        "llm-sandbox"
-      ]
-    }
-  }
-}
-```
-
-**DeepSeek Harness** — File: `llm-sandbox.cordis.yml  →  dsh web --patch ./llm-sandbox.cordis.yml`
-
-```yaml
-- insert:
-    - id: mcp-llm-sandbox
-      name: '@deepseek-ai/dsh-mcp-client'
-      config:
-        serverName: llm-sandbox
-        transport: stdio
-        command: uvx
-        args: ["llm-sandbox"]
-        env: {}
-        cwd: !!js process.cwd()
-```
-
-</details>
-
 <a id="unreal-mcp"></a>
 
 ### Unreal Engine 5 automation
 
-[ChiR24/Unreal_mcp](https://github.com/ChiR24/Unreal_mcp) — `MCP server` · ★ 1.1k · License: MIT · Works with: All clients
+[ChiR24/Unreal_mcp](https://github.com/ChiR24/Unreal_mcp) — `MCP server` · ★ 1.2k · License: MIT · Works with: All clients
 
 23 tools for Unreal Engine 5 game development automation.
 
@@ -4791,6 +4605,192 @@ extensions:
 
 </details>
 
+<a id="llm-sandbox-mcp"></a>
+
+### Sandboxed LLM code execution
+
+[LLM Sandbox](https://github.com/vndee/llm-sandbox) — `MCP server` · ★ 1.2k · License: MIT · Works with: All clients
+
+Securely runs LLM-generated code in isolated containers, across 7 languages and 3 container backends.
+
+**Alternatives:**
+
+- [taybenlor/runno](https://github.com/taybenlor/runno) (★ 776) — Runs code in the browser-based Runno WebAssembly sandbox.
+- [formulahendry/mcp-server-code-runner](https://github.com/formulahendry/mcp-server-code-runner) (★ 240) — Runs code in various programming languages via the Code Runner extension.
+
+<details><summary>Install</summary>
+
+**Claude Code**
+
+```bash
+claude mcp add --transport stdio llm-sandbox -- uvx llm-sandbox
+```
+
+**Codex CLI**
+
+```bash
+codex mcp add llm-sandbox -- uvx llm-sandbox
+```
+
+**Gemini CLI**
+
+```bash
+gemini mcp add llm-sandbox uvx llm-sandbox
+```
+
+**Cursor** — File: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "llm-sandbox": {
+      "command": "uvx",
+      "args": [
+        "llm-sandbox"
+      ]
+    }
+  }
+}
+```
+
+**VS Code (Copilot)** — File: `.vscode/mcp.json`
+
+```json
+{
+  "servers": {
+    "llm-sandbox": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "llm-sandbox"
+      ]
+    }
+  }
+}
+```
+
+**OpenCode** — File: `opencode.json`
+
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "llm-sandbox": {
+      "type": "local",
+      "command": [
+        "uvx",
+        "llm-sandbox"
+      ],
+      "enabled": true
+    }
+  }
+}
+```
+
+**Cline** — File: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
+
+```json
+{
+  "mcpServers": {
+    "llm-sandbox": {
+      "command": "uvx",
+      "args": [
+        "llm-sandbox"
+      ]
+    }
+  }
+}
+```
+
+**Windsurf** — File: `~/.codeium/windsurf/mcp_config.json`
+
+```json
+{
+  "mcpServers": {
+    "llm-sandbox": {
+      "command": "uvx",
+      "args": [
+        "llm-sandbox"
+      ]
+    }
+  }
+}
+```
+
+**Zed** — File: `~/.config/zed/settings.json (or .zed/settings.json)`
+
+```json
+{
+  "context_servers": {
+    "llm-sandbox": {
+      "source": "custom",
+      "command": "uvx",
+      "args": [
+        "llm-sandbox"
+      ]
+    }
+  }
+}
+```
+
+**Goose** — File: `~/.config/goose/config.yaml`
+
+```yaml
+extensions:
+  llm-sandbox:
+    type: stdio
+    cmd: uvx
+    args: ["llm-sandbox"]
+    enabled: true
+```
+
+**Kiro** — File: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "llm-sandbox": {
+      "command": "uvx",
+      "args": [
+        "llm-sandbox"
+      ]
+    }
+  }
+}
+```
+
+**Roo Code** — File: `.roo/mcp.json`
+
+```json
+{
+  "mcpServers": {
+    "llm-sandbox": {
+      "command": "uvx",
+      "args": [
+        "llm-sandbox"
+      ]
+    }
+  }
+}
+```
+
+**DeepSeek Harness** — File: `llm-sandbox.cordis.yml  →  dsh web --patch ./llm-sandbox.cordis.yml`
+
+```yaml
+- insert:
+    - id: mcp-llm-sandbox
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: llm-sandbox
+        transport: stdio
+        command: uvx
+        args: ["llm-sandbox"]
+        env: {}
+        cwd: !!js process.cwd()
+```
+
+</details>
+
 <a id="sentry-mcp"></a>
 
 ### Sentry MCP
@@ -4957,7 +4957,7 @@ extensions:
 
 ### Next.js development tools
 
-[vercel/next-devtools-mcp](https://github.com/vercel/next-devtools-mcp) — `MCP server` · ★ 838 · License: see repo · Works with: All clients
+[vercel/next-devtools-mcp](https://github.com/vercel/next-devtools-mcp) — `MCP server` · ★ 841 · License: see repo · Works with: All clients
 
 Next.js development tools server with stdio transport.
 
@@ -5146,7 +5146,7 @@ extensions:
 
 ### Public tunnels for localhost services
 
-[rustunnel](https://github.com/joaoh82/rustunnel) — `MCP server` · ★ 709 · License: AGPL-3.0 · Works with: All clients
+[rustunnel](https://github.com/joaoh82/rustunnel) — `MCP server` · ★ 720 · License: AGPL-3.0 · Works with: All clients
 
 Gives agents public HTTPS/TCP/UDP URLs for any localhost service; open source and self-hostable.
 
@@ -5351,14 +5351,14 @@ extensions:
 
 ### Manage skills from a settings panel
 
-[MichengAI/dsh-skills-manager](https://github.com/MichengAI/dsh-skills-manager) — `Native plugin` · ★ 691 · License: Apache-2.0 · Works with: DeepSeek Harness only
+[MichengAI/dsh-skills-manager](https://github.com/MichengAI/dsh-skills-manager) — `Native plugin` · ★ 707 · License: Apache-2.0 · Works with: DeepSeek Harness only
 
 Manages local DeepSeek Harness skills from the Settings screen and shows Agent skills shared by the team as read-only entries.
 
 **Alternatives:**
 
-- [minivv/dsh-agent-skills](https://github.com/minivv/dsh-agent-skills) (★ 17) — Also browses and toggles skills sourced from Codex, OpenCode, Gemini and custom directories
-- [Fishquito7/dsh-skill-mcp-panel](https://github.com/Fishquito7/dsh-skill-mcp-panel) (★ 307) — Adds MCP server CRUD (stdio/HTTP) with connection tests, secret redaction and batch migration
+- [minivv/dsh-agent-skills](https://github.com/minivv/dsh-agent-skills) (★ 18) — Also browses and toggles skills sourced from Codex, OpenCode, Gemini and custom directories
+- [Fishquito7/dsh-skill-mcp-panel](https://github.com/Fishquito7/dsh-skill-mcp-panel) (★ 310) — Adds MCP server CRUD (stdio/HTTP) with connection tests, secret redaction and batch migration
 
 <details><summary>Install</summary>
 
@@ -5374,7 +5374,7 @@ dsh plugin --profile web add github:MichengAI/dsh-skills-manager
 
 ### Control TouchDesigner projects
 
-[8beeeaaat/touchdesigner-mcp](https://github.com/8beeeaaat/touchdesigner-mcp) — `MCP server` · ★ 659 · License: MIT · Works with: All clients
+[8beeeaaat/touchdesigner-mcp](https://github.com/8beeeaaat/touchdesigner-mcp) — `MCP server` · ★ 664 · License: MIT · Works with: All clients
 
 Controls and operates TouchDesigner projects through AI agents.
 
@@ -5563,7 +5563,7 @@ extensions:
 
 ### Godot 4.x engine control
 
-[Godot MCP](https://github.com/tugcantopaloglu/godot-mcp) — `MCP server` · ★ 569 · License: MIT · Works with: All clients
+[Godot MCP](https://github.com/tugcantopaloglu/godot-mcp) — `MCP server` · ★ 576 · License: MIT · Works with: All clients
 
 Full Godot 4.x engine control with 165 tools for AI-driven game development.
 
@@ -5571,7 +5571,7 @@ Full Godot 4.x engine control with 165 tools for AI-driven game development.
 
 - [tomyud1/godot-mcp/tree/main/mcp-server](https://github.com/tomyud1/godot-mcp/tree/main/mcp-server) — Controls the Godot editor from AI for Godot game engine integration.
 - [HaD0Yun/godot-mcp](https://github.com/HaD0Yun/godot-mcp) (★ 279) — 95+ Godot Engine tools with LSP, DAP, and screenshot support.
-- [Glade-tool/glade-mcp](https://github.com/Glade-tool/glade-mcp) (★ 203) — Controls both the Unity and Godot editors: scenes, scripts, physics, and materials.
+- [Glade-tool/glade-mcp](https://github.com/Glade-tool/glade-mcp) (★ 205) — Controls both the Unity and Godot editors: scenes, scripts, physics, and materials.
 
 <details><summary>Install</summary>
 
@@ -6136,7 +6136,7 @@ extensions:
 
 ### RStudio AI assistant connection
 
-[ClaudeR - RStudio MCP Server](https://github.com/IMNMV/ClaudeR) — `MCP server` · ★ 386 · License: see repo · Works with: All clients
+[ClaudeR - RStudio MCP Server](https://github.com/IMNMV/ClaudeR) — `MCP server` · ★ 390 · License: see repo · Works with: All clients
 
 Connects RStudio to AI assistants for interactive R coding and data analysis.
 
@@ -6317,7 +6317,7 @@ extensions:
 
 ### Website QA audits
 
-[squirrelscan](https://github.com/squirrelscan/squirrelscan) — `MCP server` · ★ 354 · License: MIT · Works with: All clients
+[squirrelscan](https://github.com/squirrelscan/squirrelscan) — `MCP server` · ★ 360 · License: MIT · Works with: All clients
 
 Website QA for coding agents: audits SEO, performance, security, and accessibility.
 
@@ -6483,7 +6483,7 @@ extensions:
 
 ### Full Postman platform access
 
-[Postman MCP Server](https://github.com/postmanlabs/postman-mcp-server) — `MCP server` · ★ 338 · License: Apache-2.0 · Works with: All clients
+[Postman MCP Server](https://github.com/postmanlabs/postman-mcp-server) — `MCP server` · ★ 339 · License: Apache-2.0 · Works with: All clients
 
 Official server giving AI agents trusted access to the full Postman platform; needs a POSTMAN_API_KEY.
 
@@ -6694,29 +6694,11 @@ extensions:
 
 </details>
 
-<a id="dsh-oh-dsh"></a>
-
-### All-in-one DSH distribution bundle
-
-[hust-open-atom-club/oh-dsh](https://github.com/hust-open-atom-club/oh-dsh) — `Native plugin` · ★ 324 · License: MIT · Works with: DeepSeek Harness only
-
-Community distribution that bundles the TUI, desktop app and Web UI together as one package with layered installation.
-
-<details><summary>Install</summary>
-
-**DeepSeek Harness**
-
-```bash
-dsh plugin --profile web add github:hust-open-atom-club/oh-dsh
-```
-
-</details>
-
 <a id="apollo-mcp-server"></a>
 
 ### Expose GraphQL operations as tools
 
-[Apollo MCP Server](https://github.com/apollographql/apollo-mcp-server) — `MCP server` · ★ 323 · License: MIT · Works with: All clients
+[Apollo MCP Server](https://github.com/apollographql/apollo-mcp-server) — `MCP server` · ★ 324 · License: MIT · Works with: All clients
 
 Official Apollo server that exposes GraphQL operations as tools for AI models.
 
@@ -6917,11 +6899,29 @@ extensions:
 
 </details>
 
+<a id="dsh-oh-dsh"></a>
+
+### All-in-one DSH distribution bundle
+
+[hust-open-atom-club/oh-dsh](https://github.com/hust-open-atom-club/oh-dsh) — `Native plugin` · ★ 319 · License: MIT · Works with: DeepSeek Harness only
+
+Community distribution that bundles the TUI, desktop app and Web UI together as one package with layered installation.
+
+<details><summary>Install</summary>
+
+**DeepSeek Harness**
+
+```bash
+dsh plugin --profile web add github:hust-open-atom-club/oh-dsh
+```
+
+</details>
+
 <a id="opik-mcp"></a>
 
 ### LLM app tracing and evaluation
 
-[Opik MCP Server](https://github.com/comet-ml/opik-mcp) — `MCP server` · ★ 226 · License: Apache-2.0 · Works with: All clients
+[Opik MCP Server](https://github.com/comet-ml/opik-mcp) — `MCP server` · ★ 227 · License: Apache-2.0 · Works with: All clients
 
 Interacts with Opik prompts, traces, datasets, and metrics for LLM application debugging; needs an OPIK_API_KEY.
 
@@ -7160,7 +7160,7 @@ dsh plugin --profile web add github:sjh9714/dsh-win32
 
 ### Add WSL workspace from web GUI
 
-[6Mikao9/dsh-wsl-workspace](https://github.com/6Mikao9/dsh-wsl-workspace) — `Native plugin` · ★ 129 · License: MIT · Works with: DeepSeek Harness only
+[6Mikao9/dsh-wsl-workspace](https://github.com/6Mikao9/dsh-wsl-workspace) — `Native plugin` · ★ 131 · License: MIT · Works with: DeepSeek Harness only
 
 Adds a WSL workspace from the web GUI without needing to install DSH or related tools again inside WSL. Bash commands and file read/write operations run inside the local WSL distribution on the host machine, while Windows files stay accessible.
 
@@ -7182,7 +7182,7 @@ dsh plugin --profile web add github:6Mikao9/dsh-wsl-workspace
 
 ### MCP client runtime status panel
 
-[PerryLink/dsh-mcp-panel](https://github.com/PerryLink/dsh-mcp-panel) — `Native plugin` · ★ 100 · License: Apache-2.0 · Works with: DeepSeek Harness only
+[PerryLink/dsh-mcp-panel](https://github.com/PerryLink/dsh-mcp-panel) — `Native plugin` · ★ 103 · License: Apache-2.0 · Works with: DeepSeek Harness only
 
 Read-only runtime panel for the official DSH MCP client: shows connection status, registered tools, errors and reconnect counts through the /mcp command and a Settings tab, with sanitized display and enable/disable patch suggestions.
 
@@ -7206,7 +7206,7 @@ Converts session, agent-loop, LLM and tool lifecycle events into OpenTelemetry G
 
 **Alternatives:**
 
-- [PerryLink/dsh-observe](https://github.com/PerryLink/dsh-observe) (★ 21) — Also exports sanitized, buffered traces and metrics directly to Langfuse
+- [PerryLink/dsh-observe](https://github.com/PerryLink/dsh-observe) (★ 22) — Also exports sanitized, buffered traces and metrics directly to Langfuse
 - [xxiaoxiong/dsh-prometheus](https://github.com/xxiaoxiong/dsh-prometheus) (★ 1) — Exposes Prometheus metrics with a Grafana dashboard on a loopback-only endpoint by default
 
 <details><summary>Install</summary>
@@ -7223,7 +7223,7 @@ dsh plugin --profile web add github:loongsuite/dsh-plugin
 
 ### Update DSH core and plugins safely
 
-[Airmetro/dsh-update-checker](https://github.com/Airmetro/dsh-update-checker) — `Native plugin` · ★ 25 · License: MIT · Works with: DeepSeek Harness only
+[Airmetro/dsh-update-checker](https://github.com/Airmetro/dsh-update-checker) — `Native plugin` · ★ 24 · License: MIT · Works with: DeepSeek Harness only
 
 Semver-aware update checks for DeepSeek Harness and every installed plugin from npm and GitHub, with a locale-aware banner, one-click updates that back up and integrity-check the main program with rollback on failure, and a watchdog-guarded restart.
 

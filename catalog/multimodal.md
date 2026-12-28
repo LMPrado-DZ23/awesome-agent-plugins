@@ -13,8 +13,8 @@
 - [Short-drama production skills](#drama-skills) — Open-source skill collection for AI short-drama and comic-drama creation: scripts, character assets, storyboar…
 - [Vision bridge for text-only models](#dsh-modlens) — Turns pasted images into structured JSON evidence — OCR, layout, and semantics — so text-only models can under…
 - [Meeting bot and transcripts](#vexa-mcp) — Meeting bot and transcripts for Google Meet, Teams, and Zoom, live or after the fact, with speakers labelled; …
-- [Local video understanding](#claude-real-video-mcp) — Lets an LLM watch a video locally and search everything it has ever watched.
 - [Drive Google Flow video generation](#gflow-cli-mcp) — Drives Google Flow from an agent for Veo video and Imagen image generation.
+- [Local video understanding](#claude-real-video-mcp) — Lets an LLM watch a video locally and search everything it has ever watched.
 - [Arcads ad-video generation skills](#arcads-claude-code) — Official Arcads API skill pack for AI-generated ad creatives: cloning ads, building thumbnails, image ads and …
 - [Natural voice conversations](#voicemode-mcp) — Natural voice conversations for AI assistants via speech-to-text and text-to-speech; needs an OPENAI_API_KEY.
 - [Adobe Photoshop automation](#photoshop-mcp) — 116 tools for controlling Adobe Photoshop, combining generative AI actions with recipes, plus a standalone web…
@@ -40,7 +40,7 @@
 
 ### HyperFrames
 
-[HyperFrames](https://github.com/heygen-com/hyperframes) — `Agent Skills` · ★ 111k · License: Apache-2.0 · Works with: All clients
+[HyperFrames](https://github.com/heygen-com/hyperframes) — `Agent Skills` · ★ 115k · License: Apache-2.0 · Works with: All clients
 
 Skills and CLI for writing videos as HTML compositions and rendering them to MP4/WebM, built for agents.
 
@@ -130,7 +130,7 @@ npx skills add heygen-com/hyperframes -a universal
 
 ### Cinematic video shot skill
 
-[Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) — `Curated list / registry` · ★ 28k · License: Apache-2.0 · Works with: —
+[Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) — `Curated list / registry` · ★ 29k · License: Apache-2.0 · Works with: —
 
 AI video skill for Claude Code and Codex that produces cinematic product videos with Remotion, backed by 152 shot-recipe cards and 209 motion previews.
 
@@ -138,7 +138,7 @@ AI video skill for Claude Code and Codex that produces cinematic product videos 
 
 ### Give Claude the ability to watch video
 
-[bradautomates/claude-video](https://github.com/bradautomates/claude-video) — `Agent Skills` · ★ 24k · License: MIT · Works with: All clients
+[bradautomates/claude-video](https://github.com/bradautomates/claude-video) — `Agent Skills` · ★ 25k · License: MIT · Works with: All clients
 
 Skill that lets Claude watch any video: it downloads it, extracts frames, transcribes the audio, and hands it all back for analysis.
 
@@ -318,7 +318,7 @@ npx skills add pipecat-ai/pipecat -a universal
 
 ### Remotion official video skills
 
-[remotion-dev/skills](https://github.com/remotion-dev/skills) — `Agent Skills` · ★ 9.9k · License: see repo · Works with: All clients
+[remotion-dev/skills](https://github.com/remotion-dev/skills) — `Agent Skills` · ★ 10k · License: see repo · Works with: All clients
 
 Official skill pack for Remotion (programmatic video with React), covering best practices, captions, interactivity, maps, rendering and Remotion Studio usage.
 
@@ -498,13 +498,13 @@ npx skills add wuyoscar/GPT-Image2-Skill -a universal
 
 ### Short-drama production skills
 
-[zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) — `Agent Skills` · ★ 6.1k · License: MIT · Works with: All clients
+[zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) — `Agent Skills` · ★ 6.4k · License: MIT · Works with: All clients
 
 Open-source skill collection for AI short-drama and comic-drama creation: scripts, character assets, storyboards, image/video prompts and review, for Claude Code and Codex.
 
 **Alternatives:**
 
-- [eternityspring/shuohao-skills](https://github.com/eternityspring/shuohao-skills) (★ 7.9k) — Smaller, similarly scoped skill set for character breakdown, outlining and shot lists.
+- [eternityspring/shuohao-skills](https://github.com/eternityspring/shuohao-skills) (★ 8.1k) — Smaller, similarly scoped skill set for character breakdown, outlining and shot lists.
 
 <details><summary>Install</summary>
 
@@ -599,7 +599,7 @@ Turns pasted images into structured JSON evidence — OCR, layout, and semantics
 **Alternatives:**
 
 - [ysr666/dsh-vision-router](https://github.com/ysr666/dsh-vision-router) (★ 1.3k) — Adds pixel-level tools: Q&A, grounding, cropping, pixel diff, colors, SVG tracing, and background cutout, via a free keyless chain.
-- [Anionex/dsh-vision-toolkit](https://github.com/Anionex/dsh-vision-toolkit) (★ 961) — Adds multi-image comparison, long-screenshot OCR, and screenshot-to-UI reproduction, via a free hosted service capped at 100 images/day.
+- [Anionex/dsh-vision-toolkit](https://github.com/Anionex/dsh-vision-toolkit) (★ 962) — Adds multi-image comparison, long-screenshot OCR, and screenshot-to-UI reproduction, via a free hosted service capped at 100 images/day.
 - [FuzzySoul/dsh-free-vision](https://github.com/FuzzySoul/dsh-free-vision) (★ 8) — Adds a settings GUI to choose between free-tier vision providers (Qwen3-VL-Flash, Doubao, DeepSeek-OCR).
 - [54xkeee/dsh-youreyes](https://github.com/54xkeee/dsh-youreyes) (★ 2) — Adds evidence memory that survives context compaction, a content-hash cache, and a bilingual client panel.
 
@@ -805,6 +805,187 @@ extensions:
 
 </details>
 
+<a id="gflow-cli-mcp"></a>
+
+### Drive Google Flow video generation
+
+[gflow-cli](https://github.com/ffroliva/gflow-cli) — `MCP server` · ★ 2.6k · License: MIT · Works with: All clients
+
+Drives Google Flow from an agent for Veo video and Imagen image generation.
+
+<details><summary>Install</summary>
+
+**Claude Code**
+
+```bash
+claude mcp add --transport stdio gflow-cli -- uvx gflow-cli
+```
+
+**Codex CLI**
+
+```bash
+codex mcp add gflow-cli -- uvx gflow-cli
+```
+
+**Gemini CLI**
+
+```bash
+gemini mcp add gflow-cli uvx gflow-cli
+```
+
+**Cursor** — File: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "gflow-cli": {
+      "command": "uvx",
+      "args": [
+        "gflow-cli"
+      ]
+    }
+  }
+}
+```
+
+**VS Code (Copilot)** — File: `.vscode/mcp.json`
+
+```json
+{
+  "servers": {
+    "gflow-cli": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "gflow-cli"
+      ]
+    }
+  }
+}
+```
+
+**OpenCode** — File: `opencode.json`
+
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "gflow-cli": {
+      "type": "local",
+      "command": [
+        "uvx",
+        "gflow-cli"
+      ],
+      "enabled": true
+    }
+  }
+}
+```
+
+**Cline** — File: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
+
+```json
+{
+  "mcpServers": {
+    "gflow-cli": {
+      "command": "uvx",
+      "args": [
+        "gflow-cli"
+      ]
+    }
+  }
+}
+```
+
+**Windsurf** — File: `~/.codeium/windsurf/mcp_config.json`
+
+```json
+{
+  "mcpServers": {
+    "gflow-cli": {
+      "command": "uvx",
+      "args": [
+        "gflow-cli"
+      ]
+    }
+  }
+}
+```
+
+**Zed** — File: `~/.config/zed/settings.json (or .zed/settings.json)`
+
+```json
+{
+  "context_servers": {
+    "gflow-cli": {
+      "source": "custom",
+      "command": "uvx",
+      "args": [
+        "gflow-cli"
+      ]
+    }
+  }
+}
+```
+
+**Goose** — File: `~/.config/goose/config.yaml`
+
+```yaml
+extensions:
+  gflow-cli:
+    type: stdio
+    cmd: uvx
+    args: ["gflow-cli"]
+    enabled: true
+```
+
+**Kiro** — File: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "gflow-cli": {
+      "command": "uvx",
+      "args": [
+        "gflow-cli"
+      ]
+    }
+  }
+}
+```
+
+**Roo Code** — File: `.roo/mcp.json`
+
+```json
+{
+  "mcpServers": {
+    "gflow-cli": {
+      "command": "uvx",
+      "args": [
+        "gflow-cli"
+      ]
+    }
+  }
+}
+```
+
+**DeepSeek Harness** — File: `gflow-cli.cordis.yml  →  dsh web --patch ./gflow-cli.cordis.yml`
+
+```yaml
+- insert:
+    - id: mcp-gflow-cli
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: gflow-cli
+        transport: stdio
+        command: uvx
+        args: ["gflow-cli"]
+        env: {}
+        cwd: !!js process.cwd()
+```
+
+</details>
+
 <a id="claude-real-video-mcp"></a>
 
 ### Local video understanding
@@ -985,187 +1166,6 @@ extensions:
         transport: stdio
         command: uvx
         args: ["claude-real-video"]
-        env: {}
-        cwd: !!js process.cwd()
-```
-
-</details>
-
-<a id="gflow-cli-mcp"></a>
-
-### Drive Google Flow video generation
-
-[gflow-cli](https://github.com/ffroliva/gflow-cli) — `MCP server` · ★ 2.4k · License: MIT · Works with: All clients
-
-Drives Google Flow from an agent for Veo video and Imagen image generation.
-
-<details><summary>Install</summary>
-
-**Claude Code**
-
-```bash
-claude mcp add --transport stdio gflow-cli -- uvx gflow-cli
-```
-
-**Codex CLI**
-
-```bash
-codex mcp add gflow-cli -- uvx gflow-cli
-```
-
-**Gemini CLI**
-
-```bash
-gemini mcp add gflow-cli uvx gflow-cli
-```
-
-**Cursor** — File: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
-
-```json
-{
-  "mcpServers": {
-    "gflow-cli": {
-      "command": "uvx",
-      "args": [
-        "gflow-cli"
-      ]
-    }
-  }
-}
-```
-
-**VS Code (Copilot)** — File: `.vscode/mcp.json`
-
-```json
-{
-  "servers": {
-    "gflow-cli": {
-      "type": "stdio",
-      "command": "uvx",
-      "args": [
-        "gflow-cli"
-      ]
-    }
-  }
-}
-```
-
-**OpenCode** — File: `opencode.json`
-
-```json
-{
-  "$schema": "https://opencode.ai/config.json",
-  "mcp": {
-    "gflow-cli": {
-      "type": "local",
-      "command": [
-        "uvx",
-        "gflow-cli"
-      ],
-      "enabled": true
-    }
-  }
-}
-```
-
-**Cline** — File: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
-
-```json
-{
-  "mcpServers": {
-    "gflow-cli": {
-      "command": "uvx",
-      "args": [
-        "gflow-cli"
-      ]
-    }
-  }
-}
-```
-
-**Windsurf** — File: `~/.codeium/windsurf/mcp_config.json`
-
-```json
-{
-  "mcpServers": {
-    "gflow-cli": {
-      "command": "uvx",
-      "args": [
-        "gflow-cli"
-      ]
-    }
-  }
-}
-```
-
-**Zed** — File: `~/.config/zed/settings.json (or .zed/settings.json)`
-
-```json
-{
-  "context_servers": {
-    "gflow-cli": {
-      "source": "custom",
-      "command": "uvx",
-      "args": [
-        "gflow-cli"
-      ]
-    }
-  }
-}
-```
-
-**Goose** — File: `~/.config/goose/config.yaml`
-
-```yaml
-extensions:
-  gflow-cli:
-    type: stdio
-    cmd: uvx
-    args: ["gflow-cli"]
-    enabled: true
-```
-
-**Kiro** — File: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
-
-```json
-{
-  "mcpServers": {
-    "gflow-cli": {
-      "command": "uvx",
-      "args": [
-        "gflow-cli"
-      ]
-    }
-  }
-}
-```
-
-**Roo Code** — File: `.roo/mcp.json`
-
-```json
-{
-  "mcpServers": {
-    "gflow-cli": {
-      "command": "uvx",
-      "args": [
-        "gflow-cli"
-      ]
-    }
-  }
-}
-```
-
-**DeepSeek Harness** — File: `gflow-cli.cordis.yml  →  dsh web --patch ./gflow-cli.cordis.yml`
-
-```yaml
-- insert:
-    - id: mcp-gflow-cli
-      name: '@deepseek-ai/dsh-mcp-client'
-      config:
-        serverName: gflow-cli
-        transport: stdio
-        command: uvx
-        args: ["gflow-cli"]
         env: {}
         cwd: !!js process.cwd()
 ```
@@ -1473,13 +1473,13 @@ extensions:
 
 ### Adobe Photoshop automation
 
-[alisaitteke/photoshop-mcp](https://github.com/alisaitteke/photoshop-mcp) — `MCP server` · ★ 1.2k · License: MIT · Works with: All clients
+[alisaitteke/photoshop-mcp](https://github.com/alisaitteke/photoshop-mcp) — `MCP server` · ★ 1.3k · License: MIT · Works with: All clients
 
 116 tools for controlling Adobe Photoshop, combining generative AI actions with recipes, plus a standalone web UI.
 
 **Alternatives:**
 
-- [MCP for Adobe Premiere Pro](https://github.com/leancoderkavy/premiere-pro-mcp) (★ 676) — Local-first server for supported Adobe Premiere Pro workflows, starting with a read-only connection check.
+- [MCP for Adobe Premiere Pro](https://github.com/leancoderkavy/premiere-pro-mcp) (★ 715) — Local-first server for supported Adobe Premiere Pro workflows, starting with a read-only connection check.
 
 <details><summary>Install</summary>
 
@@ -1855,13 +1855,13 @@ extensions:
 
 ### Gemini image generation and editing
 
-[zhongweili/nanobanana-mcp-server](https://github.com/zhongweili/nanobanana-mcp-server) — `MCP server` · ★ 421 · License: MIT · Works with: All clients
+[zhongweili/nanobanana-mcp-server](https://github.com/zhongweili/nanobanana-mcp-server) — `MCP server` · ★ 420 · License: MIT · Works with: All clients
 
 Provides image generation and editing capabilities via Gemini; needs a GEMINI_API_KEY.
 
 **Alternatives:**
 
-- [RLabs-Inc/gemini-mcp](https://github.com/RLabs-Inc/gemini-mcp) (★ 271) — Broader Gemini 3 toolkit with 30+ tools: images, video, research, TTS, and code execution; needs a GEMINI_API_KEY.
+- [RLabs-Inc/gemini-mcp](https://github.com/RLabs-Inc/gemini-mcp) (★ 284) — Broader Gemini 3 toolkit with 30+ tools: images, video, research, TTS, and code execution; needs a GEMINI_API_KEY.
 
 <details><summary>Install</summary>
 
@@ -2066,7 +2066,7 @@ extensions:
 
 ### AI image generation
 
-[dickpy/dsh-imagegen](https://github.com/dickpy/dsh-imagegen) — `Native plugin` · ★ 229 · License: Apache-2.0 · Works with: DeepSeek Harness only
+[dickpy/dsh-imagegen](https://github.com/dickpy/dsh-imagegen) — `Native plugin` · ★ 232 · License: Apache-2.0 · Works with: DeepSeek Harness only
 
 Adds text-to-image and image-to-image generation to the DSH Web GUI through a configurable OpenAI-compatible endpoint (gpt-image or dall-e-3), with a settings card and a sidebar generation studio.
 
@@ -2088,7 +2088,7 @@ dsh plugin --profile web add github:dickpy/dsh-imagegen
 
 ### Glif's media-generation agent
 
-[Glif](https://github.com/glifxyz/glif-mcp-server) — `MCP server` · ★ 226 · License: MIT · Works with: All clients
+[Glif](https://github.com/glifxyz/glif-mcp-server) — `MCP server` · ★ 227 · License: MIT · Works with: All clients
 
 Generates images, video, and audio with Glif's media-generation agent.
 
@@ -2250,7 +2250,7 @@ extensions:
 
 ### Drive ComfyUI image/video workflows
 
-[fandc520/dsh-comfyui](https://github.com/fandc520/dsh-comfyui) — `Native plugin` · ★ 210 · License: MIT · Works with: DeepSeek Harness only
+[fandc520/dsh-comfyui](https://github.com/fandc520/dsh-comfyui) — `Native plugin` · ★ 215 · License: MIT · Works with: DeepSeek Harness only
 
 Drives a local or remote ComfyUI server: tools to run workflows, inspect nodes, and edit graphs, with a template library, live queue, SDXL and Wan 2.1 templates, and a same-origin media proxy.
 
@@ -2268,7 +2268,7 @@ dsh plugin --profile web add github:fandc520/dsh-comfyui
 
 ### muapi generative media skills
 
-[SamurAIGPT/Generative-Media-Skills](https://github.com/SamurAIGPT/Generative-Media-Skills) — `Agent Skills` · ★ 85 · License: MIT · Works with: All clients
+[SamurAIGPT/Generative-Media-Skills](https://github.com/SamurAIGPT/Generative-Media-Skills) — `Agent Skills` · ★ 92 · License: MIT · Works with: All clients
 
 73 skills for high-quality multi-modal image, video and audio generation through the muapi API, covering ad creatives, social video, product ads and cinematic direction.
 
@@ -2383,8 +2383,8 @@ Announces final replies, approvals, and questions with the system's built-in nat
 **Alternatives:**
 
 - [PolinniZhong/dsh-omi-voice](https://github.com/PolinniZhong/dsh-omi-voice) (★ 73) — Adds tap-to-read-aloud with natural Doubao TTS voices (bring your own key), filtering out code, tables, and diagrams from what gets read.
-- [1624318455/dsh-plugin-tts](https://github.com/1624318455/dsh-plugin-tts) (★ 68) — Adds RVC custom voice models with one-click voice-pack installs from a registry, alongside free Edge TTS.
-- [ppy-web/dsh-plugin-xiaomi-mimo-tts](https://github.com/ppy-web/dsh-plugin-xiaomi-mimo-tts) (★ 89) — Adds Xiaomi MiMo text-to-speech with preset voices and custom voice design.
+- [1624318455/dsh-plugin-tts](https://github.com/1624318455/dsh-plugin-tts) (★ 70) — Adds RVC custom voice models with one-click voice-pack installs from a registry, alongside free Edge TTS.
+- [ppy-web/dsh-plugin-xiaomi-mimo-tts](https://github.com/ppy-web/dsh-plugin-xiaomi-mimo-tts) (★ 91) — Adds Xiaomi MiMo text-to-speech with preset voices and custom voice design.
 
 <details><summary>Install</summary>
 
@@ -2486,7 +2486,7 @@ A free voice closed loop for the Web UI: browser speech recognition for mic inpu
 
 - [Zhangbo-cn/dsh-voice-input-plugin](https://github.com/Zhangbo-cn/dsh-voice-input-plugin) (★ 7) — Adds hold-to-talk dictation and Edge TTS reply reading that streams while the model generates, with echo-pause during playback.
 - [qishuilalala/dsh-voice-mode#dsh-voice-mode](https://github.com/qishuilalala/dsh-voice-mode/tree/main/plugin/dsh-voice-mode) — Adds full-duplex, on-device streaming ASR with wake-word detection and true barge-in that interrupts playback when you start speaking.
-- [PensiveFei/dsh-voice-scribe](https://github.com/PensiveFei/dsh-voice-scribe) (★ 38) — Adds a hotkey (Alt or Alt+Space) to start and stop dictation, with optional LLM polish of the transcript.
+- [PensiveFei/dsh-voice-scribe](https://github.com/PensiveFei/dsh-voice-scribe) (★ 39) — Adds a hotkey (Alt or Alt+Space) to start and stop dictation, with optional LLM polish of the transcript.
 - [WizisCool/dsh-ears](https://github.com/WizisCool/dsh-ears) (★ 33) — Adds a choice of speech-recognition backends with a native settings page and optional polish through dsh's own LLM routes.
 
 <details><summary>Install</summary>

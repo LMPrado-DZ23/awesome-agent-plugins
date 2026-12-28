@@ -32,8 +32,8 @@
 - [Upstream compatibility monitoring](#dsh-upstream-radar) — Watches harness core and plugin releases, retests the exact published artifacts in disposable runners, publish…
 - [Privacy-preserving audit receipts](#dsh-dsh-verification-receipt) — Writes local JSONL summaries of per-turn tool counts and coarse verification signals, without storing prompts,…
 - [Third-party plugin vetting pipeline](#dsh-dsh-plugin-vet) — Trust pipeline for third-party plugins: a deterministic static scan with verdicts, an opt-in runtime guard wit…
-- [Runtime prompt-injection defense](#dsh-dsh-security-guard) — Static and runtime security guard: rule-based scans for malicious code, prompt injection, and token waste, run…
 - [Deterministic commit security review](#dsh-dsh-code-security) — Deterministic code security review with 40+ rules, secret entropy detection, staged-diff review, SARIF export,…
+- [Runtime prompt-injection defense](#dsh-dsh-security-guard) — Static and runtime security guard: rule-based scans for malicious code, prompt injection, and token waste, run…
 - [Passive risk-scored call blocking](#dsh-dsh-risk-guard) — Silently records every tool call with deterministic, cumulative risk scoring and retention-based cleanup, bloc…
 - [EVM bytecode analysis](#evmole-mcp) — Local structured analysis of deployed EVM runtime bytecode.
 - [Web3 smart contract security skills](#vibe-coding-cn) — Skill set for analyzing Ethereum and other smart contract vulnerabilities, auditing Foundry-based contracts, a…
@@ -42,7 +42,7 @@
 
 ### Reverse engineer from the CLI
 
-[REA](https://github.com/morluto/rea) — `MCP server` · ★ 506k · License: MIT · Works with: All clients
+[REA](https://github.com/morluto/rea) — `MCP server` · ★ 513k · License: MIT · Works with: All clients
 
 Reverse engineers arbitrary targets from the terminal or an agent, via one CLI and server.
 
@@ -231,7 +231,7 @@ extensions:
 
 ### Cloudflare security audit skill
 
-[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) — `Agent Skills` · ★ 89k · License: MIT · Works with: All clients
+[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) — `Agent Skills` · ★ 91k · License: MIT · Works with: All clients
 
 Official Cloudflare skill for running multi-phase code security audits that produce independently verified, machine-readable findings.
 
@@ -327,8 +327,8 @@ npx skills add cloudflare/security-audit-skill -a universal
 
 **Alternatives:**
 
-- [trailofbits/skills](https://github.com/trailofbits/skills) (★ 9.1k) — Trail of Bits' own Claude Code skills for security research, vulnerability detection and audit workflows.
-- [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) (★ 40k) — Bug-hunting and external red-team skill bundle with 82 skills and disclosed-report patterns across 24 vulnerability classes.
+- [trailofbits/skills](https://github.com/trailofbits/skills) (★ 9.2k) — Trail of Bits' own Claude Code skills for security research, vulnerability detection and audit workflows.
+- [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) (★ 41k) — Bug-hunting and external red-team skill bundle with 82 skills and disclosed-report patterns across 24 vulnerability classes.
 
 <details><summary>Install</summary>
 
@@ -416,7 +416,7 @@ npx skills add mukul975/Anthropic-Cybersecurity-Skills -a universal
 
 ### AI infrastructure red-teaming skills
 
-[Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) — `Agent Skills` · ★ 8.0k · License: Apache-2.0 · Works with: All clients
+[Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) — `Agent Skills` · ★ 8.1k · License: Apache-2.0 · Works with: All clients
 
 Full-stack AI red-teaming skill set detecting agentic supply-chain risk, authorization bypass, cascading failures, data leakage and prompt injection across agents, skills and MCP servers. For authorized security testing only.
 
@@ -692,7 +692,7 @@ Over a hundred offensive-security skills (web, network, Active Directory, mobile
 
 **Alternatives:**
 
-- [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) (★ 13k) — Curated red-team skill library organized by attack surface: AD, API, JWT, OAuth, CI/CD, cloud.
+- [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) (★ 14k) — Curated red-team skill library organized by attack surface: AD, API, JWT, OAuth, CI/CD, cloud.
 - [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) (★ 47k) — Adds AI-routed toolchain bootstrapping for reverse engineering and authorized pentesting.
 - [Netw0rkNoob/VulnClaw](https://github.com/Netw0rkNoob/VulnClaw) (★ 4.1k) — Adds an end-to-end recon-to-report pipeline driven by natural language.
 
@@ -962,7 +962,7 @@ npx skills add kenryu42/cc-safety-net -a universal
 
 ### OSINT recon agent
 
-[OpenOSINT](https://github.com/OpenOSINT/OpenOSINT) — `MCP server` · ★ 2.1k · License: MIT · Works with: All clients
+[OpenOSINT](https://github.com/OpenOSINT/OpenOSINT) — `MCP server` · ★ 2.2k · License: MIT · Works with: All clients
 
 AI-powered OSINT agent with 16 tools: email, breach, IP, WHOIS, DNS, Shodan, and GitHub lookups; needs several OSINT provider keys.
 
@@ -1211,7 +1211,7 @@ Open-source governance layer for AI agents with byte-identical run receipts, 40+
 
 **Alternatives:**
 
-- [Emilia Protocol](https://github.com/emiliaprotocol/emilia-protocol) (★ 516) — Exact-action approval for consequential agent actions, with signed receipts; needs an EP_API_KEY.
+- [Emilia Protocol](https://github.com/emiliaprotocol/emilia-protocol) (★ 517) — Exact-action approval for consequential agent actions, with signed receipts; needs an EP_API_KEY.
 - [HOL Guard](https://github.com/hashgraph-online/hol-guard) (★ 1.2k) — Local-first security evidence and approval workflows for an agent's actions.
 - [ucsandman/DashClaw/tree/main/mcp-server](https://github.com/ucsandman/DashClaw/tree/main/mcp-server) — Policy checks, approvals, records, and governed HTTP capabilities for unattended agents.
 
@@ -1597,7 +1597,7 @@ extensions:
 
 ### Dead code and secrets detection
 
-[duriantaco/skylos](https://github.com/duriantaco/skylos) — `MCP server` · ★ 967 · License: Apache-2.0 · Works with: All clients
+[duriantaco/skylos](https://github.com/duriantaco/skylos) — `MCP server` · ★ 976 · License: Apache-2.0 · Works with: All clients
 
 Dead code, security, secrets detection, and code quality for Python, TypeScript, and Go; needs a SKYLOS_API_KEY.
 
@@ -1804,13 +1804,13 @@ extensions:
 
 ### Authorized pentest and redteam toolkit
 
-[SeaOf0/dsh-redteam-model](https://github.com/SeaOf0/dsh-redteam-model) — `Native plugin` · ★ 958 · License: MIT · Works with: DeepSeek Harness only
+[SeaOf0/dsh-redteam-model](https://github.com/SeaOf0/dsh-redteam-model) — `Native plugin` · ★ 970 · License: MIT · Works with: DeepSeek Harness only
 
 Authorized-security toolkit with nine work modes (redteam coordination, pentest, code audit, binary analysis, attack-defense, AV evasion, incident response, cloud security, CTF) and fifteen runtime plugins, managed from one settings page.
 
 **Alternatives:**
 
-- [howmp/dsh-pentest](https://github.com/howmp/dsh-pentest) (★ 628) — Adds an exploration chain that tracks assets and findings through a dedicated web view.
+- [howmp/dsh-pentest](https://github.com/howmp/dsh-pentest) (★ 629) — Adds an exploration chain that tracks assets and findings through a dedicated web view.
 - [ADWMC/helm-d#helmd](https://github.com/ADWMC/helm-d/tree/main/packages/helmd) — Adds 33 reverse-engineering tools for APK, native binary, protocol and malware samples, plus an on-disk case workflow with evidence chains.
 
 <details><summary>Install</summary>
@@ -1827,7 +1827,7 @@ dsh plugin --profile web add github:SeaOf0/dsh-redteam-model
 
 ### Read-only relay and config security audit
 
-[toby-bridges/api-relay-audit](https://github.com/toby-bridges/api-relay-audit) — `Native plugin` · ★ 943 · License: AGPL-3.0 · Works with: DeepSeek Harness only
+[toby-bridges/api-relay-audit](https://github.com/toby-bridges/api-relay-audit) — `Native plugin` · ★ 946 · License: AGPL-3.0 · Works with: DeepSeek Harness only
 
 Runs local security audits of AI API relays and LLM proxies, producing Markdown reports on prompt injection, model substitution signals, tool-call rewriting, error leakage, stream integrity, and Web3 risks.
 
@@ -2146,7 +2146,7 @@ extensions:
 
 ### Network analysis with tshark
 
-[bx33661/Wireshark-MCP](https://github.com/bx33661/Wireshark-MCP) — `MCP server` · ★ 449 · License: MIT · Works with: All clients
+[bx33661/Wireshark-MCP](https://github.com/bx33661/Wireshark-MCP) — `MCP server` · ★ 454 · License: MIT · Works with: All clients
 
 Professional network analysis with tshark for security audits, deep-dives, and threat detection.
 
@@ -2327,7 +2327,7 @@ extensions:
 
 ### CrowdStrike Falcon security analysis
 
-[CrowdStrike Falcon MCP Server](https://github.com/CrowdStrike/falcon-mcp) — `MCP server` · ★ 294 · License: MIT · Works with: All clients
+[CrowdStrike Falcon MCP Server](https://github.com/CrowdStrike/falcon-mcp) — `MCP server` · ★ 296 · License: MIT · Works with: All clients
 
 Official CrowdStrike server connecting agents to Falcon for security analysis and automation; needs Falcon client credentials.
 
@@ -2552,13 +2552,13 @@ extensions:
 
 ### Second-model auto-approval review
 
-[PerryLink/dsh-auto-review](https://github.com/PerryLink/dsh-auto-review) — `Native plugin` · ★ 262 · License: Apache-2.0 · Works with: DeepSeek Harness only
+[PerryLink/dsh-auto-review](https://github.com/PerryLink/dsh-auto-review) — `Native plugin` · ★ 263 · License: Apache-2.0 · Works with: DeepSeek Harness only
 
 Adds a read-only reviewer subagent to the approval chain that returns structured allow/deny verdicts with reasons, and fails closed by default when the review is inconclusive.
 
 **Alternatives:**
 
-- [moon09300731/dsh-approval-gate](https://github.com/moon09300731/dsh-approval-gate) (★ 115) — Pre-classifies whether an action is reversible, auto-approves safe ones, escalates dangerous ones, with one-click revert via snapshots.
+- [moon09300731/dsh-approval-gate](https://github.com/moon09300731/dsh-approval-gate) (★ 117) — Pre-classifies whether an action is reversible, auto-approves safe ones, escalates dangerous ones, with one-click revert via snapshots.
 - [PAKIKNOWLEDGE/dsh-auto-classifier](https://github.com/PAKIKNOWLEDGE/dsh-auto-classifier) (★ 1) — Adds an LLM semantic judge plus git checkpointing so unattended sessions can be rolled back.
 - [NanmiCoder/dsh-auto-mode](https://github.com/NanmiCoder/dsh-auto-mode) (★ 160) — Denies critical paths outright and grants only one exact wider access per escalation request.
 - [Alnita-M/dsh-Almost_Full_Access](https://github.com/Alnita-M/dsh-Almost_Full_Access) (★ 1) — Combines deterministic rule checks with a subagent review before granting near-full access.
@@ -2577,7 +2577,7 @@ dsh plugin --profile web add github:PerryLink/dsh-auto-review
 
 ### DMARC report parsing
 
-[Parse-DMARC MCP Server](https://github.com/meysam81/parse-dmarc) — `MCP server` · ★ 242 · License: Apache-2.0 · Works with: All clients
+[Parse-DMARC MCP Server](https://github.com/meysam81/parse-dmarc) — `MCP server` · ★ 244 · License: Apache-2.0 · Works with: All clients
 
 Lightweight DMARC parser that auto-fetches email reports and visualizes compliance in one app.
 
@@ -2782,7 +2782,7 @@ extensions:
 
 ### Reverse engineering and forensics
 
-[Reversecore MCP](https://github.com/sjkim1127/Reversecore_MCP) — `MCP server` · ★ 230 · License: MIT · Works with: All clients
+[Reversecore MCP](https://github.com/sjkim1127/Reversecore_MCP) — `MCP server` · ★ 234 · License: MIT · Works with: All clients
 
 Security-first server for reverse engineering, malware analysis, forensics, and static analysis (SAST).
 
@@ -2963,7 +2963,7 @@ extensions:
 
 ### Threat hunting on Elasticsearch
 
-[thomasxm/CrowdSentinels-AI-MCP](https://github.com/thomasxm/CrowdSentinels-AI-MCP) — `MCP server` · ★ 206 · License: GPL-3.0 · Works with: All clients
+[thomasxm/CrowdSentinels-AI-MCP](https://github.com/thomasxm/CrowdSentinels-AI-MCP) — `MCP server` · ★ 208 · License: GPL-3.0 · Works with: All clients
 
 AI threat hunting and incident response for Elasticsearch/OpenSearch with endpoint and network forensics; needs Elasticsearch credentials.
 
@@ -3188,7 +3188,7 @@ extensions:
 
 ### Declarative permission rules engine
 
-[PerryLink/dsh-permission-rules](https://github.com/PerryLink/dsh-permission-rules) — `Native plugin` · ★ 139 · License: Apache-2.0 · Works with: DeepSeek Harness only
+[PerryLink/dsh-permission-rules](https://github.com/PerryLink/dsh-permission-rules) — `Native plugin` · ★ 141 · License: Apache-2.0 · Works with: DeepSeek Harness only
 
 Declarative, ordered allow/deny/ask rules matching tool names, arguments, workspace paths, and agent identity at the pre-execute stage, with full session-log audit, dry-run mode, and hot reload.
 
@@ -3211,7 +3211,7 @@ dsh plugin --profile web add github:PerryLink/dsh-permission-rules
 
 ### Multi-tenant server security platform
 
-[slywalker2006/dsh-passwords](https://github.com/slywalker2006/dsh-passwords) — `Native plugin` · ★ 98 · License: GPL-3.0 · Works with: DeepSeek Harness only
+[slywalker2006/dsh-passwords](https://github.com/slywalker2006/dsh-passwords) — `Native plugin` · ★ 101 · License: GPL-3.0 · Works with: DeepSeek Harness only
 
 Turns the harness into a server-grade multi-tenant platform: remote access with automatic HTTPS, per-subuser permissions with token and daily quotas, sandbox enforcement, encrypted authentication, and an audit log.
 
@@ -3236,7 +3236,7 @@ Secures the harness Web UI behind a login gate: MFA/TOTP, signed session cookies
 **Alternatives:**
 
 - [TecFancy/dsh-auth-gate](https://github.com/TecFancy/dsh-auth-gate) (★ 25) — Supports shared-token authentication, request rate limiting, and a CLI for user management.
-- [hxy91819/dsh-auth](https://github.com/hxy91819/dsh-auth) (★ 7) — Uses Caddy forward_auth with Argon2id password hashing, revocable sessions, and a bilingual UI.
+- [hxy91819/dsh-auth](https://github.com/hxy91819/dsh-auth) (★ 8) — Uses Caddy forward_auth with Argon2id password hashing, revocable sessions, and a bilingual UI.
 - [SummerSec/dsh-web-auth](https://github.com/SummerSec/dsh-web-auth) (★ 2) — Adds IP-based login throttling and an scrypt password-hashing CLI.
 - [GDWhisper/dsh-web-startup-auth](https://github.com/GDWhisper/dsh-web-startup-auth) (★ 82) — Lets the Web UI bind to 0.0.0.0 safely and includes a CLI to rotate the signing key and invalidate all sessions.
 
@@ -3315,33 +3315,11 @@ dsh plugin --profile web add github:wulun811/dsh-plugin-vet
 
 </details>
 
-<a id="dsh-dsh-security-guard"></a>
-
-### Runtime prompt-injection defense
-
-[bigclawd/dsh-security-guard](https://github.com/bigclawd/dsh-security-guard) — `Native plugin` · ★ 3 · License: MIT · Works with: DeepSeek Harness only
-
-Static and runtime security guard: rule-based scans for malicious code, prompt injection, and token waste, runtime interception of dangerous tool calls, a /scan command, a plugin_scan tool, a web panel, and an allowlist.
-
-**Alternatives:**
-
-- [PerryLink/dsh-defend](https://github.com/PerryLink/dsh-defend) (★ 35) — Detects prompt-injection, jailbreak and secret-leak patterns at three pipeline seams with allow/ask/block tiers and a destructive-delete guard.
-
-<details><summary>Install</summary>
-
-**DeepSeek Harness**
-
-```bash
-dsh plugin --profile web add github:bigclawd/dsh-security-guard
-```
-
-</details>
-
 <a id="dsh-dsh-code-security"></a>
 
 ### Deterministic commit security review
 
-[STARDUSTLC666/dsh-code-security](https://github.com/STARDUSTLC666/dsh-code-security) — `Native plugin` · ★ 2 · License: MIT · Works with: DeepSeek Harness only
+[STARDUSTLC666/dsh-code-security](https://github.com/STARDUSTLC666/dsh-code-security) — `Native plugin` · ★ 3 · License: MIT · Works with: DeepSeek Harness only
 
 Deterministic code security review with 40+ rules, secret entropy detection, staged-diff review, SARIF export, baseline acceptance, and a lightweight SBOM dependency inventory.
 
@@ -3355,6 +3333,28 @@ Deterministic code security review with 40+ rules, secret entropy detection, sta
 
 ```bash
 dsh plugin --profile web add github:STARDUSTLC666/dsh-code-security
+```
+
+</details>
+
+<a id="dsh-dsh-security-guard"></a>
+
+### Runtime prompt-injection defense
+
+[bigclawd/dsh-security-guard](https://github.com/bigclawd/dsh-security-guard) — `Native plugin` · ★ 3 · License: MIT · Works with: DeepSeek Harness only
+
+Static and runtime security guard: rule-based scans for malicious code, prompt injection, and token waste, runtime interception of dangerous tool calls, a /scan command, a plugin_scan tool, a web panel, and an allowlist.
+
+**Alternatives:**
+
+- [PerryLink/dsh-defend](https://github.com/PerryLink/dsh-defend) (★ 37) — Detects prompt-injection, jailbreak and secret-leak patterns at three pipeline seams with allow/ask/block tiers and a destructive-delete guard.
+
+<details><summary>Install</summary>
+
+**DeepSeek Harness**
+
+```bash
+dsh plugin --profile web add github:bigclawd/dsh-security-guard
 ```
 
 </details>

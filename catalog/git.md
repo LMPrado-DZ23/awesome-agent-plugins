@@ -25,7 +25,7 @@
 
 ### GitHub MCP Server
 
-[GitHub MCP Server](https://github.com/github/github-mcp-server) — `MCP server` · ★ 35k · License: MIT · Works with: All clients
+[GitHub MCP Server](https://github.com/github/github-mcp-server) — `MCP server` · ★ 36k · License: MIT · Works with: All clients
 
 GitHub's official server: repositories, issues, pull requests, Actions, code scanning and more. Remote endpoint shown; a Docker image (ghcr.io/github/github-mcp-server) runs it locally.
 
@@ -213,7 +213,7 @@ extensions:
 
 ### Alibaba open code review
 
-[alibaba/open-code-review](https://github.com/alibaba/open-code-review) — `Agent Skills` · ★ 60k · License: Apache-2.0 · Works with: All clients
+[alibaba/open-code-review](https://github.com/alibaba/open-code-review) — `Agent Skills` · ★ 62k · License: Apache-2.0 · Works with: All clients
 
 Hybrid code-review tool battle-tested at Alibaba's scale, combining deterministic pipelines with an LLM agent for precise, line-level comments and a built-in multi-language security ruleset.
 
@@ -531,7 +531,7 @@ extensions:
 
 ### Manage repos across Git hosts
 
-[gitkraken/gk-cli](https://github.com/gitkraken/gk-cli) — `MCP server` · ★ 473 · License: see repo · Works with: All clients
+[gitkraken/gk-cli](https://github.com/gitkraken/gk-cli) — `MCP server` · ★ 477 · License: see repo · Works with: All clients
 
 The GitKraken server for managing repos, pull requests, and issues across GitHub, GitLab, and Bitbucket.
 
@@ -720,7 +720,7 @@ extensions:
 
 ### Native git operations
 
-[cyanheads/git-mcp-server](https://github.com/cyanheads/git-mcp-server) — `MCP server` · ★ 247 · License: Apache-2.0 · Works with: All clients
+[cyanheads/git-mcp-server](https://github.com/cyanheads/git-mcp-server) — `MCP server` · ★ 249 · License: Apache-2.0 · Works with: All clients
 
 Comprehensive git server enabling native git tools including clone, commit, and worktree management.
 
@@ -931,7 +931,7 @@ dsh plugin --profile web add github:PerryLink/dsh-github
 
 ### Git worktree session targets
 
-[wloops/dsh-git-worktree](https://github.com/wloops/dsh-git-worktree) — `Native plugin` · ★ 24 · License: MIT · Works with: DeepSeek Harness only
+[wloops/dsh-git-worktree](https://github.com/wloops/dsh-git-worktree) — `Native plugin` · ★ 23 · License: MIT · Works with: DeepSeek Harness only
 
 Git-worktree Session Targets with isolated task sessions, ready-for-review status, reversible local preview, human-confirmed delivery, environment retention and recovery, and same-session iteration.
 
@@ -972,7 +972,7 @@ dsh plugin --profile web add github:DietCokewithSugar/dsh-user-experience
 
 ### Explore and audit GitHub via gh CLI
 
-[Fectivnfy112357/github-explore](https://github.com/Fectivnfy112357/github-explore) — `Native plugin` · ★ 12 · License: MIT · Works with: DeepSeek Harness only
+[Fectivnfy112357/github-explore](https://github.com/Fectivnfy112357/github-explore) — `Native plugin` · ★ 13 · License: MIT · Works with: DeepSeek Harness only
 
 GitHub search, discovery and audit scripts wrapped as a SKILL.md pack around the gh CLI: repo search, multi-axis exploration, trending, repo summaries, similar projects, code search, and issue/PR search and org audits.
 
@@ -1060,7 +1060,7 @@ GitHub Device Flow connection plus an in-conversation PR workflow: a status bar 
 
 **Alternatives:**
 
-- [Moon-shiyue/dsh-github-connect](https://github.com/Moon-shiyue/dsh-github-connect) (★ 19) — Connects via OAuth device flow or a personal access token and calls the GitHub API directly through a github_api tool
+- [Moon-shiyue/dsh-github-connect](https://github.com/Moon-shiyue/dsh-github-connect) (★ 21) — Connects via OAuth device flow or a personal access token and calls the GitHub API directly through a github_api tool
 - [Noob-stupid/dsh-github-login](https://github.com/Noob-stupid/dsh-github-login) (★ 8) — Adds an in-window device-flow login with no terminal needed, syncing the token into the gh CLI plus host status endpoints
 
 <details><summary>Install</summary>
@@ -1290,7 +1290,7 @@ Git branch selector and Git graph for the dsh web GUI: switch branches and explo
 
 **Alternatives:**
 
-- [Wongzexu/dsh-git-status](https://github.com/Wongzexu/dsh-git-status) (★ 5) — Adds a full status drawer with a commit DAG lane graph, uncommitted/stash rows, inline diffs, and fetch from all remotes
+- [Wongzexu/dsh-git-status](https://github.com/Wongzexu/dsh-git-status) (★ 4) — Adds a full status drawer with a commit DAG lane graph, uncommitted/stash rows, inline diffs, and fetch from all remotes
 
 <details><summary>Install</summary>
 

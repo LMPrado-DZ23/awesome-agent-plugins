@@ -19,8 +19,8 @@
 - [Academic research skill pipeline](#academic-research-skills) — Skills covering the full academic research pipeline for Claude Code: research, write, review, revise and final…
 - [Scientific Agent Skills library](#scientific-agent-skills) — Library of validated skills that turn an AI agent into a research assistant across bioinformatics, chemoinform…
 - [Anthropic financial services skills](#financial-services) — Official Anthropic skill pack for financial services workflows, bundling 120 skills, 16 agents and 50 commands…
-- [Awesome Cursor rules](#awesome-cursorrules) — Large curated collection of .cursorrules configuration files that customize Cursor's AI behavior for many lang…
 - [Mental model distillation skills](#nuwa-skill) — Skills that distill how specific well-known thinkers (Musk, Feynman, Munger, Naval, Paul Graham) reason, decid…
+- [Awesome Cursor rules](#awesome-cursorrules) — Large curated collection of .cursorrules configuration files that customize Cursor's AI behavior for many lang…
 - [Vercel Agent Skills](#vercel-agent-skills) — Vercel's collection of agent skills for web development, including React best practices and web design guideli…
 - [Open-source SEO skills](#open-seo) — Open-source alternative to Semrush and Ahrefs, packaged as agent skills for SEO analysis and optimization.
 - [Product management skill marketplace](#pm-skills) — Marketplace of 100+ agentic skills, commands and plugins for product managers, spanning discovery, strategy, e…
@@ -55,7 +55,7 @@
 
 ### Superpowers
 
-[Superpowers](https://github.com/obra/superpowers) — `Agent Skills` · ★ 341k · License: MIT · Works with: All clients
+[Superpowers](https://github.com/obra/superpowers) — `Agent Skills` · ★ 345k · License: MIT · Works with: All clients
 
 Skills library and development methodology: brainstorming, planning, TDD, systematic debugging, code review and subagent-driven execution.
 
@@ -145,7 +145,7 @@ npx skills add obra/superpowers -a universal
 
 ### Anthropic Skills
 
-[Anthropic Skills](https://github.com/anthropics/skills) — `Agent Skills` · ★ 210k · License: see repo · Works with: All clients
+[Anthropic Skills](https://github.com/anthropics/skills) — `Agent Skills` · ★ 213k · License: see repo · Works with: All clients
 
 Reference Agent Skills from Anthropic: PDF, DOCX, XLSX and PPTX handling, skill-creator, MCP builder, frontend design, web-app testing and more.
 
@@ -415,7 +415,7 @@ npx skills add LMPrado-DZ23/awesome-agent-plugins --skill super-autonomous-missi
 
 ### Matt Pocock's engineering skills
 
-[mattpocock/skills](https://github.com/mattpocock/skills) — `Agent Skills` · ★ 354k · License: MIT · Works with: All clients
+[mattpocock/skills](https://github.com/mattpocock/skills) — `Agent Skills` · ★ 359k · License: MIT · Works with: All clients
 
 Personal-but-public collection of 38 skills covering code review, TDD, domain modeling, debugging, architecture and ticket writing for coding agents.
 
@@ -505,13 +505,13 @@ npx skills add mattpocock/skills -a universal
 
 ### Karpathy-inspired coding discipline
 
-[multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) — `Agent Skills` · ★ 242k · License: see repo · Works with: All clients
+[multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) — `Agent Skills` · ★ 244k · License: see repo · Works with: All clients
 
 A single CLAUDE.md distilled from Andrej Karpathy's observations on common LLM coding pitfalls, to keep agents from over-engineering.
 
 **Alternatives:**
 
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) (★ 217k) — Same spirit taken further: 12 skills that make the agent think like 'the laziest senior dev in the room'.
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) (★ 221k) — Same spirit taken further: 12 skills that make the agent think like 'the laziest senior dev in the room'.
 
 <details><summary>Install</summary>
 
@@ -599,15 +599,15 @@ npx skills add multica-ai/andrej-karpathy-skills -a universal
 
 ### UI/UX design intelligence skill
 
-[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — `Agent Skills` · ★ 166k · License: MIT · Works with: All clients
+[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — `Agent Skills` · ★ 174k · License: MIT · Works with: All clients
 
 AI skill that provides design intelligence for building professional, cross-platform UI/UX, with a companion agent and slash commands.
 
 **Alternatives:**
 
-- [pbakaus/impeccable](https://github.com/pbakaus/impeccable) (★ 129k) — A design-language skill focused specifically on making the agent's visual taste better, not on broader UX process.
-- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) (★ 132k) — Narrower skill aimed at just one thing: stopping the agent from generating boring, generic-looking interfaces.
-- [jakubkrehel/skills](https://github.com/jakubkrehel/skills) (★ 14k) — Small collection of skills focused on helping an agent build good-looking interfaces.
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable) (★ 132k) — A design-language skill focused specifically on making the agent's visual taste better, not on broader UX process.
+- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) (★ 134k) — Narrower skill aimed at just one thing: stopping the agent from generating boring, generic-looking interfaces.
+- [jakubkrehel/skills](https://github.com/jakubkrehel/skills) (★ 15k) — Small collection of skills focused on helping an agent build good-looking interfaces.
 - [Owl-Listener/designer-skills](https://github.com/Owl-Listener/designer-skills) (★ 3.8k) — Broader designer skill set spanning research, design systems, interaction and delivery, not just UI polish.
 
 <details><summary>Install</summary>
@@ -696,13 +696,13 @@ npx skills add nextlevelbuilder/ui-ux-pro-max-skill -a universal
 
 ### Caveman token-saving skill
 
-[JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) — `Agent Skills` · ★ 128k · License: see repo · Works with: All clients
+[JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) — `Agent Skills` · ★ 129k · License: see repo · Works with: All clients
 
 Coding-agent skill and proxy that cuts roughly 65% of tokens by having the agent communicate in terse 'caveman speak'.
 
 **Alternatives:**
 
-- [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) (★ 67k) — Different approach to terse output: an ADHD-friendly style skill that stops the agent from burying the answer in preamble.
+- [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) (★ 68k) — Different approach to terse output: an ADHD-friendly style skill that stops the agent from burying the answer in preamble.
 - [tamaratran/fast-jev-compaction](https://github.com/tamaratran/fast-jev-compaction) (★ 8.1k) — Replaces the context-compaction summary itself: every tool call is scored, stale ones dropped, kept ones stay verbatim.
 
 <details><summary>Install</summary>
@@ -791,13 +791,13 @@ npx skills add JuliusBrussee/caveman -a universal
 
 ### Production-grade engineering skills
 
-[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) — `Agent Skills` · ★ 126k · License: MIT · Works with: All clients
+[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) — `Agent Skills` · ★ 127k · License: MIT · Works with: All clients
 
 Production-grade engineering skills for AI coding agents by Addy Osmani, covering day-to-day software craftsmanship.
 
 **Alternatives:**
 
-- [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) (★ 3.3k) — Companion pack from the same author narrowed to web performance: skills based on Lighthouse and Core Web Vitals.
+- [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) (★ 3.4k) — Companion pack from the same author narrowed to web performance: skills based on Lighthouse and Core Web Vitals.
 - [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) (★ 13k) — 67 specialized skills aimed at turning Claude Code into a full-stack pair programmer.
 
 <details><summary>Install</summary>
@@ -886,14 +886,14 @@ npx skills add addyosmani/agent-skills -a universal
 
 ### AI-writing humanizer skill
 
-[blader/humanizer](https://github.com/blader/humanizer) — `Plugin marketplace` · ★ 83k · License: MIT · Works with: Claude Code only
+[blader/humanizer](https://github.com/blader/humanizer) — `Plugin marketplace` · ★ 85k · License: MIT · Works with: Claude Code only
 
 Agent skill that removes common signs of AI-generated writing from text, making it read more naturally.
 
 **Alternatives:**
 
-- [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) (★ 6.8k) — Similar skill that audits and rewrites content to remove AI writing patterns.
-- [Nanako0129/sepia](https://github.com/Nanako0129/sepia) (★ 4.1k) — De-AI-writing skill aimed at fiction specifically, repairing narrative architecture based on published research.
+- [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) (★ 7.1k) — Similar skill that audits and rewrites content to remove AI writing patterns.
+- [Nanako0129/sepia](https://github.com/Nanako0129/sepia) (★ 4.2k) — De-AI-writing skill aimed at fiction specifically, repairing narrative architecture based on published research.
 - [epoko77-ai/im-not-ai](https://github.com/epoko77-ai/im-not-ai) (★ 7.2k) — Same idea for Korean text: detects and rewrites translationese and other tells specific to Korean AI writing.
 
 <details><summary>Install</summary>
@@ -1007,7 +1007,7 @@ npx skills add ComposioHQ/awesome-claude-skills -a universal
 
 ### Marketing skills for agents
 
-[coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) — `Agent Skills` · ★ 67k · License: MIT · Works with: All clients
+[coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) — `Agent Skills` · ★ 69k · License: MIT · Works with: All clients
 
 Marketing skills for Claude Code and AI agents covering CRO, copywriting, SEO, analytics and growth engineering.
 
@@ -1104,7 +1104,7 @@ npx skills add coreyhaines31/marketingskills -a universal
 
 ### Academic research skill pipeline
 
-[Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) — `Agent Skills` · ★ 61k · License: see repo · Works with: All clients
+[Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) — `Agent Skills` · ★ 62k · License: see repo · Works with: All clients
 
 Skills covering the full academic research pipeline for Claude Code: research, write, review, revise and finalize.
 
@@ -1200,7 +1200,7 @@ npx skills add Imbad0202/academic-research-skills -a universal
 
 ### Scientific Agent Skills library
 
-[K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) — `Agent Skills` · ★ 61k · License: MIT · Works with: All clients
+[K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) — `Agent Skills` · ★ 62k · License: MIT · Works with: All clients
 
 Library of validated skills that turn an AI agent into a research assistant across bioinformatics, chemoinformatics, astronomy and clinical research, used by a large scientist community.
 
@@ -1302,7 +1302,7 @@ Official Anthropic skill pack for financial services workflows, bundling 120 ski
 
 **Alternatives:**
 
-- [himself65/finance-skills](https://github.com/himself65/finance-skills) (★ 3.7k) — Smaller, community-made collection of skills focused on personal AI financial analysis rather than enterprise services.
+- [himself65/finance-skills](https://github.com/himself65/finance-skills) (★ 3.8k) — Smaller, community-made collection of skills focused on personal AI financial analysis rather than enterprise services.
 
 <details><summary>Install</summary>
 
@@ -1385,18 +1385,6 @@ npx skills add anthropics/financial-services -a universal
 ```
 
 </details>
-
-<a id="awesome-cursorrules"></a>
-
-### Awesome Cursor rules
-
-[PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) — `Curated list / registry` · ★ 41k · License: CC0-1.0 · Works with: —
-
-Large curated collection of .cursorrules configuration files that customize Cursor's AI behavior for many languages and frameworks.
-
-**Alternatives:**
-
-- [flyeric0212/cursor-rules](https://github.com/flyeric0212/cursor-rules) (★ 1.9k) — Similar curated collection of Cursor rule files, organized by the maintainer with Chinese-language notes.
 
 <a id="nuwa-skill"></a>
 
@@ -1493,6 +1481,18 @@ npx skills add alchaincyf/nuwa-skill -a universal
 
 </details>
 
+<a id="awesome-cursorrules"></a>
+
+### Awesome Cursor rules
+
+[PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) — `Curated list / registry` · ★ 41k · License: CC0-1.0 · Works with: —
+
+Large curated collection of .cursorrules configuration files that customize Cursor's AI behavior for many languages and frameworks.
+
+**Alternatives:**
+
+- [flyeric0212/cursor-rules](https://github.com/flyeric0212/cursor-rules) (★ 1.9k) — Similar curated collection of Cursor rule files, organized by the maintainer with Chinese-language notes.
+
 <a id="vercel-agent-skills"></a>
 
 ### Vercel Agent Skills
@@ -1587,14 +1587,14 @@ npx skills add vercel-labs/agent-skills -a universal
 
 ### Open-source SEO skills
 
-[every-app/open-seo](https://github.com/every-app/open-seo) — `Agent Skills` · ★ 31k · License: MIT · Works with: All clients
+[every-app/open-seo](https://github.com/every-app/open-seo) — `Agent Skills` · ★ 32k · License: MIT · Works with: All clients
 
 Open-source alternative to Semrush and Ahrefs, packaged as agent skills for SEO analysis and optimization.
 
 **Alternatives:**
 
-- [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) (★ 36k) — Much larger universal SEO pack: 25 sub-skills and 18 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO and local SEO.
-- [appeeky/aso-skills](https://github.com/appeeky/aso-skills) (★ 2.4k) — Same idea applied to app stores: keyword research, metadata optimization and competitor analysis for App Store Optimization.
+- [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) (★ 37k) — Much larger universal SEO pack: 25 sub-skills and 18 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO and local SEO.
+- [appeeky/aso-skills](https://github.com/appeeky/aso-skills) (★ 2.5k) — Same idea applied to app stores: keyword research, metadata optimization and competitor analysis for App Store Optimization.
 
 <details><summary>Install</summary>
 
@@ -1688,7 +1688,7 @@ Marketplace of 100+ agentic skills, commands and plugins for product managers, s
 
 **Alternatives:**
 
-- [deanpeters/Product-Manager-Skills](https://github.com/deanpeters/Product-Manager-Skills) (★ 8.4k) — Smaller product-management skill framework built on established PM methods.
+- [deanpeters/Product-Manager-Skills](https://github.com/deanpeters/Product-Manager-Skills) (★ 8.5k) — Smaller product-management skill framework built on established PM methods.
 
 <details><summary>Install</summary>
 
@@ -1783,7 +1783,7 @@ Collection of Agent Skills for context engineering and multi-agent architectures
 **Alternatives:**
 
 - [NeoLabHQ/context-engineering-kit](https://github.com/NeoLabHQ/context-engineering-kit) (★ 1.9k) — Hand-crafted skills aimed specifically at improving agent result quality, including a CodeRabbit-style open alternative.
-- [mksglu/context-mode](https://github.com/mksglu/context-mode) (★ 43k) — Context-window optimizer that sandboxes tool output (up to 98% reduction) and persists session memory across 17 platforms.
+- [mksglu/context-mode](https://github.com/mksglu/context-mode) (★ 45k) — Context-window optimizer that sandboxes tool output (up to 98% reduction) and persists session memory across 17 platforms.
 - [rohitg00/pro-workflow](https://github.com/rohitg00/pro-workflow) (★ 3.0k) — Self-correcting memory that compounds over 50+ sessions, paired with parallel worktrees and agent-team workflows.
 
 <details><summary>Install</summary>
@@ -1878,7 +1878,7 @@ Nearly 100 skills for equity investors and traders: technical charting, earnings
 
 **Alternatives:**
 
-- [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) (★ 41k) — Adds algorithmic backtesting, multi-asset data feeds and behavioral-finance skills.
+- [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) (★ 44k) — Adds algorithmic backtesting, multi-asset data feeds and behavioral-finance skills.
 - [xbtlin/ai-berkshire](https://github.com/xbtlin/ai-berkshire) (★ 18k) — Value-investing research framework modeled on Buffett, Munger and other value investors.
 - [questflowai/investorskills](https://github.com/questflowai/investorskills) (★ 1.9k) — Persona-based skills distilling how specific well-known investors think and decide.
 - [RKiding/Awesome-finance-skills](https://github.com/RKiding/Awesome-finance-skills) (★ 3.2k) — Smaller free finance skill set focused on news, sentiment and signal tracking.
@@ -1969,7 +1969,7 @@ npx skills add tradermonty/claude-trading-skills -a universal
 
 ### Human-sounding Chinese writing skill
 
-[KKKKhazix/human-writing](https://github.com/KKKKhazix/human-writing) — `Agent Skills` · ★ 5.0k · License: MIT · Works with: All clients
+[KKKKhazix/human-writing](https://github.com/KKKKhazix/human-writing) — `Agent Skills` · ★ 5.1k · License: MIT · Works with: All clients
 
 Popular general-purpose writing and rewriting skill that makes AI-generated Chinese text read like a specific person speaking, rather than generic AI prose.
 
@@ -2631,7 +2631,7 @@ Design skill for UI and marketing graphics on the Superdesign canvas: reads the 
 
 **Alternatives:**
 
-- [xulelenlp/dsh-web-artifact-designer](https://github.com/xulelenlp/dsh-web-artifact-designer) (★ 10) — Produces self-contained HTML/SVG artifacts (posters, infographics, landing pages) with an anti-AI-look checklist, no canvas tool needed
+- [xulelenlp/dsh-web-artifact-designer](https://github.com/xulelenlp/dsh-web-artifact-designer) (★ 9) — Produces self-contained HTML/SVG artifacts (posters, infographics, landing pages) with an anti-AI-look checklist, no canvas tool needed
 - [zhaiyateng/dsh-design-skills](https://github.com/zhaiyateng/dsh-design-skills) (★ 30) — Provides 10 named aesthetic style packs (dark SaaS, brutalism, glassmorphism) with tokens and acceptance checklists
 
 <details><summary>Install</summary>
@@ -2648,7 +2648,7 @@ dsh plugin --profile web add github:superdesigndev/superdesign-skill
 
 ### Reverse engineering & pentest skills
 
-[dhicoc/dsh-reverse-skill](https://github.com/dhicoc/dsh-reverse-skill) — `Native plugin` · ★ 641 · License: MIT · Works with: DeepSeek Harness only
+[dhicoc/dsh-reverse-skill](https://github.com/dhicoc/dsh-reverse-skill) — `Native plugin` · ★ 669 · License: MIT · Works with: DeepSeek Harness only
 
 Complete reverse-engineering pack of 85 SKILL.md files for DeepSeek Harness Cordis: reverse engineering, authorized penetration testing and a security-research skill router.
 
@@ -2666,7 +2666,7 @@ dsh plugin --profile web add github:dhicoc/dsh-reverse-skill
 
 ### HarmonyOS NEXT development skills
 
-[linhay/harmony-next.skills](https://github.com/linhay/harmony-next.skills) — `Native plugin` · ★ 382 · License: see repo · Works with: DeepSeek Harness only
+[linhay/harmony-next.skills](https://github.com/linhay/harmony-next.skills) — `Native plugin` · ★ 384 · License: see repo · Works with: DeepSeek Harness only
 
 HarmonyOS NEXT skill bundle for DeepSeek Harness with offline API references and guidance for DevEco, HDC and emulator automation.
 
@@ -2684,7 +2684,7 @@ dsh plugin --profile web add github:linhay/harmony-next.skills
 
 ### Summonable domain-expert subagents
 
-[MichengAI/dsh-agency-agents](https://github.com/MichengAI/dsh-agency-agents) — `Native plugin` · ★ 318 · License: Apache-2.0 · Works with: DeepSeek Harness only
+[MichengAI/dsh-agency-agents](https://github.com/MichengAI/dsh-agency-agents) — `Native plugin` · ★ 328 · License: Apache-2.0 · Works with: DeepSeek Harness only
 
 Adds a roster of domain-expert subagents that can be summoned on demand while the parent session keeps the task and produces the final answer.
 
@@ -2702,7 +2702,7 @@ dsh plugin --profile web add github:MichengAI/dsh-agency-agents
 
 ### 88 research and business skills
 
-[sandbaseai/sandbase-skills](https://github.com/sandbaseai/sandbase-skills) — `Native plugin` · ★ 214 · License: Apache-2.0 · Works with: DeepSeek Harness only
+[sandbaseai/sandbase-skills](https://github.com/sandbaseai/sandbase-skills) — `Native plugin` · ★ 215 · License: Apache-2.0 · Works with: DeepSeek Harness only
 
 Mounts 88 packaged research, social-intelligence, marketing and business Agent Skills into DSH through the filesystem Skill provider.
 
@@ -2720,7 +2720,7 @@ dsh plugin --profile web add github:sandbaseai/sandbase-skills
 
 ### Chinese official document toolkit
 
-[linhut/gongwen-skill](https://github.com/linhut/gongwen-skill) — `Native plugin` · ★ 139 · License: MIT · Works with: DeepSeek Harness only
+[linhut/gongwen-skill](https://github.com/linhut/gongwen-skill) — `Native plugin` · ★ 144 · License: MIT · Works with: DeepSeek Harness only
 
 Chinese government document processing toolkit: GB/T 9704 format checking and auto-fix, revision markup (red annotation and strikethrough), template generation, Markdown-to-docx conversion, and header/footer/page-number injection for 24 official document types.
 
@@ -2738,7 +2738,7 @@ dsh plugin --profile web add github:linhut/gongwen-skill
 
 ### On-demand DSH plugin-dev knowledge
 
-[PerryLink/dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide) — `Native plugin` · ★ 75 · License: Apache-2.0 · Works with: DeepSeek Harness only
+[PerryLink/dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide) — `Native plugin` · ★ 78 · License: Apache-2.0 · Works with: DeepSeek Harness only
 
 The DSH plugin-development knowledge base packaged as an on-demand agent skill: official constraints, task workflows, API reference and community gotchas, so an agent can look things up while building a plugin.
 
@@ -2756,7 +2756,7 @@ dsh plugin --profile web add github:PerryLink/dsh-plugin-guide
 
 ### Programmatic video with React
 
-[STARDUSTLC666/dsh-remotion](https://github.com/STARDUSTLC666/dsh-remotion) — `Native plugin` · ★ 52 · License: MIT · Works with: DeepSeek Harness only
+[STARDUSTLC666/dsh-remotion](https://github.com/STARDUSTLC666/dsh-remotion) — `Native plugin` · ★ 54 · License: MIT · Works with: DeepSeek Harness only
 
 Official Remotion skill ported to DSH: programmatic video with React covering animation, audio, captions, 3D and charts across 38 rule files, plus a bundled-resource health check.
 
@@ -2774,7 +2774,7 @@ dsh plugin --profile web add github:STARDUSTLC666/dsh-remotion
 
 ### Browse and manage skills in-GUI
 
-[cheshireez/dsh-skill-hub](https://github.com/cheshireez/dsh-skill-hub) — `Native plugin` · ★ 50 · License: MIT · Works with: DeepSeek Harness only
+[cheshireez/dsh-skill-hub](https://github.com/cheshireez/dsh-skill-hub) — `Native plugin` · ★ 52 · License: MIT · Works with: DeepSeek Harness only
 
 In-GUI skill hub for DeepSeek Harness: browse, search, toggle, inspect, diagnose and scaffold local skills from the official ctx.skills registry, plus a skill market with tracked source sync and one-click update-all.
 
@@ -2796,7 +2796,7 @@ dsh plugin --profile web add github:cheshireez/dsh-skill-hub
 
 ### HyperFrames HTML video skills
 
-[STARDUSTLC666/dsh-hyperframes](https://github.com/STARDUSTLC666/dsh-hyperframes) — `Native plugin` · ★ 46 · License: MIT · Works with: DeepSeek Harness only
+[STARDUSTLC666/dsh-hyperframes](https://github.com/STARDUSTLC666/dsh-hyperframes) — `Native plugin` · ★ 47 · License: MIT · Works with: DeepSeek Harness only
 
 Twenty HyperFrames-by-HeyGen skills synced from upstream: HTML video authoring, animation, keyframes, audio/music-to-video, a CLI, a registry, slideshows, talking-head recuts and website/product/PR-to-video, plus a health check.
 
@@ -2822,7 +2822,7 @@ Matt Pocock's full promoted skill set ported to DSH: 25 SKILL.md files covering 
 
 - [gongyijie85/mattpocock-skills-dsh-zh](https://github.com/gongyijie85/mattpocock-skills-dsh-zh) (★ 8) — Fully translated to Chinese, keeping technical terms in English with glosses
 - [jeremy9682/dsh-skill-pack](https://github.com/jeremy9682/dsh-skill-pack) (★ 5) — Packs a different subset of 11 workflow skills, including handoff, triage, to-spec, to-tickets and overnight-execution
-- [FeatherHunter/dsh-mattpocock-skills-deck](https://github.com/FeatherHunter/dsh-mattpocock-skills-deck) (★ 483) — Displays the same 25-skill set in a right-side details panel with zero manual setup
+- [FeatherHunter/dsh-mattpocock-skills-deck](https://github.com/FeatherHunter/dsh-mattpocock-skills-deck) (★ 490) — Displays the same 25-skill set in a right-side details panel with zero manual setup
 
 <details><summary>Install</summary>
 
@@ -2844,7 +2844,7 @@ Ponytail lazy-senior-dev mode for DeepSeek Harness: six skills adapted from Diet
 
 **Alternatives:**
 
-- [Wenaixi/dsh-ponytail](https://github.com/Wenaixi/dsh-ponytail) (★ 71) — Adds a 7-rung YAGNI-to-minimal-code ladder and guarantees no empty tools among its six skills
+- [Wenaixi/dsh-ponytail](https://github.com/Wenaixi/dsh-ponytail) (★ 76) — Adds a 7-rung YAGNI-to-minimal-code ladder and guarantees no empty tools among its six skills
 
 <details><summary>Install</summary>
 

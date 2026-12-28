@@ -27,8 +27,8 @@ A server for computer-use style automation on Windows OS.
 **Alternatives:**
 
 - [Ui.Vision MCP](https://github.com/A9T9/RPA/tree/main/mcp) — Browser and desktop RPA automation with OCR, image recognition, and real mouse and keyboard input.
-- [Computer Use](https://github.com/domdomegg/computer-use-mcp) (★ 418) — Generic, cross-platform computer control via screenshots, mouse, and keyboard.
-- [jfarcand/mirroir-mcp](https://github.com/jfarcand/mirroir-mcp) (★ 599) — Controls a real iPhone through macOS iPhone Mirroring: screenshot, tap, swipe, and type.
+- [Computer Use](https://github.com/domdomegg/computer-use-mcp) (★ 420) — Generic, cross-platform computer control via screenshots, mouse, and keyboard.
+- [jfarcand/mirroir-mcp](https://github.com/jfarcand/mirroir-mcp) (★ 616) — Controls a real iPhone through macOS iPhone Mirroring: screenshot, tap, swipe, and type.
 
 <details><summary>Install</summary>
 
@@ -207,14 +207,14 @@ extensions:
 
 ### Control real Android and iOS devices
 
-[droidrun/mobilerun](https://github.com/droidrun/mobilerun) — `MCP server` · ★ 10k · License: MIT · Works with: All clients
+[droidrun/mobilerun](https://github.com/droidrun/mobilerun) — `MCP server` · ★ 11k · License: MIT · Works with: All clients
 
 Controls real Android and iOS devices with LLM agents: tap, swipe, type, and automate flows; needs an Authorization token.
 
 **Alternatives:**
 
-- [mobile-next/mobile-mcp](https://github.com/mobile-next/mobile-mcp) (★ 11k) — Server for iOS and Android mobile development, automation, and testing.
-- [agent-device](https://github.com/callstack/agent-device) (★ 5.8k) — Verifies, controls, and debugs real iOS, Android, TV, and desktop apps.
+- [mobile-next/mobile-mcp](https://github.com/mobile-next/mobile-mcp) (★ 12k) — Server for iOS and Android mobile development, automation, and testing.
+- [agent-device](https://github.com/callstack/agent-device) (★ 5.9k) — Verifies, controls, and debugs real iOS, Android, TV, and desktop apps.
 - [Argent](https://github.com/software-mansion/argent) (★ 3.4k) — Drives iOS simulators, Android emulators, TVs, and Electron/web apps from a coding agent.
 
 <details><summary>Install</summary>
@@ -401,7 +401,7 @@ extensions:
 
 ### Remote/mobile access to DSH
 
-[saya-ch/dsh-mobile](https://github.com/saya-ch/dsh-mobile) — `Native plugin` · ★ 1.1k · License: Apache-2.0 · Works with: DeepSeek Harness only
+[saya-ch/dsh-mobile](https://github.com/saya-ch/dsh-mobile) — `Native plugin` · ★ 1.2k · License: Apache-2.0 · Works with: DeepSeek Harness only
 
 Access and control a DeepSeek Harness session from an Android app or mobile browser, over LAN or a secure remote connection, with persistent device pairing and a customizable mobile interface.
 
@@ -410,7 +410,7 @@ Access and control a DeepSeek Harness session from an Android app or mobile brow
 - [Blank-not-black/dsh-Remote#plugin](https://github.com/Blank-not-black/dsh-Remote/tree/main/packages/plugin) — Adds a native sidebar/admin drawer, a self-healing token gateway, resumable /fs transfer up to 2GB, and latency-based server auto-switching.
 - [Z-6354/dsh-mobile-hanui](https://github.com/Z-6354/dsh-mobile-hanui) (★ 18) — Adds an installable PWA with offline support, push notifications, and touch gestures like pull-to-refresh and edge-swipe back.
 - [zhu1090093659/dsh-web#packages/dsh-remote-web-ui](https://github.com/zhu1090093659/dsh-web/tree/main/packages/dsh-remote-web-ui) — Adds QR-code pairing over a token-gated channel with SSE real-time sync between separate mobile and desktop GUI modes.
-- [zexadev/dsh-tether](https://github.com/zexadev/dsh-tether) (★ 123) — Adds pure peer-to-peer connection via iroh with no server to set up, falling back to a relay that only carries ciphertext.
+- [zexadev/dsh-tether](https://github.com/zexadev/dsh-tether) (★ 127) — Adds pure peer-to-peer connection via iroh with no server to set up, falling back to a relay that only carries ciphertext.
 
 <details><summary>Install</summary>
 
@@ -426,15 +426,15 @@ dsh plugin --profile web add github:saya-ch/dsh-mobile
 
 ### Policy-gated SSH access
 
-[SSH — policy-gated remote access](https://github.com/tufantunc/ssh-mcp) — `MCP server` · ★ 968 · License: MIT · Works with: All clients
+[SSH — policy-gated remote access](https://github.com/tufantunc/ssh-mcp) — `MCP server` · ★ 988 · License: MIT · Works with: All clients
 
 Policy-gated, audited SSH for Linux and Windows hosts, with roles, approvals, and an audit log; needs SSH password or passphrase.
 
 **Alternatives:**
 
-- [bvisible/mcp-ssh-manager](https://github.com/bvisible/mcp-ssh-manager) (★ 584) — SSH server management for agents, with per-server read-only and allowlist security modes.
+- [bvisible/mcp-ssh-manager](https://github.com/bvisible/mcp-ssh-manager) (★ 594) — SSH server management for agents, with per-server read-only and allowlist security modes.
 - [emisar](https://github.com/andrewdryga/emisar) (★ 470) — Lets AI operate servers without SSH, choosing and approving risky changes with a full audit trail.
-- [rhel-lightspeed/linux-mcp-server](https://github.com/rhel-lightspeed/linux-mcp-server) (★ 336) — Read-only Linux system administration and diagnostics.
+- [rhel-lightspeed/linux-mcp-server](https://github.com/rhel-lightspeed/linux-mcp-server) (★ 339) — Read-only Linux system administration and diagnostics.
 
 <details><summary>Install</summary>
 
@@ -683,7 +683,7 @@ dsh plugin --profile web add github:ZSeven-W/dsh-ios
 
 ### Live Android device control
 
-[ZSeven-W/dsh-android](https://github.com/ZSeven-W/dsh-android) — `Native plugin` · ★ 388 · License: MIT · Works with: DeepSeek Harness only
+[ZSeven-W/dsh-android](https://github.com/ZSeven-W/dsh-android) — `Native plugin` · ★ 390 · License: MIT · Works with: DeepSeek Harness only
 
 Puts a live Android emulator or USB phone inside the conversation, driven via adb, with 20 agent tools for streaming, Gradle build/run, UI-tree or OCR interaction, logcat, and process/memory inspection.
 
@@ -701,7 +701,7 @@ dsh plugin --profile web add github:ZSeven-W/dsh-android
 
 ### Drive DSH from chat apps
 
-[wenbin-wb/dsh-bridge](https://github.com/wenbin-wb/dsh-bridge) — `Native plugin` · ★ 269 · License: MIT · Works with: DeepSeek Harness only
+[wenbin-wb/dsh-bridge](https://github.com/wenbin-wb/dsh-bridge) — `Native plugin` · ★ 271 · License: MIT · Works with: DeepSeek Harness only
 
 Adds remote and mobile access via LAN QR codes and Cloudflare or custom tunnels, plus bot integrations for WeChat, QQ, Feishu, and Telegram, with built-in authentication.
 
@@ -729,8 +729,8 @@ Gives full server-side API access (settings, credentials, host.listDirectory) th
 
 **Alternatives:**
 
-- [liguobao/deepseek-harness-remote](https://github.com/liguobao/deepseek-harness-remote) (★ 4.9k) — Uses end-to-end encryption (Noise IK plus WebRTC/relay) and limits clients to read-only file preview, no shell or remote-desktop access.
-- [Buzzso/dsh-sev](https://github.com/Buzzso/dsh-sev) (★ 139) — Manages your own remote DSH host from the local GUI via auto-healing SSH tunnels and a combined local/remote session list.
+- [liguobao/deepseek-harness-remote](https://github.com/liguobao/deepseek-harness-remote) (★ 5.3k) — Uses end-to-end encryption (Noise IK plus WebRTC/relay) and limits clients to read-only file preview, no shell or remote-desktop access.
+- [Buzzso/dsh-sev](https://github.com/Buzzso/dsh-sev) (★ 140) — Manages your own remote DSH host from the local GUI via auto-healing SSH tunnels and a combined local/remote session list.
 - [Linjiangxian0203/dsh-remote-tunnel](https://github.com/Linjiangxian0203/dsh-remote-tunnel) (★ 8) — Runs dsh web on a remote Linux server via systemd (no root) behind an auto-reconnecting SSH tunnel, with port allocation and an audit view.
 
 <details><summary>Install</summary>

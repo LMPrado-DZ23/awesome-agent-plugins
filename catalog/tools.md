@@ -167,7 +167,7 @@ npx skills add thedotmack/claude-mem -a universal
 
 ### Codebase knowledge graphs
 
-[Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) — `Agent Skills` · ★ 97k · License: MIT · Works with: All clients
+[Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) — `Agent Skills` · ★ 98k · License: MIT · Works with: All clients
 
 Turns any codebase into an interactive knowledge graph that agents (and humans) can explore, search and query, across Claude Code, Codex, Cursor and more.
 
@@ -262,13 +262,13 @@ npx skills add Egonex-AI/Understand-Anything -a universal
 
 ### Last-30-days research skill
 
-[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) — `Agent Skills` · ★ 86k · License: MIT · Works with: All clients
+[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) — `Agent Skills` · ★ 88k · License: MIT · Works with: All clients
 
 Agent skill that researches a topic across Reddit, X, YouTube, Hacker News, Polymarket and the wider web, then synthesizes a grounded summary.
 
 **Alternatives:**
 
-- [Jesseovo/last30days-skill-cn](https://github.com/Jesseovo/last30days-skill-cn) (★ 2.4k) — Same idea adapted to mainland Chinese platforms: searches eight major Chinese sites from the last 30 days.
+- [Jesseovo/last30days-skill-cn](https://github.com/Jesseovo/last30days-skill-cn) (★ 2.5k) — Same idea adapted to mainland Chinese platforms: searches eight major Chinese sites from the last 30 days.
 
 <details><summary>Install</summary>
 
@@ -356,7 +356,7 @@ npx skills add mvanhorn/last30days-skill -a universal
 
 ### AI PowerPoint generation skill
 
-[hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) — `Agent Skills` · ★ 86k · License: MIT · Works with: All clients
+[hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) — `Agent Skills` · ★ 87k · License: MIT · Works with: All clients
 
 Turns documents or topics into native, editable PowerPoint decks with real shapes, transitions, data-backed charts, tables and optional narration.
 
@@ -451,7 +451,7 @@ npx skills add hugohe3/ppt-master -a universal
 
 ### Editorial diagram design skill
 
-[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) — `Agent Skills` · ★ 83k · License: MIT · Works with: All clients
+[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) — `Agent Skills` · ★ 84k · License: MIT · Works with: All clients
 
 Skill for generating clean, editorial-style diagrams as self-contained HTML and SVG, without shadows or generic Mermaid output.
 
@@ -546,7 +546,7 @@ npx skills add cathrynlavery/diagram-design -a universal
 
 ### CLI-Anything agent-native CLIs
 
-[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) — `Agent Skills` · ★ 75k · License: Apache-2.0 · Works with: All clients
+[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) — `Agent Skills` · ★ 76k · License: Apache-2.0 · Works with: All clients
 
 Makes any command-line software agent-native, via a CLI hub and a large library of skills that describe how to drive each tool.
 
@@ -636,14 +636,14 @@ npx skills add HKUDS/CLI-Anything -a universal
 
 ### Obsidian agent skills
 
-[kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) — `Agent Skills` · ★ 59k · License: MIT · Works with: All clients
+[kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) — `Agent Skills` · ★ 60k · License: MIT · Works with: All clients
 
 Agent skills that teach a coding agent to use the Obsidian CLI and open formats such as Markdown, Bases and JSON Canvas.
 
 **Alternatives:**
 
 - [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) (★ 17k) — Turns Obsidian plus Claude Code into a self-organizing second brain, filing any dropped source into a connected knowledge graph.
-- [eugeniughelbur/obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain) (★ 5.7k) — Persistent memory for Claude Code and 6 other CLI agents, stored as markdown in an Obsidian vault, with 45+ commands.
+- [eugeniughelbur/obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain) (★ 5.8k) — Persistent memory for Claude Code and 6 other CLI agents, stored as markdown in an Obsidian vault, with 45+ commands.
 
 <details><summary>Install</summary>
 
@@ -839,7 +839,7 @@ Claude Code plugin that shows a live heads-up display of context usage, active t
 
 ### DeepEval LLM evaluation
 
-[confident-ai/deepeval](https://github.com/confident-ai/deepeval) — `Agent Skills` · ★ 20k · License: Apache-2.0 · Works with: All clients
+[confident-ai/deepeval](https://github.com/confident-ai/deepeval) — `Agent Skills` · ★ 21k · License: Apache-2.0 · Works with: All clients
 
 Open-source LLM evaluation framework for testing and scoring the outputs of language models and agent pipelines.
 
@@ -1019,7 +1019,7 @@ npx skills add iamgio/quarkdown -a universal
 
 ### Diagrams-as-code (draw.io) skill
 
-[Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) — `Agent Skills` · ★ 11k · License: MIT · Works with: All clients
+[Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) — `Agent Skills` · ★ 12k · License: MIT · Works with: All clients
 
 Skill that turns natural language, code, Terraform/Kubernetes manifests, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL into editable, tested draw.io architecture diagrams.
 
@@ -1321,7 +1321,7 @@ extensions:
 
 ### Study top app screens and paywalls
 
-[Appllama](https://github.com/Appllama/appllama-skills) — `MCP server` · ★ 6.3k · License: MIT · Works with: All clients
+[Appllama](https://github.com/Appllama/appllama-skills) — `MCP server` · ★ 6.5k · License: MIT · Works with: All clients
 
 Studies screens, flows, and paywalls from top-earning iOS apps to inform new app designs.
 
@@ -2000,7 +2000,7 @@ npx skills add nyldn/claude-octopus -a universal
 
 ### AntV chart generation
 
-[antvis/mcp-server-chart](https://github.com/antvis/mcp-server-chart) — `MCP server` · ★ 4.4k · License: MIT · Works with: All clients
+[antvis/mcp-server-chart](https://github.com/antvis/mcp-server-chart) — `MCP server` · ★ 4.5k · License: MIT · Works with: All clients
 
 Generates charts using the AntV visualization library; needs a SERVICE_ID.
 
@@ -2219,7 +2219,7 @@ extensions:
 
 ### Obsidian agent memory framework
 
-[Ar9av/obsidian-wiki](https://github.com/Ar9av/obsidian-wiki) — `Agent Skills` · ★ 4.1k · License: MIT · Works with: All clients
+[Ar9av/obsidian-wiki](https://github.com/Ar9av/obsidian-wiki) — `Agent Skills` · ★ 4.2k · License: MIT · Works with: All clients
 
 Skill framework letting AI agents build and maintain a personal knowledge base ('digital brain') inside Obsidian, with cross-linking, graph coloring and history ingestion.
 
@@ -2309,14 +2309,14 @@ npx skills add Ar9av/obsidian-wiki -a universal
 
 ### Figma design context for agents
 
-[Figma MCP Server](https://github.com/figma/mcp-server-guide) — `MCP server` · ★ 2.6k · License: see repo · Works with: All clients
+[Figma MCP Server](https://github.com/figma/mcp-server-guide) — `MCP server` · ★ 2.7k · License: see repo · Works with: All clients
 
 Official Figma server bringing Figma design context directly into an AI coding workflow.
 
 **Alternatives:**
 
-- [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) (★ 16k) — Gives a coding agent access to Figma data to implement designs in any framework in one shot; needs a FIGMA_API_KEY.
-- [TranHoaiHung/figma-ui-mcp](https://github.com/TranHoaiHung/figma-ui-mcp) (★ 275) — Bidirectional Figma server: an agent draws UI on the Figma canvas and reads designs back.
+- [GLips/Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) (★ 17k) — Gives a coding agent access to Figma data to implement designs in any framework in one shot; needs a FIGMA_API_KEY.
+- [TranHoaiHung/figma-ui-mcp](https://github.com/TranHoaiHung/figma-ui-mcp) (★ 274) — Bidirectional Figma server: an agent draws UI on the Figma canvas and reads designs back.
 
 <details><summary>Install</summary>
 
@@ -2476,7 +2476,7 @@ extensions:
 
 ### Academic diagram generation
 
-[PaperBanana](https://github.com/llmsresearch/paperbanana) — `MCP server` · ★ 2.5k · License: MIT · Works with: All clients
+[PaperBanana](https://github.com/llmsresearch/paperbanana) — `MCP server` · ★ 2.6k · License: MIT · Works with: All clients
 
 Generates academic diagrams and statistical plots from text using multi-agent AI.
 
@@ -3039,7 +3039,7 @@ extensions:
 
 ### Verify agent work from video evidence
 
-[oxbshw/watch-skill](https://github.com/oxbshw/watch-skill) — `MCP server` · ★ 690 · License: MIT · Works with: All clients
+[oxbshw/watch-skill](https://github.com/oxbshw/watch-skill) — `MCP server` · ★ 714 · License: MIT · Works with: All clients
 
 Watches video and live sessions, keeps timestamped evidence, and verifies an agent's own work.
 
@@ -3220,13 +3220,13 @@ extensions:
 
 ### Context-window token optimization
 
-[ooples/token-optimizer-mcp](https://github.com/ooples/token-optimizer-mcp) — `MCP server` · ★ 610 · License: MIT · Works with: All clients
+[ooples/token-optimizer-mcp](https://github.com/ooples/token-optimizer-mcp) — `MCP server` · ★ 617 · License: MIT · Works with: All clients
 
 Context-window optimization with caching, compression, and smart file tools, cutting tokens 60-90%.
 
 **Alternatives:**
 
-- [llmtrim](https://github.com/fkiene/llmtrim) (★ 282) — Proxy server that compresses LLM prompts, tool output, and replies to cut token cost.
+- [llmtrim](https://github.com/fkiene/llmtrim) (★ 283) — Proxy server that compresses LLM prompts, tool output, and replies to cut token cost.
 
 <details><summary>Install</summary>
 
@@ -3413,13 +3413,13 @@ extensions:
 
 ### Manage multiple SSH workspaces
 
-[flymysql/dsh-remote](https://github.com/flymysql/dsh-remote) — `Native plugin` · ★ 469 · License: MIT · Works with: DeepSeek Harness only
+[flymysql/dsh-remote](https://github.com/flymysql/dsh-remote) — `Native plugin` · ★ 498 · License: MIT · Works with: DeepSeek Harness only
 
 Manages many SSH hosts as workspaces: pick a local or remote workspace from the native Add-workspace flow, mirror a remote workspace to a real local folder, and operate it with rw_* tools; a centered picker modal auto-fills / for remote paths with live directory completion.
 
 **Alternatives:**
 
-- [caoyiwei850/dsh-ssh-ops](https://github.com/caoyiwei850/dsh-ssh-ops) (★ 71) — Adds an SSH ops terminal that drives a connected server from the main conversation, with an interactive xterm.js terminal alongside it
+- [caoyiwei850/dsh-ssh-ops](https://github.com/caoyiwei850/dsh-ssh-ops) (★ 73) — Adds an SSH ops terminal that drives a connected server from the main conversation, with an interactive xterm.js terminal alongside it
 
 <details><summary>Install</summary>
 
@@ -3435,7 +3435,7 @@ dsh plugin --profile web add github:flymysql/dsh-remote
 
 ### Backup and migrate DSH config
 
-[xiajiajun516/dsh-config-manager](https://github.com/xiajiajun516/dsh-config-manager) — `Native plugin` · ★ 454 · License: MIT · Works with: DeepSeek Harness only
+[xiajiajun516/dsh-config-manager](https://github.com/xiajiajun516/dsh-config-manager) — `Native plugin` · ★ 467 · License: MIT · Works with: DeepSeek Harness only
 
 Backs up, exports, imports, and migrates a whole DSH config: settings, plugins, MCP, skills, workspaces. Secrets are excluded by default or AES-256-GCM encrypted if enabled. Imports preview first with rollback; profiles hold multiple setups; remote sync via a Git repo.
 
@@ -3615,13 +3615,13 @@ extensions:
 
 ### Organize Claude Code configuration
 
-[mcpware/claude-code-organizer](https://github.com/mcpware/claude-code-organizer) — `MCP server` · ★ 398 · License: MIT · Works with: All clients
+[mcpware/claude-code-organizer](https://github.com/mcpware/claude-code-organizer) — `MCP server` · ★ 399 · License: MIT · Works with: All clients
 
 Organizes Claude Code memories, skills, MCP servers, commands, and agents via drag-and-drop.
 
 **Alternatives:**
 
-- [mcptoon](https://github.com/activeing123/mcptoon) (★ 453) — Zero-dependency MCP client keeping one synced config across agents, with compact tool listings.
+- [mcptoon](https://github.com/activeing123/mcptoon) (★ 455) — Zero-dependency MCP client keeping one synced config across agents, with compact tool listings.
 
 <details><summary>Install</summary>
 
@@ -3989,7 +3989,7 @@ extensions:
 
 ### Stata regression analysis
 
-[SepineTam/stata-mcp](https://github.com/SepineTam/stata-mcp) — `MCP server` · ★ 290 · License: AGPL-3.0 · Works with: All clients
+[SepineTam/stata-mcp](https://github.com/SepineTam/stata-mcp) — `MCP server` · ★ 291 · License: AGPL-3.0 · Works with: All clients
 
 Lets an LLM help run regression analysis with Stata.
 
@@ -4521,13 +4521,13 @@ extensions:
 
 ### AI database connection and SQL
 
-[omdsh-dev/dsh-data-agent](https://github.com/omdsh-dev/dsh-data-agent) — `Native plugin` · ★ 147 · License: MIT · Works with: DeepSeek Harness only
+[omdsh-dev/dsh-data-agent](https://github.com/omdsh-dev/dsh-data-agent) — `Native plugin` · ★ 146 · License: MIT · Works with: DeepSeek Harness only
 
 Lets the agent connect to databases and write SQL queries on your behalf.
 
 **Alternatives:**
 
-- [STARDUSTLC666/dsh-sql](https://github.com/STARDUSTLC666/dsh-sql) (★ 11) — Adds read-only protection, row caps, CSV/JSON output, and an approval-gated write path across SQLite, MySQL, and PostgreSQL
+- [STARDUSTLC666/dsh-sql](https://github.com/STARDUSTLC666/dsh-sql) (★ 10) — Adds read-only protection, row caps, CSV/JSON output, and an approval-gated write path across SQLite, MySQL, and PostgreSQL
 
 <details><summary>Install</summary>
 
@@ -4543,7 +4543,7 @@ dsh plugin --profile web add github:omdsh-dev/dsh-data-agent
 
 ### Accessibility-first computer use
 
-[Anionex/dsh-computer-use](https://github.com/Anionex/dsh-computer-use) — `Native plugin` · ★ 122 · License: MIT · Works with: DeepSeek Harness only
+[Anionex/dsh-computer-use](https://github.com/Anionex/dsh-computer-use) — `Native plugin` · ★ 125 · License: MIT · Works with: DeepSeek Harness only
 
 Accessibility-first macOS computer use: takes fresh observations before acting, rejects stale state, scopes permissions, and enforces safe input.
 
@@ -4565,13 +4565,13 @@ dsh plugin --profile web add github:Anionex/dsh-computer-use
 
 ### Zotero evidence store for agents
 
-[Vncntvx/dsh-zotero](https://github.com/Vncntvx/dsh-zotero) — `Native plugin` · ★ 102 · License: MIT · Works with: DeepSeek Harness only
+[Vncntvx/dsh-zotero](https://github.com/Vncntvx/dsh-zotero) — `Native plugin` · ★ 111 · License: MIT · Works with: DeepSeek Harness only
 
 Uses Zotero as an evidence store for agents: searches your library, inspects metadata and notes, retrieves evidence passages, opens source PDFs, and generates citations and bibliographies.
 
 **Alternatives:**
 
-- [STARDUSTLC666/dsh-cite](https://github.com/STARDUSTLC666/dsh-cite) (★ 8) — Works without a Zotero library: exact DOI lookup, Crossref search, multi-style citation formatting, BibTeX generation, and DOI validation
+- [STARDUSTLC666/dsh-cite](https://github.com/STARDUSTLC666/dsh-cite) (★ 9) — Works without a Zotero library: exact DOI lookup, Crossref search, multi-style citation formatting, BibTeX generation, and DOI validation
 
 <details><summary>Install</summary>
 
@@ -4587,7 +4587,7 @@ dsh plugin --profile web add github:Vncntvx/dsh-zotero
 
 ### Blender 3D production plugin
 
-[CheshireJCat/blender](https://github.com/CheshireJCat/blender) — `Native plugin` · ★ 88 · License: MIT · Works with: DeepSeek Harness only
+[CheshireJCat/blender](https://github.com/CheshireJCat/blender) — `Native plugin` · ★ 97 · License: MIT · Works with: DeepSeek Harness only
 
 Blender 3D production plugin with 30 modeling/reconstruction skills, 13 runtime tools, and 26 deterministic helpers for reference fitting, rendering, validation, animation, and portable export; installable as dsh-blender.
 
@@ -4623,7 +4623,7 @@ dsh plugin --profile web add github:xiehuan123/dsh-deepread
 
 ### Cross-platform academic search
 
-[literaf/dsh-ai4scholar](https://github.com/literaf/dsh-ai4scholar) — `Native plugin` · ★ 55 · License: MIT · Works with: DeepSeek Harness only
+[literaf/dsh-ai4scholar](https://github.com/literaf/dsh-ai4scholar) — `Native plugin` · ★ 56 · License: MIT · Works with: DeepSeek Harness only
 
 AI4Scholar academic search: 38 tools over Semantic Scholar, PubMed, Google Scholar, arXiv, bioRxiv/medRxiv, and DOI resolution, covering search, citation graphs, recommendations, sliced PDF text, auto-cite, and figures, with de-duplicated search and per-call credit accounting.
 
@@ -4681,7 +4681,7 @@ dsh plugin --profile web add github:xmutfyh/dsh-plugin-writing-guard
 
 ### Language server actions
 
-[PerryLink/dsh-lsp-actions](https://github.com/PerryLink/dsh-lsp-actions) — `Native plugin` · ★ 44 · License: Apache-2.0 · Works with: DeepSeek Harness only
+[PerryLink/dsh-lsp-actions](https://github.com/PerryLink/dsh-lsp-actions) — `Native plugin` · ★ 45 · License: Apache-2.0 · Works with: DeepSeek Harness only
 
 LSP action surface for DSH: diagnostics, formatting, completion, code actions, symbols, signature help, inlay hints, and rename, all backed by real language servers.
 
@@ -4699,7 +4699,7 @@ dsh plugin --profile web add github:PerryLink/dsh-lsp-actions
 
 ### Git-based session rewind
 
-[PerryLink/dsh-checkpoint-rewind](https://github.com/PerryLink/dsh-checkpoint-rewind) — `Native plugin` · ★ 35 · License: Apache-2.0 · Works with: DeepSeek Harness only
+[PerryLink/dsh-checkpoint-rewind](https://github.com/PerryLink/dsh-checkpoint-rewind) — `Native plugin` · ★ 36 · License: Apache-2.0 · Works with: DeepSeek Harness only
 
 Claude Code style /rewind for DeepSeek Harness: takes git-first workspace snapshots before every mutating tool execution, forks the session at each turn boundary, and restores files while forking the session back to a chosen checkpoint with one command.
 
@@ -4735,7 +4735,7 @@ dsh plugin --profile web add github:seven282/oss-prompt-optimizer
 
 ### Two-way Codex-DSH skill sync
 
-[Walvez/dsh-codex-sync](https://github.com/Walvez/dsh-codex-sync) — `Native plugin` · ★ 29 · License: MIT · Works with: DeepSeek Harness only
+[Walvez/dsh-codex-sync](https://github.com/Walvez/dsh-codex-sync) — `Native plugin` · ★ 28 · License: MIT · Works with: DeepSeek Harness only
 
 Two-way Codex to DSH bridge: imports skills from ~/.codex/skills, imports sessions with workspace attach, live-mirrors MCP servers (mcp_servers), and installs a Codex-side reverse MCP installer for the other direction.
 
@@ -4833,7 +4833,7 @@ dsh plugin --profile web add github:welsione/dsh-mmx-bridge
 
 ### Connect DSH to OOMOL apps
 
-[oomol-lab/dsh-oomol](https://github.com/oomol-lab/dsh-oomol) — `Native plugin` · ★ 12 · License: MIT · Works with: DeepSeek Harness only
+[oomol-lab/dsh-oomol](https://github.com/oomol-lab/dsh-oomol) — `Native plugin` · ★ 11 · License: MIT · Works with: DeepSeek Harness only
 
 Connects DeepSeek Harness to OOMOL-managed apps and services, with progressive Connector Action discovery and execution plus an in-app panel for managing Provider connections.
 

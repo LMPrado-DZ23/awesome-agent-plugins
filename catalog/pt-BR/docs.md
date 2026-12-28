@@ -206,7 +206,7 @@ extensions:
 
 **Alternativas:**
 
-- [zLanqing/codex-claude-academic-skills](https://github.com/zLanqing/codex-claude-academic-skills) (★ 6.8k) — Fluxo acadêmico mais amplo cobrindo revisão de literatura, polimento de texto e ferramentas de computação científica.
+- [zLanqing/codex-claude-academic-skills](https://github.com/zLanqing/codex-claude-academic-skills) (★ 7.0k) — Fluxo acadêmico mais amplo cobrindo revisão de literatura, polimento de texto e ferramentas de computação científica.
 
 <details><summary>Instalar</summary>
 
@@ -301,7 +301,7 @@ Suíte de escritório feita para agentes de IA lerem, editarem e automatizarem a
 **Alternativas:**
 
 - [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) (★ 16k) — Suíte de escritório alternativa e gratuita (docs, planilhas, slides, PDF) com CLI e skill próprios.
-- [OpenSenseNova/SenseNova-Skills](https://github.com/OpenSenseNova/SenseNova-Skills) (★ 6.1k) — Skills modulares de automação de escritório para fluxos de Excel: formatação, coloração e relatórios de KPI.
+- [OpenSenseNova/SenseNova-Skills](https://github.com/OpenSenseNova/SenseNova-Skills) (★ 6.2k) — Skills modulares de automação de escritório para fluxos de Excel: formatação, coloração e relatórios de KPI.
 
 <details><summary>Instalar</summary>
 
@@ -395,7 +395,7 @@ Skill único que converte arquivos Word, PowerPoint, Excel, OpenDocument, RTF, E
 
 **Alternativas:**
 
-- [opendatalab/MinerU](https://github.com/opendatalab/MinerU) (★ 85k) — Adiciona análise de layout com OCR para PDFs escaneados e documentos complexos.
+- [opendatalab/MinerU](https://github.com/opendatalab/MinerU) (★ 88k) — Adiciona análise de layout com OCR para PDFs escaneados e documentos complexos.
 
 <details><summary>Instalar</summary>
 
@@ -735,7 +735,7 @@ extensions:
 
 ### Claude Code reference search
 
-[Claude Code Ultimate Guide](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) — `Servidor MCP` · ★ 7.7k · Licença: CC-BY-SA-4.0 · Funciona com: Todos os clientes
+[Claude Code Ultimate Guide](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) — `Servidor MCP` · ★ 7.8k · Licença: CC-BY-SA-4.0 · Funciona com: Todos os clientes
 
 Busca no Claude Code Ultimate Guide e em referências legíveis por máquina, a partir de qualquer cliente MCP.
 
@@ -924,7 +924,7 @@ extensions:
 
 ### Zotero research library access
 
-[Zotero MCP](https://github.com/54yyyu/zotero-mcp) — `Servidor MCP` · ★ 6.5k · Licença: MIT · Funciona com: Todos os clientes
+[Zotero MCP](https://github.com/54yyyu/zotero-mcp) — `Servidor MCP` · ★ 6.7k · Licença: MIT · Funciona com: Todos os clientes
 
 Busca, leitura, anotação e adição de itens na biblioteca de pesquisa do Zotero, local ou web; exige ZOTERO_API_KEY.
 
@@ -2118,7 +2118,7 @@ Busca eficiente em tokens para agentes de código sobre documentação pública 
 
 **Alternativas:**
 
-- [jDocmunch MCP](https://github.com/jgravelle/jdocmunch-mcp) (★ 209) — Busca local no nível de seção em arquivos .md, .rst, .adoc, .ipynb, .html, .yaml, .json e OpenAPI.
+- [jDocmunch MCP](https://github.com/jgravelle/jdocmunch-mcp) (★ 211) — Busca local no nível de seção em arquivos .md, .rst, .adoc, .ipynb, .html, .yaml, .json e OpenAPI.
 
 <details><summary>Instalar</summary>
 
@@ -2337,7 +2337,7 @@ Servidor de PDF com foco em evidências, retornando página e coordenadas citáv
 
 **Alternativas:**
 
-- [Docling MCP](https://github.com/docling-project/docling-mcp) (★ 823) — Converte PDFs e outros formatos de documento em saída estruturada via Docling; exige uma chave de API do Docling.
+- [Docling MCP](https://github.com/docling-project/docling-mcp) (★ 826) — Converte PDFs e outros formatos de documento em saída estruturada via Docling; exige uma chave de API do Docling.
 - [PageIndex MCP](https://github.com/VectifyAI/pageindex-mcp) (★ 417) — RAG baseado em raciocínio para conversar com PDFs longos, locais ou online.
 - [MinerU Open MCP](https://github.com/opendatalab/MinerU-Ecosystem) (★ 239) — Converte PDF, imagem, doc, ppt e xls em Markdown via a API do MinerU; exige MINERU_API_TOKEN.
 
@@ -2526,13 +2526,13 @@ extensions:
 
 ### Full office suite inside DSH
 
-[dream-num/dsh-univer-office](https://github.com/dream-num/dsh-univer-office) — `Plugin nativo` · ★ 812 · Licença: Apache-2.0 · Funciona com: DeepSeek Harness apenas
+[dream-num/dsh-univer-office](https://github.com/dream-num/dsh-univer-office) — `Plugin nativo` · ★ 822 · Licença: Apache-2.0 · Funciona com: DeepSeek Harness apenas
 
 Traz planilhas, documentos, slides, canvases e tabelas relacionais para um único runtime dentro do DeepSeek Harness, com dados conectados, validação, mudanças versionadas e worktrees isolados para colaboração multiagente.
 
 **Alternativas:**
 
-- [kw78/dsh-office-tools](https://github.com/kw78/dsh-office-tools) (★ 54) — Oferece ferramentas mais simples para criar/ler Word, criar/ler/atualizar Excel e criar/ler PowerPoint com posicionamento de imagens
+- [kw78/dsh-office-tools](https://github.com/kw78/dsh-office-tools) (★ 56) — Oferece ferramentas mais simples para criar/ler Word, criar/ler/atualizar Excel e criar/ler PowerPoint com posicionamento de imagens
 - [didclawapp-ai/DSH-Office](https://github.com/didclawapp-ai/DSH-Office) (★ 7) — Também lida com PDF, exposto como ferramentas office_schema/office_write/office_edit/office_read por uma CLI local
 
 <details><summary>Instalar</summary>
@@ -2549,7 +2549,7 @@ dsh plugin --profile web add github:dream-num/dsh-univer-office
 
 ### Yuque knowledge base access
 
-[yuque/yuque-mcp-server](https://github.com/yuque/yuque-mcp-server) — `Servidor MCP` · ★ 281 · Licença: MIT · Funciona com: Todos os clientes
+[yuque/yuque-mcp-server](https://github.com/yuque/yuque-mcp-server) — `Servidor MCP` · ★ 282 · Licença: MIT · Funciona com: Todos os clientes
 
 Expõe uma base de conhecimento do Yuque a assistentes de IA; exige um token pessoal, de grupo ou geral do Yuque.
 
@@ -2971,7 +2971,7 @@ extensions:
 
 ### Text-to-slideshow presentation skill
 
-[STARDUSTLC666/dsh-ppt](https://github.com/STARDUSTLC666/dsh-ppt) — `Plugin nativo` · ★ 95 · Licença: MIT · Funciona com: DeepSeek Harness apenas
+[STARDUSTLC666/dsh-ppt](https://github.com/STARDUSTLC666/dsh-ppt) — `Plugin nativo` · ★ 98 · Licença: MIT · Funciona com: DeepSeek Harness apenas
 
 Transforma uma frase ou um documento em uma apresentação HTML mais um PPTX editável, com sete layouts (incluindo citações e tabelas PPTX nativas), notas do apresentador, cinco temas embutidos e suporte bilíngue.
 

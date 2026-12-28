@@ -26,7 +26,7 @@
 
 ### Chrome DevTools MCP
 
-[Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) — `MCP server` · ★ 64k · License: Apache-2.0 · Works with: All clients
+[Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) — `MCP server` · ★ 65k · License: Apache-2.0 · Works with: All clients
 
 Gives agents Chrome DevTools: drive a live Chrome, inspect network and console, record performance traces and debug pages.
 
@@ -215,7 +215,7 @@ extensions:
 
 ### Playwright MCP
 
-[Playwright MCP](https://github.com/microsoft/playwright-mcp) — `MCP server` · ★ 41k · License: Apache-2.0 · Works with: All clients
+[Playwright MCP](https://github.com/microsoft/playwright-mcp) — `MCP server` · ★ 42k · License: Apache-2.0 · Works with: All clients
 
 Browser automation for agents via Playwright accessibility snapshots: navigate, click, fill forms, take screenshots, without needing a vision model.
 
@@ -396,7 +396,7 @@ extensions:
 
 ### Firecrawl web data skills
 
-[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — `Agent Skills` · ★ 222k · License: AGPL-3.0 · Works with: All clients
+[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — `Agent Skills` · ★ 225k · License: AGPL-3.0 · Works with: All clients
 
 Firecrawl's official skills for its web scraping/search API: onboarding, single-page scrape, multi-page search, and browser interaction, for integrating live web data into agent code.
 
@@ -486,7 +486,7 @@ npx skills add firecrawl/firecrawl -a universal
 
 ### AI browser agent for web tasks
 
-[browser-use/browser-use](https://github.com/browser-use/browser-use) — `MCP server` · ★ 124k · License: MIT · Works with: All clients
+[browser-use/browser-use](https://github.com/browser-use/browser-use) — `MCP server` · ★ 125k · License: MIT · Works with: All clients
 
 Controls a real Chrome browser to complete tasks such as filling forms, extracting data, and booking flights.
 
@@ -681,7 +681,7 @@ Browser automation CLI built for AI agents to drive a real browser: navigate, cl
 **Alternatives:**
 
 - [browser-use/browser-harness](https://github.com/browser-use/browser-harness) (★ 20k) — Self-healing browser harness that lets an LLM complete open-ended browsing tasks even when the page layout changes.
-- [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) (★ 29k) — Lets an agent share your already logged-in browser session instead of automating a fresh, unauthenticated browser.
+- [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) (★ 30k) — Lets an agent share your already logged-in browser session instead of automating a fresh, unauthenticated browser.
 - [SawyerHood/dev-browser](https://github.com/SawyerHood/dev-browser) (★ 6.8k) — Minimal Claude Skill that simply gives an agent the ability to open and use a web browser.
 - [lackeyjb/playwright-skill](https://github.com/lackeyjb/playwright-skill) (★ 3.4k) — General-purpose browser automation skill built specifically on top of Playwright.
 
@@ -771,7 +771,7 @@ npx skills add vercel-labs/agent-browser -a universal
 
 ### Firecrawl MCP
 
-[Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server) — `MCP server` · ★ 8.1k · License: MIT · Works with: All clients
+[Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server) — `MCP server` · ★ 8.2k · License: MIT · Works with: All clients
 
 Web scraping, crawling, search and structured extraction for agents via the Firecrawl API (API key required).
 
@@ -992,7 +992,7 @@ Skill library for a browser-automation CLI aimed at AI agents, with over 100 ski
 
 **Alternatives:**
 
-- [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) (★ 110k) — Adds a Python adaptive scraping framework skill for code-level, request-to-full-crawl extraction.
+- [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) (★ 111k) — Adds a Python adaptive scraping framework skill for code-level, request-to-full-crawl extraction.
 
 <details><summary>Install</summary>
 
@@ -1338,10 +1338,10 @@ Brave Search official server: web results, images, videos, rich results, and AI 
 
 **Alternatives:**
 
-- [tavily-ai/tavily-mcp](https://github.com/tavily-ai/tavily-mcp) (★ 2.5k) — AI-oriented web search server; needs a TAVILY_API_KEY.
+- [tavily-ai/tavily-mcp](https://github.com/tavily-ai/tavily-mcp) (★ 2.6k) — AI-oriented web search server; needs a TAVILY_API_KEY.
 - [SearXNG Search](https://github.com/ihor-sokoliuk/mcp-searxng) (★ 1.4k) — Privacy-respecting search via a self-hosted SearXNG instance, with pagination and URL reading.
-- [spences10/mcp-omnisearch](https://github.com/spences10/mcp-omnisearch) (★ 361) — Combines multiple search backends behind one MCP server.
-- [TinySuiteHQ/TinySearch](https://github.com/TinySuiteHQ/TinySearch) (★ 247) — Self-hosted discovery search for agents; supports optional OpenTelemetry export headers.
+- [spences10/mcp-omnisearch](https://github.com/spences10/mcp-omnisearch) (★ 363) — Combines multiple search backends behind one MCP server.
+- [TinySuiteHQ/TinySearch](https://github.com/TinySuiteHQ/TinySearch) (★ 249) — Self-hosted discovery search for agents; supports optional OpenTelemetry export headers.
 
 <details><summary>Install</summary>
 
@@ -1560,9 +1560,9 @@ Bridges live web and X (Twitter) search into text-only agents, returning structu
 
 **Alternatives:**
 
-- [DDDMUC/dsh-free-search](https://github.com/DDDMUC/dsh-free-search) (★ 2.3k) — Adds 7 free/paid search engines (DuckDuckGo, Bing, SearXNG, Exa, Perplexity, DeepSeek) with auto failover and a settings UI for API keys.
-- [anweat/dsh-web-search-pro](https://github.com/anweat/dsh-web-search-pro) (★ 96) — Adds SQLite+LRU result caching and routes searches to site-specific engines like GitHub, Bilibili, YouTube, and Reddit.
-- [A3Boy/dsh-web-tools](https://github.com/A3Boy/dsh-web-tools) (★ 51) — Adds bring-your-own-key pools across multiple search providers with health monitoring and deterministic fallback.
+- [DDDMUC/dsh-free-search](https://github.com/DDDMUC/dsh-free-search) (★ 2.8k) — Adds 7 free/paid search engines (DuckDuckGo, Bing, SearXNG, Exa, Perplexity, DeepSeek) with auto failover and a settings UI for API keys.
+- [anweat/dsh-web-search-pro](https://github.com/anweat/dsh-web-search-pro) (★ 97) — Adds SQLite+LRU result caching and routes searches to site-specific engines like GitHub, Bilibili, YouTube, and Reddit.
+- [A3Boy/dsh-web-tools](https://github.com/A3Boy/dsh-web-tools) (★ 52) — Adds bring-your-own-key pools across multiple search providers with health monitoring and deterministic fallback.
 - [yinnho/aginxbrowser#dsh-aginxbrowser](https://github.com/yinnho/aginxbrowser/tree/main/dsh-aginxbrowser) — Adds aggregated search across 14 engines and a live view URL so a human can watch and take over browsing.
 
 <details><summary>Install</summary>
@@ -1579,13 +1579,13 @@ dsh plugin --profile web add github:liustack/modsearch
 
 ### Real browser automation and control
 
-[wqty123/dsh-browser](https://github.com/wqty123/dsh-browser) — `Native plugin` · ★ 231 · License: MIT · Works with: DeepSeek Harness only
+[wqty123/dsh-browser](https://github.com/wqty123/dsh-browser) — `Native plugin` · ★ 233 · License: MIT · Works with: DeepSeek Harness only
 
 Gives the agent a shared, native Electron browser window driven over CDP with 20 tools for opening pages, snapshotting, filling forms, screenshots, downloads, and CAPTCHA detection, while a human can watch and take over.
 
 **Alternatives:**
 
-- [anweat/dsh-browser](https://github.com/anweat/dsh-browser) (★ 35) — Bundles Playwright and Chromium as plugin-local dependencies with a global-reuse fallback and 9 browser tools.
+- [anweat/dsh-browser](https://github.com/anweat/dsh-browser) (★ 38) — Bundles Playwright and Chromium as plugin-local dependencies with a global-reuse fallback and 9 browser tools.
 - [stuarthu/dsh-chrome](https://github.com/stuarthu/dsh-chrome) (★ 13) — Adds a Chrome side panel that lets the agent read the current page and capture HTTP traffic.
 - [Tencent/BrowserSkill#dsh-plugin-browserskill](https://github.com/Tencent/BrowserSkill/tree/main/packages/dsh-plugin-browserskill) — Controls visible Chrome/Edge windows with accessibility and VOM observations plus a live Web UI overlay for multi-session control.
 - [Viger1/dsh-pilot](https://github.com/Viger1/dsh-pilot) (★ 1) — Navigates and acts on elements using accessibility refs, enforcing the origin policy via the session's approval stance.
@@ -1604,7 +1604,7 @@ dsh plugin --profile web add github:wqty123/dsh-browser
 
 ### Control the Tabbit Browser
 
-[Tabbit-Browser/dsh-plugin](https://github.com/Tabbit-Browser/dsh-plugin) — `Native plugin` · ★ 139 · License: MIT · Works with: DeepSeek Harness only
+[Tabbit-Browser/dsh-plugin](https://github.com/Tabbit-Browser/dsh-plugin) — `Native plugin` · ★ 142 · License: MIT · Works with: DeepSeek Harness only
 
 Gives the agent control of the Tabbit Browser: auto-loads a companion skill, detects qualifying Tabbit releases (1.9.0+), checks the tabbit-cli runtime, and downloads the matching official installer when needed.
 
