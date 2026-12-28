@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../../schema/entry.schema.json
+id: health-vietnam-mcp
+name: Health Vietnam MCP
+url: https://github.com/healthvietnam/healthvietnam.com
+type: mcp-server
+category: tools
+license: CC-BY-4.0
+tags:
+  - health
+  - medical
+  - nutrition
+  - calculators
+  - multilingual
+description:
+  en: >-
+    Zero-auth Streamable HTTP MCP server providing 37 stateless clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI
+    2021 eGFR, HbA1c, FIB-4) and structured health guides across 15 languages.
+  pt: >-
+    Servidor MCP Streamable HTTP sem autenticação com 37 calculadoras clínicas sem estado (IMC OMS Ásia-Pacífico, eGFR
+    CKD-EPI 2021, HbA1c, FIB-4) e guias de saúde em 15 idiomas.
+mcp:
+  name: health-vietnam
+  http:
+    url: https://healthvietnam.com/mcp

@@ -64,6 +64,7 @@
 - [Export chats as styled notes](#dsh-notes-dsh-plugin) — Exporta conversas do DSH como imagens PNG no estilo Smartisan Notes, ou cria e atualiza notas em Markdown em u…
 - [Filesystem (reference)](#mcp-filesystem) — Servidor de referência para ler, escrever, buscar e mover arquivos, restrito aos diretórios passados como argu…
 - [Hacker News feeds and search](#dsh-hn-cli-hacker-news) — Ferramentas do Hacker News para feeds, threads de discussão, busca e perfis de usuário.
+- [Health Vietnam MCP](#health-vietnam-mcp) — Servidor MCP Streamable HTTP sem autenticação com 37 calculadoras clínicas sem estado (IMC OMS Ásia-Pacífico, …
 - [MCP server config manager](#dsh-dsh-plugin-hub-packages-dsh-mcp-manager) — Gerenciador de servidores MCP (stdio / streamable-http) com níveis de config por projeto e global: o MCP do pr…
 
 <a id="claude-mem"></a>
@@ -5493,6 +5494,168 @@ Ferramentas do Hacker News para feeds, threads de discussão, busca e perfis de 
 
 ```bash
 dsh plugin --profile web add github:heartleo/hn-cli#path:/plugins/hacker-news
+```
+
+</details>
+
+<a id="health-vietnam-mcp"></a>
+
+### Health Vietnam MCP
+
+[Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com) — `Servidor MCP` · Licença: CC-BY-4.0 · Funciona com: Todos os clientes
+
+Servidor MCP Streamable HTTP sem autenticação com 37 calculadoras clínicas sem estado (IMC OMS Ásia-Pacífico, eGFR CKD-EPI 2021, HbA1c, FIB-4) e guias de saúde em 15 idiomas.
+
+<details><summary>Instalar</summary>
+
+**Claude Code**
+
+```bash
+claude mcp add --transport http health-vietnam https://healthvietnam.com/mcp
+```
+
+**Codex CLI**
+
+```bash
+codex mcp add health-vietnam --url https://healthvietnam.com/mcp
+```
+
+**Gemini CLI**
+
+```bash
+gemini mcp add --transport http health-vietnam https://healthvietnam.com/mcp
+```
+
+**Cursor** — Arquivo: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "health-vietnam": {
+      "url": "https://healthvietnam.com/mcp"
+    }
+  }
+}
+```
+
+**VS Code (Copilot)** — Arquivo: `.vscode/mcp.json`
+
+```json
+{
+  "servers": {
+    "health-vietnam": {
+      "type": "http",
+      "url": "https://healthvietnam.com/mcp"
+    }
+  }
+}
+```
+
+**OpenCode** — Arquivo: `opencode.json`
+
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "health-vietnam": {
+      "type": "remote",
+      "url": "https://healthvietnam.com/mcp",
+      "enabled": true
+    }
+  }
+}
+```
+
+**Cline** — Arquivo: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
+
+```json
+{
+  "mcpServers": {
+    "health-vietnam": {
+      "type": "streamableHttp",
+      "url": "https://healthvietnam.com/mcp"
+    }
+  }
+}
+```
+
+**Windsurf** — Arquivo: `~/.codeium/windsurf/mcp_config.json`
+
+```json
+{
+  "mcpServers": {
+    "health-vietnam": {
+      "serverUrl": "https://healthvietnam.com/mcp"
+    }
+  }
+}
+```
+
+**Zed** — Arquivo: `~/.config/zed/settings.json (or .zed/settings.json)`
+
+```json
+{
+  "context_servers": {
+    "health-vietnam": {
+      "source": "custom",
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://healthvietnam.com/mcp"
+      ]
+    }
+  }
+}
+```
+_Remote server bridged through the mcp-remote stdio proxy._
+
+**Goose** — Arquivo: `~/.config/goose/config.yaml`
+
+```yaml
+extensions:
+  health-vietnam:
+    type: streamable_http
+    uri: https://healthvietnam.com/mcp
+    enabled: true
+```
+
+**Kiro** — Arquivo: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "health-vietnam": {
+      "type": "streamable-http",
+      "url": "https://healthvietnam.com/mcp"
+    }
+  }
+}
+```
+
+**Roo Code** — Arquivo: `.roo/mcp.json`
+
+```json
+{
+  "mcpServers": {
+    "health-vietnam": {
+      "type": "streamable-http",
+      "url": "https://healthvietnam.com/mcp"
+    }
+  }
+}
+```
+
+**DeepSeek Harness** — Arquivo: `health-vietnam.cordis.yml  →  dsh web --patch ./health-vietnam.cordis.yml`
+
+```yaml
+- insert:
+    - id: mcp-health-vietnam
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: health-vietnam
+        transport: streamable-http
+        url: https://healthvietnam.com/mcp
 ```
 
 </details>

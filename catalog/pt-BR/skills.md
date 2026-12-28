@@ -50,6 +50,7 @@
 - [Responsible AI-origin analysis rules](#responsible-ai-origin-analysis) — Instrução permanente de projeto para qualquer agente: nunca tratar um padrão isolado como prova de autoria por…
 - [AI Origin Analysis](#ai-origin-analysis) — Skill para avaliar se texto, código ou repositório pode ter sido gerado por IA sem tratar estilo como prova: h…
 - [Clean AI traces from Russian text](#dsh-humanizer-ru-dsh) — Remove marcas de IA de textos em russo: encontra artefatos de copiar-colar de ferramentas de IA populares, rem…
+- [Health Vietnam Agent Skills](#health-vietnam-skills) — Cinco Agent Skills portáteis para interpretação de exames laboratoriais, planejamento nutricional OMS Ásia-Pac…
 
 <a id="superpowers"></a>
 
@@ -3068,6 +3069,96 @@ Remove marcas de IA de textos em russo: encontra artefatos de copiar-colar de fe
 
 ```bash
 dsh plugin --profile web add github:Vladimir-Human/humanizer-ru#path:/dsh
+```
+
+</details>
+
+<a id="health-vietnam-skills"></a>
+
+### Health Vietnam Agent Skills
+
+[Health Vietnam Agent Skills](https://github.com/healthvietnam/healthvietnam.com/tree/main/skills) — `Agent Skills` · Licença: CC-BY-4.0 · Funciona com: Todos os clientes
+
+Cinco Agent Skills portáteis para interpretação de exames laboratoriais, planejamento nutricional OMS Ásia-Pacífico, bem-estar materno e do sono, Q&A médico e navegação em saúde em 8 idiomas.
+
+<details><summary>Instalar</summary>
+
+**Claude Code**
+
+```bash
+npx skills add healthvietnam/healthvietnam.com --skill lab-result-interpreter maternal-and-family-wellness medical-qa-research nutrition-and-diet-planner sea-multilingual-health-navigator -a claude-code -g
+```
+
+**Codex CLI**
+
+```bash
+npx skills add healthvietnam/healthvietnam.com --skill lab-result-interpreter maternal-and-family-wellness medical-qa-research nutrition-and-diet-planner sea-multilingual-health-navigator -a codex -g
+```
+
+**Gemini CLI**
+
+```bash
+npx skills add healthvietnam/healthvietnam.com --skill lab-result-interpreter maternal-and-family-wellness medical-qa-research nutrition-and-diet-planner sea-multilingual-health-navigator -a gemini-cli -g
+```
+
+**Cursor**
+
+```bash
+npx skills add healthvietnam/healthvietnam.com --skill lab-result-interpreter maternal-and-family-wellness medical-qa-research nutrition-and-diet-planner sea-multilingual-health-navigator -a cursor -g
+```
+
+**VS Code (Copilot)**
+
+```bash
+npx skills add healthvietnam/healthvietnam.com --skill lab-result-interpreter maternal-and-family-wellness medical-qa-research nutrition-and-diet-planner sea-multilingual-health-navigator -a github-copilot -g
+```
+
+**OpenCode**
+
+```bash
+npx skills add healthvietnam/healthvietnam.com --skill lab-result-interpreter maternal-and-family-wellness medical-qa-research nutrition-and-diet-planner sea-multilingual-health-navigator -a opencode -g
+```
+
+**Cline**
+
+```bash
+npx skills add healthvietnam/healthvietnam.com --skill lab-result-interpreter maternal-and-family-wellness medical-qa-research nutrition-and-diet-planner sea-multilingual-health-navigator -a cline -g
+```
+
+**Windsurf**
+
+```bash
+npx skills add healthvietnam/healthvietnam.com --skill lab-result-interpreter maternal-and-family-wellness medical-qa-research nutrition-and-diet-planner sea-multilingual-health-navigator -a windsurf -g
+```
+
+**Zed**
+
+```bash
+npx skills add healthvietnam/healthvietnam.com --skill lab-result-interpreter maternal-and-family-wellness medical-qa-research nutrition-and-diet-planner sea-multilingual-health-navigator -a zed -g
+```
+
+**Goose**
+
+```bash
+npx skills add healthvietnam/healthvietnam.com --skill lab-result-interpreter maternal-and-family-wellness medical-qa-research nutrition-and-diet-planner sea-multilingual-health-navigator -a goose -g
+```
+
+**Kiro**
+
+```bash
+npx skills add healthvietnam/healthvietnam.com --skill lab-result-interpreter maternal-and-family-wellness medical-qa-research nutrition-and-diet-planner sea-multilingual-health-navigator -a kiro-cli -g
+```
+
+**Roo Code**
+
+```bash
+npx skills add healthvietnam/healthvietnam.com --skill lab-result-interpreter maternal-and-family-wellness medical-qa-research nutrition-and-diet-planner sea-multilingual-health-navigator -a roo -g
+```
+
+**DeepSeek Harness**
+
+```bash
+npx skills add healthvietnam/healthvietnam.com --skill lab-result-interpreter maternal-and-family-wellness medical-qa-research nutrition-and-diet-planner sea-multilingual-health-navigator -a universal
 ```
 
 </details>

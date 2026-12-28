@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../../schema/entry.schema.json
+id: health-vietnam-skills
+name: Health Vietnam Agent Skills
+url: https://github.com/healthvietnam/healthvietnam.com/tree/main/skills
+type: skill-pack
+category: skills
+license: CC-BY-4.0
+tags:
+  - health
+  - clinical
+  - nutrition
+  - lab-results
+  - multilingual
+description:
+  en: >-
+    Five portable Agent Skills for clinical lab interpretation, WHO Asia-Pacific nutrition planning, maternal and sleep
+    wellness, evidence-based medical Q&A, and 8-language Southeast Asia health navigation.
+  pt: >-
+    Cinco Agent Skills portáteis para interpretação de exames laboratoriais, planejamento nutricional OMS Ásia-Pacífico,
+    bem-estar materno e do sono, Q&A médico e navegação em saúde em 8 idiomas.
+skill:
+  source: healthvietnam/healthvietnam.com
+  skills:
+    - lab-result-interpreter
+    - maternal-and-family-wellness
+    - medical-qa-research
+    - nutrition-and-diet-planner
+    - sea-multilingual-health-navigator
