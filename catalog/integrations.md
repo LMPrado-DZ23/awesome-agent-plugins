@@ -62,6 +62,7 @@
 - [Desktop pet status bridge](#dsh-openpets-dsh) — Bridges harness lifecycle status, errors, and approval requests to a locally running OpenPets desktop companio…
 - [Market data across 100+ exchanges](#ccxt-mcp) — Official CCXT server for market data and trading across 100+ crypto exchanges and prediction markets.
 - [Mindwtr task automation](#mindwtr-mcp-server) — Task and project automation for local and self-hosted Mindwtr Cloud data, read-only by default.
+- [Peeve MCP](#peeve-mcp) — AI customer support agent that replaces your help desk, or syncs with Zendesk, Freshdesk or Intercom, through …
 - [PostHog product analytics](#posthog-mcp) — Official PostHog server for product analytics, feature flags, and experiments; needs an Authorization token.
 - [UniFi Access door control](#unifi-mcp-access) — Manages UniFi Access doors, credentials, policies, visitors, and events; needs UniFi host and credentials.
 - [Usertour onboarding flows](#usertour-mcp) — Official Usertour server for in-app onboarding: flows, checklists, surveys, and analytics.
@@ -9470,6 +9471,168 @@ extensions:
         args: ["-y","mindwtr-mcp"]
         env: {}
         cwd: !!js process.cwd()
+```
+
+</details>
+
+<a id="peeve-mcp"></a>
+
+### Peeve MCP
+
+[Peeve MCP](https://docs.peeve.ai/mcp/overview) — `MCP server` · License: see repo · Works with: All clients
+
+AI customer support agent that replaces your help desk, or syncs with Zendesk, Freshdesk or Intercom, through the hosted Peeve MCP server (sign in with a Peeve account).
+
+<details><summary>Install</summary>
+
+**Claude Code**
+
+```bash
+claude mcp add --transport http peeve https://mcp.peeve.ai/mcp
+```
+
+**Codex CLI**
+
+```bash
+codex mcp add peeve --url https://mcp.peeve.ai/mcp
+```
+
+**Gemini CLI**
+
+```bash
+gemini mcp add --transport http peeve https://mcp.peeve.ai/mcp
+```
+
+**Cursor** — File: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "peeve": {
+      "url": "https://mcp.peeve.ai/mcp"
+    }
+  }
+}
+```
+
+**VS Code (Copilot)** — File: `.vscode/mcp.json`
+
+```json
+{
+  "servers": {
+    "peeve": {
+      "type": "http",
+      "url": "https://mcp.peeve.ai/mcp"
+    }
+  }
+}
+```
+
+**OpenCode** — File: `opencode.json`
+
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "peeve": {
+      "type": "remote",
+      "url": "https://mcp.peeve.ai/mcp",
+      "enabled": true
+    }
+  }
+}
+```
+
+**Cline** — File: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
+
+```json
+{
+  "mcpServers": {
+    "peeve": {
+      "type": "streamableHttp",
+      "url": "https://mcp.peeve.ai/mcp"
+    }
+  }
+}
+```
+
+**Windsurf** — File: `~/.codeium/windsurf/mcp_config.json`
+
+```json
+{
+  "mcpServers": {
+    "peeve": {
+      "serverUrl": "https://mcp.peeve.ai/mcp"
+    }
+  }
+}
+```
+
+**Zed** — File: `~/.config/zed/settings.json (or .zed/settings.json)`
+
+```json
+{
+  "context_servers": {
+    "peeve": {
+      "source": "custom",
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.peeve.ai/mcp"
+      ]
+    }
+  }
+}
+```
+_Remote server bridged through the mcp-remote stdio proxy._
+
+**Goose** — File: `~/.config/goose/config.yaml`
+
+```yaml
+extensions:
+  peeve:
+    type: streamable_http
+    uri: https://mcp.peeve.ai/mcp
+    enabled: true
+```
+
+**Kiro** — File: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "peeve": {
+      "type": "streamable-http",
+      "url": "https://mcp.peeve.ai/mcp"
+    }
+  }
+}
+```
+
+**Roo Code** — File: `.roo/mcp.json`
+
+```json
+{
+  "mcpServers": {
+    "peeve": {
+      "type": "streamable-http",
+      "url": "https://mcp.peeve.ai/mcp"
+    }
+  }
+}
+```
+
+**DeepSeek Harness** — File: `peeve.cordis.yml  →  dsh web --patch ./peeve.cordis.yml`
+
+```yaml
+- insert:
+    - id: mcp-peeve
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: peeve
+        transport: streamable-http
+        url: https://mcp.peeve.ai/mcp
 ```
 
 </details>

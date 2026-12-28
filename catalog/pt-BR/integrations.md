@@ -62,6 +62,7 @@
 - [Desktop pet status bridge](#dsh-openpets-dsh) — Conecta o status do ciclo de vida do harness, erros e pedidos de aprovação a um companheiro de desktop OpenPet…
 - [Market data across 100+ exchanges](#ccxt-mcp) — Servidor oficial do CCXT para dados de mercado e negociação em mais de 100 exchanges de cripto e mercados de p…
 - [Mindwtr task automation](#mindwtr-mcp-server) — Automação de tarefas e projetos para dados locais e auto-hospedados do Mindwtr Cloud, somente leitura por padr…
+- [Peeve MCP](#peeve-mcp) — Agente de suporte ao cliente com IA que substitui o seu help desk, ou sincroniza com Zendesk, Freshdesk ou Int…
 - [PostHog product analytics](#posthog-mcp) — Servidor oficial do PostHog para analytics de produto, feature flags e experimentos; exige token de Authorizat…
 - [UniFi Access door control](#unifi-mcp-access) — Gerencia portas, credenciais, políticas, visitantes e eventos do UniFi Access; exige host e credenciais do Uni…
 - [Usertour onboarding flows](#usertour-mcp) — Servidor oficial do Usertour para onboarding dentro do app: fluxos, checklists, pesquisas e analytics.
@@ -9470,6 +9471,168 @@ extensions:
         args: ["-y","mindwtr-mcp"]
         env: {}
         cwd: !!js process.cwd()
+```
+
+</details>
+
+<a id="peeve-mcp"></a>
+
+### Peeve MCP
+
+[Peeve MCP](https://docs.peeve.ai/mcp/overview) — `Servidor MCP` · Licença: ver repo · Funciona com: Todos os clientes
+
+Agente de suporte ao cliente com IA que substitui o seu help desk, ou sincroniza com Zendesk, Freshdesk ou Intercom, pelo servidor MCP hospedado da Peeve (entre com uma conta Peeve).
+
+<details><summary>Instalar</summary>
+
+**Claude Code**
+
+```bash
+claude mcp add --transport http peeve https://mcp.peeve.ai/mcp
+```
+
+**Codex CLI**
+
+```bash
+codex mcp add peeve --url https://mcp.peeve.ai/mcp
+```
+
+**Gemini CLI**
+
+```bash
+gemini mcp add --transport http peeve https://mcp.peeve.ai/mcp
+```
+
+**Cursor** — Arquivo: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "peeve": {
+      "url": "https://mcp.peeve.ai/mcp"
+    }
+  }
+}
+```
+
+**VS Code (Copilot)** — Arquivo: `.vscode/mcp.json`
+
+```json
+{
+  "servers": {
+    "peeve": {
+      "type": "http",
+      "url": "https://mcp.peeve.ai/mcp"
+    }
+  }
+}
+```
+
+**OpenCode** — Arquivo: `opencode.json`
+
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "peeve": {
+      "type": "remote",
+      "url": "https://mcp.peeve.ai/mcp",
+      "enabled": true
+    }
+  }
+}
+```
+
+**Cline** — Arquivo: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
+
+```json
+{
+  "mcpServers": {
+    "peeve": {
+      "type": "streamableHttp",
+      "url": "https://mcp.peeve.ai/mcp"
+    }
+  }
+}
+```
+
+**Windsurf** — Arquivo: `~/.codeium/windsurf/mcp_config.json`
+
+```json
+{
+  "mcpServers": {
+    "peeve": {
+      "serverUrl": "https://mcp.peeve.ai/mcp"
+    }
+  }
+}
+```
+
+**Zed** — Arquivo: `~/.config/zed/settings.json (or .zed/settings.json)`
+
+```json
+{
+  "context_servers": {
+    "peeve": {
+      "source": "custom",
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.peeve.ai/mcp"
+      ]
+    }
+  }
+}
+```
+_Remote server bridged through the mcp-remote stdio proxy._
+
+**Goose** — Arquivo: `~/.config/goose/config.yaml`
+
+```yaml
+extensions:
+  peeve:
+    type: streamable_http
+    uri: https://mcp.peeve.ai/mcp
+    enabled: true
+```
+
+**Kiro** — Arquivo: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "peeve": {
+      "type": "streamable-http",
+      "url": "https://mcp.peeve.ai/mcp"
+    }
+  }
+}
+```
+
+**Roo Code** — Arquivo: `.roo/mcp.json`
+
+```json
+{
+  "mcpServers": {
+    "peeve": {
+      "type": "streamable-http",
+      "url": "https://mcp.peeve.ai/mcp"
+    }
+  }
+}
+```
+
+**DeepSeek Harness** — Arquivo: `peeve.cordis.yml  →  dsh web --patch ./peeve.cordis.yml`
+
+```yaml
+- insert:
+    - id: mcp-peeve
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: peeve
+        transport: streamable-http
+        url: https://mcp.peeve.ai/mcp
 ```
 
 </details>
