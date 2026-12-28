@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../../schema/entry.schema.json
+id: boxfor
+name: boxfor.ai MCP
+url: https://github.com/boxforai/boxfor
+type: mcp-server
+category: cloud
+license: MIT
+tags:
+  - linux
+  - sandbox
+  - hosting
+  - deployment
+description:
+  en: >-
+    Provision isolated Ubuntu 24.04 Linux boxes with persistent disk and deploy web apps or GitHub repositories to
+    public HTTPS and WebSocket URLs without signup or API keys.
+  pt: >-
+    Provisione máquinas Linux Ubuntu 24.04 isoladas com disco persistente e publique aplicações web ou repositórios do
+    GitHub em URLs públicas HTTPS e WebSocket sem cadastro ou chaves de API.
+mcp:
+  name: boxfor
+  http:
+    url: https://boxfor.ai/mcp?guest=1

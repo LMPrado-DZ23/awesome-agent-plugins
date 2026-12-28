@@ -37,6 +37,7 @@
 - [VictoriaMetrics integration](#mcp-victoriametrics) — Integra com a API e a documentação do VictoriaMetrics; exige um bearer token do VictoriaMetrics.
 - [Azure services access](#mcp-azure-mcp-server) — Servidor oficial do Azure conectando agentes de IA aos serviços do Azure.
 - [Backend platform management](#butterbase-oss-mcp-server) — Gerencia uma plataforma de backend: schemas, auth, funções, storage, RAG e deploys; exige BUTTERBASE_API_KEY.
+- [boxfor.ai MCP](#boxfor) — Provisione máquinas Linux Ubuntu 24.04 isoladas com disco persistente e publique aplicações web ou repositório…
 - [Firecracker microVM sandboxes](#superserve-mcp) — Cria, executa em e gerencia sandboxes microVM Firecracker; exige SUPERSERVE_API_KEY.
 - [Neo4j Aura instance management](#mcp-neo4j-mcp-neo4j-cloud-aura-api) — Servidor para gerenciar uma instância do Neo4j Aura Database; exige NEO4J_AURA_CLIENT_ID e secret.
 - [Real-time infrastructure monitoring](#netdata-mcp) — Monitoramento de infraestrutura em tempo real com métricas, logs, alertas e detecção de anomalias por ML; exig…
@@ -5986,6 +5987,168 @@ extensions:
         args: ["-y","@butterbase/mcp"]
         env: {"BUTTERBASE_API_KEY":"<BUTTERBASE_API_KEY>"}
         cwd: !!js process.cwd()
+```
+
+</details>
+
+<a id="boxfor"></a>
+
+### boxfor.ai MCP
+
+[boxfor.ai MCP](https://github.com/boxforai/boxfor) — `Servidor MCP` · Licença: MIT · Funciona com: Todos os clientes
+
+Provisione máquinas Linux Ubuntu 24.04 isoladas com disco persistente e publique aplicações web ou repositórios do GitHub em URLs públicas HTTPS e WebSocket sem cadastro ou chaves de API.
+
+<details><summary>Instalar</summary>
+
+**Claude Code**
+
+```bash
+claude mcp add --transport http boxfor 'https://boxfor.ai/mcp?guest=1'
+```
+
+**Codex CLI**
+
+```bash
+codex mcp add boxfor --url 'https://boxfor.ai/mcp?guest=1'
+```
+
+**Gemini CLI**
+
+```bash
+gemini mcp add --transport http boxfor 'https://boxfor.ai/mcp?guest=1'
+```
+
+**Cursor** — Arquivo: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "boxfor": {
+      "url": "https://boxfor.ai/mcp?guest=1"
+    }
+  }
+}
+```
+
+**VS Code (Copilot)** — Arquivo: `.vscode/mcp.json`
+
+```json
+{
+  "servers": {
+    "boxfor": {
+      "type": "http",
+      "url": "https://boxfor.ai/mcp?guest=1"
+    }
+  }
+}
+```
+
+**OpenCode** — Arquivo: `opencode.json`
+
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "boxfor": {
+      "type": "remote",
+      "url": "https://boxfor.ai/mcp?guest=1",
+      "enabled": true
+    }
+  }
+}
+```
+
+**Cline** — Arquivo: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
+
+```json
+{
+  "mcpServers": {
+    "boxfor": {
+      "type": "streamableHttp",
+      "url": "https://boxfor.ai/mcp?guest=1"
+    }
+  }
+}
+```
+
+**Windsurf** — Arquivo: `~/.codeium/windsurf/mcp_config.json`
+
+```json
+{
+  "mcpServers": {
+    "boxfor": {
+      "serverUrl": "https://boxfor.ai/mcp?guest=1"
+    }
+  }
+}
+```
+
+**Zed** — Arquivo: `~/.config/zed/settings.json (or .zed/settings.json)`
+
+```json
+{
+  "context_servers": {
+    "boxfor": {
+      "source": "custom",
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://boxfor.ai/mcp?guest=1"
+      ]
+    }
+  }
+}
+```
+_Remote server bridged through the mcp-remote stdio proxy._
+
+**Goose** — Arquivo: `~/.config/goose/config.yaml`
+
+```yaml
+extensions:
+  boxfor:
+    type: streamable_http
+    uri: https://boxfor.ai/mcp?guest=1
+    enabled: true
+```
+
+**Kiro** — Arquivo: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "boxfor": {
+      "type": "streamable-http",
+      "url": "https://boxfor.ai/mcp?guest=1"
+    }
+  }
+}
+```
+
+**Roo Code** — Arquivo: `.roo/mcp.json`
+
+```json
+{
+  "mcpServers": {
+    "boxfor": {
+      "type": "streamable-http",
+      "url": "https://boxfor.ai/mcp?guest=1"
+    }
+  }
+}
+```
+
+**DeepSeek Harness** — Arquivo: `boxfor.cordis.yml  →  dsh web --patch ./boxfor.cordis.yml`
+
+```yaml
+- insert:
+    - id: mcp-boxfor
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: boxfor
+        transport: streamable-http
+        url: https://boxfor.ai/mcp?guest=1
 ```
 
 </details>
