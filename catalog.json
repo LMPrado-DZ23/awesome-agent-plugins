@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "count": 589,
+ "count": 590,
  "clients": {
   "claude-code": {
    "name": "Claude Code",
@@ -16034,6 +16034,31 @@
    "origin": {
     "list": "mcp-registry",
     "ref": "io.github.SylphxAI/pdf-reader-mcp"
+   }
+  },
+  {
+   "id": "peeve-mcp",
+   "name": "Peeve MCP",
+   "url": "https://docs.peeve.ai/mcp/overview",
+   "type": "mcp-server",
+   "category": "integrations",
+   "license": null,
+   "tags": [
+    "customer-support",
+    "help-desk",
+    "zendesk",
+    "freshdesk",
+    "intercom"
+   ],
+   "description": {
+    "en": "AI customer support agent that replaces your help desk, or syncs with Zendesk, Freshdesk or Intercom, through the hosted Peeve MCP server (sign in with a Peeve account).",
+    "pt": "Agente de suporte ao cliente com IA que substitui o seu help desk, ou sincroniza com Zendesk, Freshdesk ou Intercom, pelo servidor MCP hospedado da Peeve (entre com uma conta Peeve)."
+   },
+   "mcp": {
+    "name": "peeve",
+    "http": {
+     "url": "https://mcp.peeve.ai/mcp"
+    }
    }
   },
   {
