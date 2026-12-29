@@ -60,6 +60,7 @@
 - [Build walkerOS event pipelines](#walkeros-mcp) — Constrói, valida, simula e implanta pipelines de eventos do walkerOS; exige WALKEROS_TOKEN.
 - [Commerce preflight checks](#agent-safe-pipeline-commerce-mcp) — Verificações prévias de comércio, autorização D365 e evidências e relatórios assinados, sem escritas em market…
 - [Desktop pet status bridge](#dsh-openpets-dsh) — Conecta o status do ciclo de vida do harness, erros e pedidos de aprovação a um companheiro de desktop OpenPet…
+- [LinkedCamp MCP](#linkedcamp-mcp) — Prospecção no LinkedIn e por e-mail para agências de geração de leads B2B pelo servidor MCP hospedado do Linke…
 - [Market data across 100+ exchanges](#ccxt-mcp) — Servidor oficial do CCXT para dados de mercado e negociação em mais de 100 exchanges de cripto e mercados de p…
 - [Mindwtr task automation](#mindwtr-mcp-server) — Automação de tarefas e projetos para dados locais e auto-hospedados do Mindwtr Cloud, somente leitura por padr…
 - [PostHog product analytics](#posthog-mcp) — Servidor oficial do PostHog para analytics de produto, feature flags e experimentos; exige token de Authorizat…
@@ -9092,6 +9093,192 @@ Conecta o status do ciclo de vida do harness, erros e pedidos de aprovação a u
 
 ```bash
 dsh plugin --profile web add github:alvinunreal/openpets#path:/packages/dsh
+```
+
+</details>
+
+<a id="linkedcamp-mcp"></a>
+
+### LinkedCamp MCP
+
+[LinkedCamp MCP](https://github.com/LinkedCamp/linkedcamp-mcp) — `Servidor MCP` · Licença: MIT · Funciona com: Todos os clientes
+
+Prospecção no LinkedIn e por e-mail para agências de geração de leads B2B pelo servidor MCP hospedado do LinkedCamp, com campanhas, sequências, caixa de entrada unificada, leads e relatórios (OAuth ou chave de API; requer plano Pro ou Agency).
+
+<details><summary>Instalar</summary>
+
+**Claude Code**
+
+```bash
+claude mcp add --transport http linkedcamp https://mcp.linkedcamp.com/mcp --header 'X-Api-Key: <LINKEDCAMP_API_KEY>'
+```
+
+**Codex CLI**
+
+```bash
+codex mcp add linkedcamp --url https://mcp.linkedcamp.com/mcp
+```
+
+**Gemini CLI**
+
+```bash
+gemini mcp add --transport http linkedcamp https://mcp.linkedcamp.com/mcp --header 'X-Api-Key: <LINKEDCAMP_API_KEY>'
+```
+
+**Cursor** — Arquivo: `.cursor/mcp.json (or ~/.cursor/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "linkedcamp": {
+      "url": "https://mcp.linkedcamp.com/mcp",
+      "headers": {
+        "X-Api-Key": "<LINKEDCAMP_API_KEY>"
+      }
+    }
+  }
+}
+```
+
+**VS Code (Copilot)** — Arquivo: `.vscode/mcp.json`
+
+```json
+{
+  "servers": {
+    "linkedcamp": {
+      "type": "http",
+      "url": "https://mcp.linkedcamp.com/mcp",
+      "headers": {
+        "X-Api-Key": "<LINKEDCAMP_API_KEY>"
+      }
+    }
+  }
+}
+```
+
+**OpenCode** — Arquivo: `opencode.json`
+
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "linkedcamp": {
+      "type": "remote",
+      "url": "https://mcp.linkedcamp.com/mcp",
+      "enabled": true,
+      "headers": {
+        "X-Api-Key": "<LINKEDCAMP_API_KEY>"
+      }
+    }
+  }
+}
+```
+
+**Cline** — Arquivo: `cline_mcp_settings.json (Cline → MCP Servers → Configure)`
+
+```json
+{
+  "mcpServers": {
+    "linkedcamp": {
+      "type": "streamableHttp",
+      "url": "https://mcp.linkedcamp.com/mcp",
+      "headers": {
+        "X-Api-Key": "<LINKEDCAMP_API_KEY>"
+      }
+    }
+  }
+}
+```
+
+**Windsurf** — Arquivo: `~/.codeium/windsurf/mcp_config.json`
+
+```json
+{
+  "mcpServers": {
+    "linkedcamp": {
+      "serverUrl": "https://mcp.linkedcamp.com/mcp",
+      "headers": {
+        "X-Api-Key": "<LINKEDCAMP_API_KEY>"
+      }
+    }
+  }
+}
+```
+
+**Zed** — Arquivo: `~/.config/zed/settings.json (or .zed/settings.json)`
+
+```json
+{
+  "context_servers": {
+    "linkedcamp": {
+      "source": "custom",
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://mcp.linkedcamp.com/mcp",
+        "--header",
+        "X-Api-Key:<LINKEDCAMP_API_KEY>"
+      ]
+    }
+  }
+}
+```
+_Remote server bridged through the mcp-remote stdio proxy._
+
+**Goose** — Arquivo: `~/.config/goose/config.yaml`
+
+```yaml
+extensions:
+  linkedcamp:
+    type: streamable_http
+    uri: https://mcp.linkedcamp.com/mcp
+    enabled: true
+```
+
+**Kiro** — Arquivo: `.kiro/settings/mcp.json (or ~/.kiro/settings/mcp.json)`
+
+```json
+{
+  "mcpServers": {
+    "linkedcamp": {
+      "type": "streamable-http",
+      "url": "https://mcp.linkedcamp.com/mcp",
+      "headers": {
+        "X-Api-Key": "<LINKEDCAMP_API_KEY>"
+      }
+    }
+  }
+}
+```
+
+**Roo Code** — Arquivo: `.roo/mcp.json`
+
+```json
+{
+  "mcpServers": {
+    "linkedcamp": {
+      "type": "streamable-http",
+      "url": "https://mcp.linkedcamp.com/mcp",
+      "headers": {
+        "X-Api-Key": "<LINKEDCAMP_API_KEY>"
+      }
+    }
+  }
+}
+```
+
+**DeepSeek Harness** — Arquivo: `linkedcamp.cordis.yml  →  dsh web --patch ./linkedcamp.cordis.yml`
+
+```yaml
+- insert:
+    - id: mcp-linkedcamp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: linkedcamp
+        transport: streamable-http
+        url: https://mcp.linkedcamp.com/mcp
+        headers: {"X-Api-Key":"<LINKEDCAMP_API_KEY>"}
 ```
 
 </details>
